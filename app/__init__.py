@@ -1,7 +1,1 @@
-"""
-S4-E2E-026 · 會員空間平台 · 閉環四：小程序行為回流後的會員畫像與月活核對
-
-模組：中台最小可運行切片（企業詳情頁「小程序互動」卡片 / 會員畫像 / 月活躍會員企業佔比）
-"""
-
-__version__ = "1.0.0"
+IiIiClM0LUUyRS0wMjYgwrcg5pyD5ZOh56m66ZaT5bmz5Y+wIMK3IOmWieeSsOWbm++8muWwj+eoi+W6j+ihjOeCuuWbnua1geW+jOeahOacg+WToeeVq+WDj+iIh+aciOa0u+aguOWwjQoK5qih57WE77ya5Lit5Y+w5pyA5bCP5Y+v6YGL6KGM5YiH54mH77yI5LyB5qWt6Kmz5oOF6aCB44CM5bCP56iL5bqP5LqS5YuV44CN5Y2h54mHIC8g5pyD5ZOh55Wr5YOPIC8g5pyI5rS76LqN5pyD5ZOh5LyB5qWt5L2U5q+U77yJCiIiIgoKX192ZXJzaW9uX18gPSAiMS4wLjAiCg==
