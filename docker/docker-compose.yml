@@ -1,0 +1,45 @@
+# S4-E2E-026 · 本地驗證環境
+#
+# PostgreSQL 16 + pgvector + Redis，與客戶私有化部署同款技術棧。
+#
+#   docker compose -f docker/docker-compose.yml up -d
+#   docker compose -f docker/docker-compose.yml exec db psql -U member_space -d member_space -c "select 1"
+#
+# 注意：啟動後請等 postgres 健康檢查通過再跑 seed / pytest。
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: s4e2e026-db
+    environment:
+      POSTGRES_USER: member_space
+      POSTGRES_PASSWORD: member_space
+      POSTGRES_DB: member_space
+      TZ: UTC
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U member_space -d member_space"]
+      interval: 3s
+      timeout: 5s
+      retries: 20
+    command:
+      - postgres
+      - -c
+      - "timezone=UTC"
+
+  redis:
+    image: redis:7-alpine
+    container_name: s4e2e026-redis
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  pgdata:

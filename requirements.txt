@@ -1,0 +1,22 @@
+# S4-E2E-026 · Python 依賴
+#
+# 安裝：
+#   python3 -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+#
+# 版本下限對齊工單「統一技術約定」：Python 3.11+
+
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.32,<1.0
+sqlalchemy>=2.0,<3.0
+alembic>=1.14,<2.0
+psycopg[binary]>=3.2,<4.0
+pgvector>=0.3.6,<1.0
+pydantic>=2.9,<3.0
+pydantic-settings>=2.6,<3.0
+redis>=5.2,<7.0
+
+# 測試
+pytest>=8.3,<9.0
+httpx>=0.28,<1.0
+playwright>=1.49,<2.0
