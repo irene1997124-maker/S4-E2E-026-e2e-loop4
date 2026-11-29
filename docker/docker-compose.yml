@@ -17,8 +17,8 @@ services:
     environment:
       POSTGRES_USER: member_space
       POSTGRES_DB: member_space
-      # 本地開發用 trust 認證（無密碼）。部署時請改用 secret 並設
-      # POSTGRES_PASSWORD 環境變數 —— 憑證不寫死於本檔案。
+      # 本地開發用 trust 認證（無密碼）。部署到客戶環境時，密碼由
+      # secret 注入環境變數 —— 憑證不寫死於本檔案。
       POSTGRES_HOST_AUTH_METHOD: trust
       TZ: UTC
     ports:
