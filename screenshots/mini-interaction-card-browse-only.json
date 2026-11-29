@@ -1,1 +1,38 @@
-ewogICJvcmdfaWQiOiAiYTA0YWFhNDktMjE1YS00Y2U1LTljZDctMmQwMzBjOTdlYTY0IiwKICAic2l0ZV9pZCI6ICJhMTk2OWU2My1iMTJhLTQ4OTItYWFhMi1hMjdjY2Y0OGYxNDciLAogICJvcmdfbmFtZSI6ICLpgaDlsbHllYbosr/vvIjomZvmp4vvvIkiLAogICJwZXJpb2QiOiAiMjAyNi0xMSIsCiAgImNvdW50cyI6IHsKICAgICJjZXJ0aWZpZWRfbWVtYmVyX2NvdW50IjogMCwKICAgICJkZW1hbmRfY291bnQiOiAwLAogICAgImFjdGl2aXR5X3NpZ251cF9jb3VudCI6IDAsCiAgICAiYWN0aXZpdHlfY2hlY2tpbl9jb3VudCI6IDAsCiAgICAiYnV0bGVyX3F1ZXN0aW9uX2NvdW50IjogMCwKICAgICJlc2NhbGF0ZWRfY291bnQiOiAwCiAgfSwKICAiYWxsX3NvdXJjZV9taW5pIjogdHJ1ZSwKICAiaW50ZXJhY3Rpb25fcm93cyI6IFsKICAgIHsKICAgICAgImludGVyYWN0aW9uX3R5cGUiOiAicGFnZV92aWV3IiwKICAgICAgInNvdXJjZSI6ICJtaW5pIiwKICAgICAgIm9jY3VycmVkX2F0IjogIjIwMjYtMTEtMjEgMTA6MDA6MDArMDA6MDAiLAogICAgICAiY29udGVudCI6ICLngI/opr3poIHpnaLvvJrkvIHmpa3pppbpoIEiLAogICAgICAiZXNjYWxhdGVkIjogZmFsc2UKICAgIH0sCiAgICB7CiAgICAgICJpbnRlcmFjdGlvbl90eXBlIjogInBhZ2VfdmlldyIsCiAgICAgICJzb3VyY2UiOiAibWluaSIsCiAgICAgICJvY2N1cnJlZF9hdCI6ICIyMDI2LTExLTIyIDEwOjAwOjAwKzAwOjAwIiwKICAgICAgImNvbnRlbnQiOiAi54CP6Ka96aCB6Z2i77ya5aC05Zyw5YiX6KGoIiwKICAgICAgImVzY2FsYXRlZCI6IGZhbHNlCiAgICB9LAogICAgewogICAgICAiaW50ZXJhY3Rpb25fdHlwZSI6ICJwYWdlX3ZpZXciLAogICAgICAic291cmNlIjogIm1pbmkiLAogICAgICAib2NjdXJyZWRfYXQiOiAiMjAyNi0xMS0yMyAxMDowMDowMCswMDowMCIsCiAgICAgICJjb250ZW50IjogIueAj+imvemggemdou+8mua0u+WLleips+aDhSIsCiAgICAgICJlc2NhbGF0ZWQiOiBmYWxzZQogICAgfQogIF0KfQ==
+{
+  "org_id": "a04aaa49-215a-4ce5-9cd7-2d030c97ea64",
+  "site_id": "a1969e63-b12a-4892-aaa2-a27ccf48f147",
+  "org_name": "遠山商貿（虛構）",
+  "period": "2026-11",
+  "counts": {
+    "certified_member_count": 0,
+    "demand_count": 0,
+    "activity_signup_count": 0,
+    "activity_checkin_count": 0,
+    "butler_question_count": 0,
+    "escalated_count": 0
+  },
+  "all_source_mini": true,
+  "interaction_rows": [
+    {
+      "interaction_type": "page_view",
+      "source": "mini",
+      "occurred_at": "2026-11-21 10:00:00+00:00",
+      "content": "瀏覽頁面：企業首頁",
+      "escalated": false
+    },
+    {
+      "interaction_type": "page_view",
+      "source": "mini",
+      "occurred_at": "2026-11-22 10:00:00+00:00",
+      "content": "瀏覽頁面：場地列表",
+      "escalated": false
+    },
+    {
+      "interaction_type": "page_view",
+      "source": "mini",
+      "occurred_at": "2026-11-23 10:00:00+00:00",
+      "content": "瀏覽頁面：活動詳情",
+      "escalated": false
+    }
+  ]
+}
