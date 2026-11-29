@@ -1,1 +1,54 @@
-5bCP56iL5bqP5LqS5YuVIOKAlOKAlCDljaHniYflhaflrrnmloflrZfovYnpjIQK77yI5L6b5bmz5Y+wIC8g5a+p5qC46ICF5Lul5paH5a2X5qC45bCN5oiq5ZyW5YWn5a6577yb5oiq5ZyW5pys6auU54K65ZCM5ZCNIC5wbmfvvIkKCj09IOaqlOahiO+8mnNjcmVlbnNob3RzL21pbmktaW50ZXJhY3Rpb24tY2FyZC5wbmcgPT0K5qiZ6aGM77ya5bCP56iL5bqP5LqS5YuVCue1seioiOaciOS7ve+8mjIwMjYtMTEK5LyB5qWt5ZCN56ix77ya5pif5rW35pm66IO96KO96YCg77yI6Jmb5qeL77yJCuS+hua6kOaomeexpO+8muWFqOmDqCBzb3VyY2U9bWluaQoK44CQNiDpoIXoqIjmlbjjgJHvvIjljaHniYfkuIrku6UgNiDlgIvoqIjmlbjmoLzlkYjnj77vvIkKICAxLiDoqo3orYnoga/nuavkurogID0gMQogIDIuIOeZvOW4g+mcgOaxgiAgICA9IDEKICAzLiDmtLvli5XloLHlkI0gICAgPSAyCiAgNC4g5rS75YuV57C95YiwICAgID0gMQogIDUuIOeuoeWutuaPkOWVjyAgICA9IDMKICA2LiDovYnkurrlt6UgICAgICA9IDEKCuWPo+W+keiqquaYju+8iOWNoeeJh+W6lemDqO+8ie+8mgogIOacieaViOS6kuWLlSA9IOiqjeitiSAvIOeZvOW4g+mcgOaxgiAvIOWgseWQjea0u+WLlSAvIOewveWIsCAvIOeuoeWutuaPkOWVj++8jOS4lCBzb3VyY2U9bWluae+8m+e0lOeAj+imveS4jeioiOWFpeOAggoK44CQ5LqS5YuV5piO57Sw6KGo44CR77yIOCDooYzvvIzlhajpg6ggc291cmNlPW1pbmnvvIkKICDkupLli5XpoZ7lnosgICAgICAgICAg5L6G5rqQICAg5pmC6ZaTICAgICAgICAgICAgICAgICDovYnkurrlt6UKICBjZXJ0aWZpY2F0aW9uICAgICBtaW5pICAgMjAyNi0xMS0xNiAxMDowMCAgICAg5ZCmCiAgZGVtYW5kX3B1Ymxpc2ggICAgbWluaSAgIDIwMjYtMTEtMTcgMTA6MDAgICAgIOWQpgogIGFjdGl2aXR5X3NpZ251cCAgIG1pbmkgICAyMDI2LTExLTE4IDEwOjAwICAgICDlkKYKICBhY3Rpdml0eV9zaWdudXAgICBtaW5pICAgMjAyNi0xMS0xOCAxMDowMCAgICAg5ZCmCiAgYWN0aXZpdHlfY2hlY2tpbiAgbWluaSAgIDIwMjYtMTEtMTkgMTA6MDAgICAgIOWQpgogIGJ1dGxlcl9xdWVzdGlvbiAgIG1pbmkgICAyMDI2LTExLTIwIDEwOjAwICAgICDlkKYKICBidXRsZXJfcXVlc3Rpb24gICBtaW5pICAgMjAyNi0xMS0yMSAxMDowMCAgICAg5pivCiAgYnV0bGVyX3F1ZXN0aW9uICAgbWluaSAgIDIwMjYtMTEtMjIgMTA6MDAgICAgIOWQpgoKCj09IOaqlOahiO+8mnNjcmVlbnNob3RzL21pbmktaW50ZXJhY3Rpb24tY2FyZC1icm93c2Utb25seS5wbmcgPT0K5qiZ6aGM77ya5bCP56iL5bqP5LqS5YuVCue1seioiOaciOS7ve+8mjIwMjYtMTEK5LyB5qWt5ZCN56ix77ya6YGg5bGx5ZWG6LK/77yI6Jmb5qeL77yJCuS+hua6kOaomeexpO+8muWFqOmDqCBzb3VyY2U9bWluaQoK44CQNiDpoIXoqIjmlbjjgJHvvIjlsI3nhafntYTvvJrlj6rngI/opr3mnIPlk6HmiYDlnKjkvIHmpa3vvIkKICAxLiDoqo3orYnoga/nuavkurogID0gMAogIDIuIOeZvOW4g+mcgOaxgiAgICA9IDAKICAzLiDmtLvli5XloLHlkI0gICAgPSAwCiAgNC4g5rS75YuV57C95YiwICAgID0gMAogIDUuIOeuoeWutuaPkOWVjyAgICA9IDAKICA2LiDovYnkurrlt6UgICAgICA9IDAKCuWPo+W+keiqquaYju+8iOWNoeeJh+W6lemDqO+8ie+8mgogIOacieaViOS6kuWLlSA9IOiqjeitiSAvIOeZvOW4g+mcgOaxgiAvIOWgseWQjea0u+WLlSAvIOewveWIsCAvIOeuoeWutuaPkOWVj++8jOS4lCBzb3VyY2U9bWluae+8m+e0lOeAj+imveS4jeioiOWFpeOAggoK44CQ5LqS5YuV5piO57Sw6KGo44CR77yIMyDooYzvvIzlhajpg6jngrrntJTngI/opr3vvIkKICDkupLli5XpoZ7lnosgICAgICAgICAg5L6G5rqQICAg5pmC6ZaTICAgICAgICAgICAgICAgICDovYnkurrlt6UKICBwYWdlX3ZpZXcgICAgICAgICBtaW5pICAgMjAyNi0xMS0yMSAxMDowMCAgICAg5ZCmCiAgcGFnZV92aWV3ICAgICAgICAgbWluaSAgIDIwMjYtMTEtMjIgMTA6MDAgICAgIOWQpgogIHBhZ2VfdmlldyAgICAgICAgIG1pbmkgICAyMDI2LTExLTIzIDEwOjAwICAgICDlkKYK
+小程序互動 —— 卡片內容文字轉錄
+（供平台 / 審核者以文字核對截圖內容；截圖本體為同名 .png）
+
+== 檔案：screenshots/mini-interaction-card.png ==
+標題：小程序互動
+統計月份：2026-11
+企業名稱：星海智能製造（虛構）
+來源標籤：全部 source=mini
+
+【6 項計數】（卡片上以 6 個計數格呈現）
+  1. 認證聯繫人  = 1
+  2. 發布需求    = 1
+  3. 活動報名    = 2
+  4. 活動簽到    = 1
+  5. 管家提問    = 3
+  6. 轉人工      = 1
+
+口徑說明（卡片底部）：
+  有效互動 = 認證 / 發布需求 / 報名活動 / 簽到 / 管家提問，且 source=mini；純瀏覽不計入。
+
+【互動明細表】（8 行，全部 source=mini）
+  互動類型          來源   時間                 轉人工
+  certification     mini   2026-11-16 10:00     否
+  demand_publish    mini   2026-11-17 10:00     否
+  activity_signup   mini   2026-11-18 10:00     否
+  activity_signup   mini   2026-11-18 10:00     否
+  activity_checkin  mini   2026-11-19 10:00     否
+  butler_question   mini   2026-11-20 10:00     否
+  butler_question   mini   2026-11-21 10:00     是
+  butler_question   mini   2026-11-22 10:00     否
+
+
+== 檔案：screenshots/mini-interaction-card-browse-only.png ==
+標題：小程序互動
+統計月份：2026-11
+企業名稱：遠山商貿（虛構）
+來源標籤：全部 source=mini
+
+【6 項計數】（對照組：只瀏覽會員所在企業）
+  1. 認證聯繫人  = 0
+  2. 發布需求    = 0
+  3. 活動報名    = 0
+  4. 活動簽到    = 0
+  5. 管家提問    = 0
+  6. 轉人工      = 0
+
+口徑說明（卡片底部）：
+  有效互動 = 認證 / 發布需求 / 報名活動 / 簽到 / 管家提問，且 source=mini；純瀏覽不計入。
+
+【互動明細表】（3 行，全部為純瀏覽）
+  互動類型          來源   時間                 轉人工
+  page_view         mini   2026-11-21 10:00     否
+  page_view         mini   2026-11-22 10:00     否
+  page_view         mini   2026-11-23 10:00     否
