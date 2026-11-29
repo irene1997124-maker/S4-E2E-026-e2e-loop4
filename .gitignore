@@ -1,1 +1,7 @@
-X19weWNhY2hlX18vCioucHlbY29kXQoudmVudi8KLmVudgoucHl0ZXN0X2NhY2hlLwpzY3JlZW5zaG90cy9fY2FyZC5odG1sCiouZWdnLWluZm8vCg==
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+screenshots/_card.html
+*.egg-info/
