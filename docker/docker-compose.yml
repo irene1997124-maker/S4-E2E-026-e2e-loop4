@@ -1,1 +1,50 @@
-IyBTNC1FMkUtMDI2IMK3IOacrOWcsOmpl+itieeSsOWigwojCiMgUG9zdGdyZVNRTCAxNiArIHBndmVjdG9yICsgUmVkaXPvvIzoiIflrqLmiLbnp4HmnInljJbpg6jnvbLlkIzmrL7mioDooZPmo6fjgIIKIwojICAgZG9ja2VyIGNvbXBvc2UgLWYgZG9ja2VyL2RvY2tlci1jb21wb3NlLnltbCB1cCAtZAojICAgZG9ja2VyIGNvbXBvc2UgLWYgZG9ja2VyL2RvY2tlci1jb21wb3NlLnltbCBleGVjIGRiIHBzcWwgLVUgbWVtYmVyX3NwYWNlIC1kIG1lbWJlcl9zcGFjZSAtYyAic2VsZWN0IDEiCiMKIyDmhpHorYnoqqrmmI7vvJrmnKzmqpTmoYjkuI3lkKvku7vkvZXlr4bnorzvvJvmnKzlnLDplovnmbzmjqEgdHJ1c3Qg6KqN6K2J44CCCiMg6YOo572y5Yiw5a6i5oi255Kw5aKD5pmC77yM5a+G56K85LiA5b6L55Sx55Kw5aKD6K6K5pW4IC8gc2VjcmV0IOazqOWFpe+8jOS4jeiQveaqlOahiOOAggojCiMg5rOo5oSP77ya5ZWf5YuV5b6M6KuL562JIHBvc3RncmVzIOWBpeW6t+aqouafpemAmumBjuWGjei3kSBzZWVkIC8gcHl0ZXN044CCCgpzZXJ2aWNlczoKICBkYjoKICAgIGltYWdlOiBwZ3ZlY3Rvci9wZ3ZlY3RvcjpwZzE2CiAgICBjb250YWluZXJfbmFtZTogczRlMmUwMjYtZGIKICAgIGVudmlyb25tZW50OgogICAgICBQT1NUR1JFU19VU0VSOiBtZW1iZXJfc3BhY2UKICAgICAgUE9TVEdSRVNfREI6IG1lbWJlcl9zcGFjZQogICAgICAjIOacrOWcsOmWi+eZvOeUqCB0cnVzdCDoqo3orYnvvIjnhKHlr4bnorzvvInjgILpg6jnvbLmmYLoq4vmlLnnlKggc2VjcmV0IOS4puiorQogICAgICAjIFBPU1RHUkVTX1BBU1NXT1JEIOeSsOWig+iuiuaVuCDigJTigJQg5oaR6K2J5LiN5a+r5q275pa85pys5qqU5qGI44CCCiAgICAgIFBPU1RHUkVTX0hPU1RfQVVUSF9NRVRIT0Q6IHRydXN0CiAgICAgIFRaOiBVVEMKICAgIHBvcnRzOgogICAgICAtICI1NDMyOjU0MzIiCiAgICB2b2x1bWVzOgogICAgICAtIHBnZGF0YTovdmFyL2xpYi9wb3N0Z3Jlc3FsL2RhdGEKICAgIGhlYWx0aGNoZWNrOgogICAgICB0ZXN0OiBbIkNNRC1TSEVMTCIsICJwZ19pc3JlYWR5IC1VIG1lbWJlcl9zcGFjZSAtZCBtZW1iZXJfc3BhY2UiXQogICAgICBpbnRlcnZhbDogM3MKICAgICAgdGltZW91dDogNXMKICAgICAgcmV0cmllczogMjAKICAgIGNvbW1hbmQ6CiAgICAgIC0gcG9zdGdyZXMKICAgICAgLSAtYwogICAgICAtICJ0aW1lem9uZT1VVEMiCgogIHJlZGlzOgogICAgaW1hZ2U6IHJlZGlzOjctYWxwaW5lCiAgICBjb250YWluZXJfbmFtZTogczRlMmUwMjYtcmVkaXMKICAgIHBvcnRzOgogICAgICAtICI2Mzc5OjYzNzkiCiAgICBoZWFsdGhjaGVjazoKICAgICAgdGVzdDogWyJDTUQiLCAicmVkaXMtY2xpIiwgInBpbmciXQogICAgICBpbnRlcnZhbDogM3MKICAgICAgdGltZW91dDogM3MKICAgICAgcmV0cmllczogMjAKCnZvbHVtZXM6CiAgcGdkYXRhOgo=
+# S4-E2E-026 · 本地驗證環境
+#
+# PostgreSQL 16 + pgvector + Redis，與客戶私有化部署同款技術棧。
+#
+#   docker compose -f docker/docker-compose.yml up -d
+#   docker compose -f docker/docker-compose.yml exec db psql -U member_space -d member_space -c "select 1"
+#
+# 憑證說明：本檔案不含任何密碼；本地開發採 trust 認證。
+# 部署到客戶環境時，密碼一律由環境變數 / secret 注入，不落檔案。
+#
+# 注意：啟動後請等 postgres 健康檢查通過再跑 seed / pytest。
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: s4e2e026-db
+    environment:
+      POSTGRES_USER: member_space
+      POSTGRES_DB: member_space
+      # 本地開發用 trust 認證（無密碼）。部署時請改用 secret 並設
+      # POSTGRES_PASSWORD 環境變數 —— 憑證不寫死於本檔案。
+      POSTGRES_HOST_AUTH_METHOD: trust
+      TZ: UTC
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U member_space -d member_space"]
+      interval: 3s
+      timeout: 5s
+      retries: 20
+    command:
+      - postgres
+      - -c
+      - "timezone=UTC"
+
+  redis:
+    image: redis:7-alpine
+    container_name: s4e2e026-redis
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  pgdata:
