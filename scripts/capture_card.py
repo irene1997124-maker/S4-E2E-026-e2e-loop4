@@ -1,1 +1,129 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIKUzQtRTJFLTAyNiDCtyDjgIzlsI/nqIvluo/kupLli5XjgI3ljaHniYfmiKrlnJbvvIhQbGF5d3JpZ2h077yJ44CCCgrlsI3mh4npqZfmlLbmqJnmupbnrKwgMyDmop3vvJrljaHniYfmiKrlnJbkuK3og73nnIvliLAgNiDpoIXoqIjmlbjjgIIKCueUqOazle+8mgogICAgIyDlhYjotbfmnI3li5nvvIjlj6bkuIDlgIvntYLnq6/vvIkKICAgIHV2aWNvcm4gYXBwLm1haW46YXBwIC0tcG9ydCA4MDk5CiAgICAjIOWGjeaIquWclgogICAgcHl0aG9uIHNjcmlwdHMvY2FwdHVyZV9jYXJkLnB5IC0tYmFzZS11cmwgaHR0cDovLzEyNy4wLjAuMTo4MDk5IFwKICAgICAgICAtLW9yZy1pZCA8T1JHX0lEPiAtLXNpdGUtaWQgPFNJVEVfSUQ+IC0tcGVyaW9kIDIwMjYtMTEgXAogICAgICAgIC0tb3V0IHNjcmVlbnNob3RzL21pbmktaW50ZXJhY3Rpb24tY2FyZC5wbmcKCuS6puWPr+S7peWUlOi1t+acjeWLme+8jOebtOaOpeeUseacrOWcsOizh+aWmeW6q+iugOaVuOaTmua4suafk++8mgogICAgcHl0aG9uIHNjcmlwdHMvY2FwdHVyZV9jYXJkLnB5IC0tZnJvbS1kYiAtLW9yZy1pZCA8T1JHX0lEPiAtLXNpdGUtaWQgPFNJVEVfSUQ+IFwKICAgICAgICAtLW91dCBzY3JlZW5zaG90cy9taW5pLWludGVyYWN0aW9uLWNhcmQucG5nCiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGFyZ3BhcnNlCmltcG9ydCBqc29uCmltcG9ydCBvcwppbXBvcnQgc3lzCgpzeXMucGF0aC5pbnNlcnQoMCwgb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKSkpCgoKZGVmIF9mZXRjaF92aWFfYXBpKGJhc2VfdXJsOiBzdHIsIG9yZ19pZDogc3RyLCBzaXRlX2lkOiBzdHIsIHBlcmlvZDogc3RyKSAtPiBkaWN0OgogICAgaW1wb3J0IGh0dHB4CgogICAgciA9IGh0dHB4LmdldCgKICAgICAgICBmIntiYXNlX3VybH0vYXBpL3YxL29yZ3Mve29yZ19pZH0vc2l0ZXMve3NpdGVfaWR9L21pbmktaW50ZXJhY3Rpb25zIiwKICAgICAgICBwYXJhbXM9eyJwZXJpb2QiOiBwZXJpb2R9LAogICAgICAgIHRpbWVvdXQ9MzAsCiAgICApCiAgICByLnJhaXNlX2Zvcl9zdGF0dXMoKQogICAgcmV0dXJuIHIuanNvbigpCgoKZGVmIF9mZXRjaF92aWFfZGIob3JnX2lkOiBzdHIsIHNpdGVfaWQ6IHN0ciwgcGVyaW9kOiBzdHIpIC0+IGRpY3Q6CiAgICBmcm9tIGFwcC5kYiBpbXBvcnQgU2Vzc2lvbkxvY2FsCiAgICBmcm9tIGFwcC5tb2RlbHMgaW1wb3J0IE9yZwogICAgZnJvbSBhcHAuc2VydmljZXMgaW1wb3J0ICgKICAgICAgICBfaW50ZXJhY3Rpb25fcm93cywKICAgICAgICBhbGxfc291cmNlc19hcmVfbWluaSwKICAgICAgICBvcmdfaW50ZXJhY3Rpb25fY291bnRzLAogICAgICAgIHRvX3Jvd3MsCiAgICApCgogICAgd2l0aCBTZXNzaW9uTG9jYWwoKSBhcyBzZXNzaW9uOgogICAgICAgIG9yZyA9IHNlc3Npb24uZ2V0KE9yZywgb3JnX2lkKQogICAgICAgIGlmIG9yZyBpcyBOb25lOgogICAgICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KGYib3JnIHtvcmdfaWR9IOS4jeWtmOWcqCIpCiAgICAgICAgY291bnRzID0gb3JnX2ludGVyYWN0aW9uX2NvdW50cyhzZXNzaW9uLCBvcmdfaWQsIHBlcmlvZCkKICAgICAgICByb3dzID0gX2ludGVyYWN0aW9uX3Jvd3Moc2Vzc2lvbiwgb3JnX2lkPW9yZ19pZCwgcGVyaW9kPXBlcmlvZCkKICAgICAgICByZXR1cm4gewogICAgICAgICAgICAib3JnX2lkIjogc3RyKG9yZ19pZCksCiAgICAgICAgICAgICJzaXRlX2lkIjogc3RyKHNpdGVfaWQpLAogICAgICAgICAgICAib3JnX25hbWUiOiBvcmcubmFtZSwKICAgICAgICAgICAgInBlcmlvZCI6IHBlcmlvZCwKICAgICAgICAgICAgImNvdW50cyI6IGNvdW50cy5hc19kaWN0LAogICAgICAgICAgICAiYWxsX3NvdXJjZV9taW5pIjogYWxsX3NvdXJjZXNfYXJlX21pbmkoc2Vzc2lvbiwgb3JnX2lkLCBwZXJpb2QpLAogICAgICAgICAgICAiaW50ZXJhY3Rpb25fcm93cyI6IFtyLm1vZGVsX2R1bXAoKSBmb3IgciBpbiB0b19yb3dzKHJvd3MpXSwKICAgICAgICB9CgoKZGVmIG1haW4oKSAtPiBpbnQ6CiAgICBwID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249IuaIquWclu+8muWwj+eoi+W6j+S6kuWLleWNoeeJhyIpCiAgICBwLmFkZF9hcmd1bWVudCgiLS1iYXNlLXVybCIsIGRlZmF1bHQ9Imh0dHA6Ly8xMjcuMC4wLjE6ODA5OSIpCiAgICBwLmFkZF9hcmd1bWVudCgiLS1vcmctaWQiLCByZXF1aXJlZD1UcnVlKQogICAgcC5hZGRfYXJndW1lbnQoIi0tc2l0ZS1pZCIsIHJlcXVpcmVkPVRydWUpCiAgICBwLmFkZF9hcmd1bWVudCgiLS1wZXJpb2QiLCBkZWZhdWx0PSIiKQogICAgcC5hZGRfYXJndW1lbnQoIi0tb3V0IiwgZGVmYXVsdD0ic2NyZWVuc2hvdHMvbWluaS1pbnRlcmFjdGlvbi1jYXJkLnBuZyIpCiAgICBwLmFkZF9hcmd1bWVudCgiLS1mcm9tLWRiIiwgYWN0aW9uPSJzdG9yZV90cnVlIiwgaGVscD0i5LiN6LW35pyN5YuZ77yM55u05o6l6K6A5pys5Zyw6LOH5paZ5bqrIikKICAgIGFyZ3MgPSBwLnBhcnNlX2FyZ3MoKQoKICAgIHBlcmlvZCA9IGFyZ3MucGVyaW9kCiAgICBpZiBhcmdzLmZyb21fZGI6CiAgICAgICAgZnJvbSBkYXRldGltZSBpbXBvcnQgZGF0ZXRpbWUsIHRpbWV6b25lCgogICAgICAgIHBlcmlvZCA9IHBlcmlvZCBvciBkYXRldGltZS5ub3codGltZXpvbmUudXRjKS5zdHJmdGltZSgiJVktJW0iKQogICAgICAgIGRhdGEgPSBfZmV0Y2hfdmlhX2RiKGFyZ3Mub3JnX2lkLCBhcmdzLnNpdGVfaWQsIHBlcmlvZCkKICAgIGVsc2U6CiAgICAgICAgaWYgbm90IHBlcmlvZDoKICAgICAgICAgICAgZnJvbSBkYXRldGltZSBpbXBvcnQgZGF0ZXRpbWUsIHRpbWV6b25lCgogICAgICAgICAgICBwZXJpb2QgPSBkYXRldGltZS5ub3codGltZXpvbmUudXRjKS5zdHJmdGltZSgiJVktJW0iKQogICAgICAgIGRhdGEgPSBfZmV0Y2hfdmlhX2FwaShhcmdzLmJhc2VfdXJsLCBhcmdzLm9yZ19pZCwgYXJncy5zaXRlX2lkLCBwZXJpb2QpCgogICAgZnJvbSBhcHAuY2FyZHMgaW1wb3J0IHJlbmRlcl9taW5pX2ludGVyYWN0aW9uX2NhcmQKCiAgICBodG1sID0gcmVuZGVyX21pbmlfaW50ZXJhY3Rpb25fY2FyZCgKICAgICAgICBvcmdfbmFtZT1kYXRhWyJvcmdfbmFtZSJdLAogICAgICAgIHBlcmlvZD1kYXRhWyJwZXJpb2QiXSwKICAgICAgICBjb3VudHM9ZGF0YVsiY291bnRzIl0sCiAgICAgICAgYWxsX3NvdXJjZV9taW5pPWRhdGFbImFsbF9zb3VyY2VfbWluaSJdLAogICAgICAgIGludGVyYWN0aW9uX3Jvd3M9ZGF0YS5nZXQoImludGVyYWN0aW9uX3Jvd3MiKSwKICAgICAgICBvcmdfaWQ9ZGF0YVsib3JnX2lkIl0sCiAgICAgICAgc2l0ZV9pZD1kYXRhWyJzaXRlX2lkIl0sCiAgICApCgogICAgb3MubWFrZWRpcnMob3MucGF0aC5kaXJuYW1lKGFyZ3Mub3V0KSBvciAiLiIsIGV4aXN0X29rPVRydWUpCiAgICB0bXBfaHRtbCA9IG9zLnBhdGguam9pbihvcy5wYXRoLmRpcm5hbWUoYXJncy5vdXQpIG9yICIuIiwgIl9jYXJkLmh0bWwiKQogICAgd2l0aCBvcGVuKHRtcF9odG1sLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpIGFzIGY6CiAgICAgICAgZi53cml0ZShodG1sKQoKICAgIGZyb20gcGxheXdyaWdodC5zeW5jX2FwaSBpbXBvcnQgc3luY19wbGF5d3JpZ2h0CgogICAgd2l0aCBzeW5jX3BsYXl3cmlnaHQoKSBhcyBwdzoKICAgICAgICBicm93c2VyID0gcHcuY2hyb21pdW0ubGF1bmNoKCkKICAgICAgICBwYWdlID0gYnJvd3Nlci5uZXdfcGFnZSh2aWV3cG9ydD17IndpZHRoIjogODA4LCAiaGVpZ2h0IjogOTAwfSwgZGV2aWNlX3NjYWxlX2ZhY3Rvcj0yKQogICAgICAgIHBhZ2UuZ290bygiZmlsZTovLyIgKyBvcy5wYXRoLmFic3BhdGgodG1wX2h0bWwpKQogICAgICAgIHBhZ2Uud2FpdF9mb3JfdGltZW91dCgzMDApCiAgICAgICAgY2FyZCA9IHBhZ2UubG9jYXRvcigiLmNhcmQiKQogICAgICAgIGNhcmQuc2NyZWVuc2hvdChwYXRoPWFyZ3Mub3V0KQogICAgICAgIGJyb3dzZXIuY2xvc2UoKQoKICAgIHdpdGggb3BlbihhcmdzLm91dC5yZXBsYWNlKCIucG5nIiwgIi5qc29uIiksICJ3IiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICBqc29uLmR1bXAoZGF0YSwgZiwgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MiwgZGVmYXVsdD1zdHIpCgogICAgcHJpbnQoZiJbY2FwdHVyZV0g5bey5oiq5ZyWIOKGkiB7YXJncy5vdXR9IikKICAgIHByaW50KGYiW2NhcHR1cmVdIDYg6aCF6KiI5pW4ID0ge2pzb24uZHVtcHMoZGF0YVsnY291bnRzJ10sIGVuc3VyZV9hc2NpaT1GYWxzZSl9IikKICAgIHJldHVybiAwCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHJhaXNlIFN5c3RlbUV4aXQobWFpbigpKQo=
+#!/usr/bin/env python3
+"""
+S4-E2E-026 · 「小程序互動」卡片截圖（Playwright）。
+
+對應驗收標準第 3 條：卡片截圖中能看到 6 項計數。
+
+用法：
+    # 先起服務（另一個終端）
+    uvicorn app.main:app --port 8099
+    # 再截圖
+    python scripts/capture_card.py --base-url http://127.0.0.1:8099 \
+        --org-id <ORG_ID> --site-id <SITE_ID> --period 2026-11 \
+        --out screenshots/mini-interaction-card.png
+
+亦可以唔起服務，直接由本地資料庫讀數據渲染：
+    python scripts/capture_card.py --from-db --org-id <ORG_ID> --site-id <SITE_ID> \
+        --out screenshots/mini-interaction-card.png
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+
+def _fetch_via_api(base_url: str, org_id: str, site_id: str, period: str) -> dict:
+    import httpx
+
+    r = httpx.get(
+        f"{base_url}/api/v1/orgs/{org_id}/sites/{site_id}/mini-interactions",
+        params={"period": period},
+        timeout=30,
+    )
+    r.raise_for_status()
+    return r.json()
+
+
+def _fetch_via_db(org_id: str, site_id: str, period: str) -> dict:
+    from app.db import SessionLocal
+    from app.models import Org
+    from app.services import (
+        _interaction_rows,
+        all_sources_are_mini,
+        org_interaction_counts,
+        to_rows,
+    )
+
+    with SessionLocal() as session:
+        org = session.get(Org, org_id)
+        if org is None:
+            raise SystemExit(f"org {org_id} 不存在")
+        counts = org_interaction_counts(session, org_id, period)
+        rows = _interaction_rows(session, org_id=org_id, period=period)
+        return {
+            "org_id": str(org_id),
+            "site_id": str(site_id),
+            "org_name": org.name,
+            "period": period,
+            "counts": counts.as_dict,
+            "all_source_mini": all_sources_are_mini(session, org_id, period),
+            "interaction_rows": [r.model_dump() for r in to_rows(rows)],
+        }
+
+
+def main() -> int:
+    p = argparse.ArgumentParser(description="截圖：小程序互動卡片")
+    p.add_argument("--base-url", default="http://127.0.0.1:8099")
+    p.add_argument("--org-id", required=True)
+    p.add_argument("--site-id", required=True)
+    p.add_argument("--period", default="")
+    p.add_argument("--out", default="screenshots/mini-interaction-card.png")
+    p.add_argument("--from-db", action="store_true", help="不起服務，直接讀本地資料庫")
+    args = p.parse_args()
+
+    period = args.period
+    if args.from_db:
+        from datetime import datetime, timezone
+
+        period = period or datetime.now(timezone.utc).strftime("%Y-%m")
+        data = _fetch_via_db(args.org_id, args.site_id, period)
+    else:
+        if not period:
+            from datetime import datetime, timezone
+
+            period = datetime.now(timezone.utc).strftime("%Y-%m")
+        data = _fetch_via_api(args.base_url, args.org_id, args.site_id, period)
+
+    from app.cards import render_mini_interaction_card
+
+    html = render_mini_interaction_card(
+        org_name=data["org_name"],
+        period=data["period"],
+        counts=data["counts"],
+        all_source_mini=data["all_source_mini"],
+        interaction_rows=data.get("interaction_rows"),
+        org_id=data["org_id"],
+        site_id=data["site_id"],
+    )
+
+    os.makedirs(os.path.dirname(args.out) or ".", exist_ok=True)
+    tmp_html = os.path.join(os.path.dirname(args.out) or ".", "_card.html")
+    with open(tmp_html, "w", encoding="utf-8") as f:
+        f.write(html)
+
+    from playwright.sync_api import sync_playwright
+
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch()
+        page = browser.new_page(viewport={"width": 808, "height": 900}, device_scale_factor=2)
+        page.goto("file://" + os.path.abspath(tmp_html))
+        page.wait_for_timeout(300)
+        card = page.locator(".card")
+        card.screenshot(path=args.out)
+        browser.close()
+
+    with open(args.out.replace(".png", ".json"), "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2, default=str)
+
+    print(f"[capture] 已截圖 → {args.out}")
+    print(f"[capture] 6 項計數 = {json.dumps(data['counts'], ensure_ascii=False)}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
