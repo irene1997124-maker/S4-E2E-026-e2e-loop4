@@ -1,5 +1,5 @@
 交付內容：**公開 GitHub 倉庫**（可匿名取回，全部交付物在內）https://github.com/irene1997124-maker/S4-E2E-026-e2e-loop4
-commit：`cff7b014aa6680ee8bb94bf3d35552dc0066ac1a`
+commit：`26037a117fad104dcce4f65905751a553d2ed966`
 
 本單為「會員空間平台 · 閉環四：小程序行為回流後的會員畫像與月活核對」端到端聯調與回歸測試切片。交付物包含：用例文件、loop4 場景數據、卡片截圖（2 張）、運行報告（真實命令與原始輸出）、README。
 
@@ -116,7 +116,8 @@ tests/test_loop4.py::test_both_org_cards_render[org_browse_only] PASSED  [100%]
 ```bash
 docker compose -f docker/docker-compose.yml up -d      # PostgreSQL 16 + pgvector + Redis
 python3 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt && playwright install chromium
+pip install -r requirements.txt
+playwright install chromium        # ★ 必要步驟：測試的卡片渲染斷言與截圖都依賴 Chromium
 export DATABASE_URL="postgresql+psycopg://<user>@<host>:5432/<db>"
 export TEST_DATABASE_URL="postgresql+psycopg://<user>@<host>:5432/<test_db>"
 python scripts/seed.py --scenario loop4 --reset --out docs/loop4-seed-result.json
