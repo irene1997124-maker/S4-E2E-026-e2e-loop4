@@ -1,1 +1,103 @@
-IiIiClM0LUUyRS0wMjYgwrcgcHl0ZXN0IOWFseeUqCBmaXh0dXJl44CCCgrnrZbnlaXvvJoKICAtIOa4rOippueUqOeNqOeri+izh+aWmeW6q++8iFRFU1RfREFUQUJBU0VfVVJM77yM5oiWIERBVEFCQVNFX1VSTCArICJfdGVzdCLvvIkKICAtIOavj+WAi+a4rOippiBzZXNzaW9uIOW7uuS4gOasoeihqOOAgeani+mAoOS4gOasoSBsb29wNCDloLTmma8KICAtIEZhc3RBUEkg55SoIGh0dHB4IEFTR0lUcmFuc3BvcnQg6amF5YuV77yI5ZCM6KGM56iL77yM5ZSU5L2/6LW355yf5a+mIHNvY2tldO+8iQoiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBvcwppbXBvcnQgc3lzCgppbXBvcnQgcHl0ZXN0CmZyb20gc3FsYWxjaGVteS5vcm0gaW1wb3J0IFNlc3Npb24KCnN5cy5wYXRoLmluc2VydCgwLCBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpKSkKCiMg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACiMg6Zec6Y2177ya5ris6Kmm5pyf6ZaT77yMYXBwLmRiIOeahCBEQVRBQkFTRV9VUkwg5b+F6aCI5oyH5ZCR5ris6Kmm5bqr44CCCiMgYXBwLmRiIOWcqCBpbXBvcnQg5pmC5bCx5pyDIGJ1aWxkX2VuZ2luZSgp77yM5omA5Lul5ZGi6KOh5LiA5a6a6KaB5ZyoIGltcG9ydCBhcHAuZGIKIyDkuYvliY3mlLnlpb3nkrDlooPorormlbjvvIzlkKbliYcgQVBJ77yI55SoIGFwcC5kYi5TZXNzaW9uTG9jYWzvvInmnIPoroDkuLvluqvvvIwKIyDogIzmuKzoqabos4fmlpnlr6vlnKjmuKzoqabluqsg4oaSIDQwNCAvIOioiOaVuOeCuiAw44CCCiMg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACm9zLmVudmlyb24uc2V0ZGVmYXVsdCgKICAgICJURVNUX0RBVEFCQVNFX1VSTCIsCiAgICAicG9zdGdyZXNxbCtwc3ljb3BnOi8vbWVtYmVyX3NwYWNlQDEyNy4wLjAuMTo1NDMyL21lbWJlcl9zcGFjZV90ZXN0IiwKKQpvcy5lbnZpcm9uWyJEQVRBQkFTRV9VUkwiXSA9IG9zLmVudmlyb25bIlRFU1RfREFUQUJBU0VfVVJMIl0KCmZyb20gYXBwLmRiIGltcG9ydCBidWlsZF9lbmdpbmUgICMgbm9xYTogRTQwMgpmcm9tIGFwcC5tb2RlbHMgaW1wb3J0IEJhc2UgICMgbm9xYTogRTQwMgpmcm9tIHNjcmlwdHMuc2VlZCBpbXBvcnQgc2VlZF9sb29wNCAgIyBub3FhOiBFNDAyCgpmcm9tIHNxbGFsY2hlbXkub3JtIGltcG9ydCBzZXNzaW9ubWFrZXIgICMgbm9xYTogRTQwMgoKCmRlZiBfdGVzdF9kYXRhYmFzZV91cmwoKSAtPiBzdHI6CiAgICByZXR1cm4gb3MuZW52aXJvblsiVEVTVF9EQVRBQkFTRV9VUkwiXS5zdHJpcCgpCgoKQHB5dGVzdC5maXh0dXJlKHNjb3BlPSJzZXNzaW9uIikKZGVmIGVuZ2luZSgpOgogICAgZW5nID0gYnVpbGRfZW5naW5lKF90ZXN0X2RhdGFiYXNlX3VybCgpKQogICAgQmFzZS5tZXRhZGF0YS5kcm9wX2FsbChlbmcpCiAgICBCYXNlLm1ldGFkYXRhLmNyZWF0ZV9hbGwoZW5nKQogICAgeWllbGQgZW5nCiAgICBCYXNlLm1ldGFkYXRhLmRyb3BfYWxsKGVuZykKCgpAcHl0ZXN0LmZpeHR1cmUoc2NvcGU9InNlc3Npb24iKQpkZWYgc2Vzc2lvbl9mYWN0b3J5KGVuZ2luZSk6CiAgICAiIiIKICAgIOa4rOippuWwiOeUqCBTZXNzaW9uIOW3peW7oOOAggoKICAgIOimgem7nu+8muWUlOWPr+S7peeUqCBhcHAuZGIg55qEIG1vZHVsZS1sZXZlbCBTZXNzaW9uTG9jYWzvvIwKICAgIOWboOeCuuS9oiBiaW5kIOS9jyBhcHAuZGIg6aCQ6KitIGVuZ2luZe+8iERBVEFCQVNFX1VSTO+8ie+8jAogICAg6ICM5ris6Kmm6KaB6KGMIFRFU1RfREFUQUJBU0VfVVJMIOKAlOKAlCDlkKbliYfmuKzoqabmnIPlr6vlhaXmraPlvI/luqvjgIIKICAgICIiIgogICAgcmV0dXJuIHNlc3Npb25tYWtlcigKICAgICAgICBiaW5kPWVuZ2luZSwgYXV0b2ZsdXNoPUZhbHNlLCBleHBpcmVfb25fY29tbWl0PUZhbHNlLCBmdXR1cmU9VHJ1ZQogICAgKQoKCkBweXRlc3QuZml4dHVyZShzY29wZT0ic2Vzc2lvbiIpCmRlZiBzY2VuYXJpbyhzZXNzaW9uX2ZhY3RvcnkpIC0+IGRpY3Q6CiAgICAiIiLmp4vpgKDkuIDmrKEgbG9vcDQg5aC05pmv77yM5pW05YCL5ris6KmmIHNlc3Npb24g5YWx55So44CCIiIiCiAgICB3aXRoIHNlc3Npb25fZmFjdG9yeSgpIGFzIHNlc3Npb246CiAgICAgICAgcmVzdWx0ID0gc2VlZF9sb29wNChzZXNzaW9uKQogICAgICAgIHNlc3Npb24uY29tbWl0KCkKICAgIHJldHVybiByZXN1bHQKCgpAcHl0ZXN0LmZpeHR1cmUoKQpkZWYgZGJfc2Vzc2lvbihzZXNzaW9uX2ZhY3RvcnkpIC0+IFNlc3Npb246CiAgICBzZXNzaW9uID0gc2Vzc2lvbl9mYWN0b3J5KCkKICAgIHRyeToKICAgICAgICB5aWVsZCBzZXNzaW9uCiAgICBmaW5hbGx5OgogICAgICAgIHNlc3Npb24uY2xvc2UoKQoKCkBweXRlc3QuZml4dHVyZSgpCmRlZiBjbGllbnQoZW5naW5lLCBzY2VuYXJpbyk6CiAgICAiIiIKICAgIEZhc3RBUEkgVGVzdENsaWVudO+8iHN0YXJsZXR0ZSDmj5DkvpvvvInjgIIKCiAgICDoqLvvvJpodHRweCAwLjI4KyDlmIUgQVNHSVRyYW5zcG9ydCDlt7Lnp7vpmaQgc3luYyBgX19lbnRlcl9fYO+8jAogICAg5omA5Lul5ZCM5q2l5ris6Kmm6KaB55SoIFRlc3RDbGllbnTvvIjlhafpg6jku6UgcG9ydGFsIOmpheWLlSBBU0dJIGFwcO+8ie+8jAogICAg6ICM5LiN5pivIGB3aXRoIGh0dHB4LkNsaWVudCh0cmFuc3BvcnQ9QVNHSVRyYW5zcG9ydChhcHApKWDjgIIKICAgICIiIgogICAgZnJvbSBmYXN0YXBpLnRlc3RjbGllbnQgaW1wb3J0IFRlc3RDbGllbnQKCiAgICBmcm9tIGFwcC5tYWluIGltcG9ydCBhcHAKCiAgICB3aXRoIFRlc3RDbGllbnQoYXBwKSBhcyBjOgogICAgICAgIHlpZWxkIGMKCgpAcHl0ZXN0LmZpeHR1cmUoc2NvcGU9InNlc3Npb24iKQpkZWYgcGVyaW9kKHNjZW5hcmlvKSAtPiBzdHI6CiAgICByZXR1cm4gc2NlbmFyaW9bInBlcmlvZCJdCg==
+"""
+S4-E2E-026 · pytest 共用 fixture。
+
+策略：
+  - 測試用獨立資料庫（TEST_DATABASE_URL，或 DATABASE_URL + "_test"）
+  - 每個測試 session 建一次表、構造一次 loop4 場景
+  - FastAPI 用 httpx ASGITransport 驅動（同行程，唔使起真實 socket）
+"""
+
+from __future__ import annotations
+
+import os
+import sys
+
+import pytest
+from sqlalchemy.orm import Session
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+# ──────────────────────────────────────────────────────────────────────
+# 關鍵：測試期間，app.db 的 DATABASE_URL 必須指向測試庫。
+# app.db 在 import 時就會 build_engine()，所以呢裡一定要在 import app.db
+# 之前改好環境變數，否則 API（用 app.db.SessionLocal）會讀主庫，
+# 而測試資料寫在測試庫 → 404 / 計數為 0。
+# ──────────────────────────────────────────────────────────────────────
+os.environ.setdefault(
+    "TEST_DATABASE_URL",
+    "postgresql+psycopg://member_space@127.0.0.1:5432/member_space_test",
+)
+os.environ["DATABASE_URL"] = os.environ["TEST_DATABASE_URL"]
+
+from app.db import build_engine  # noqa: E402
+from app.models import Base  # noqa: E402
+from scripts.seed import seed_loop4  # noqa: E402
+
+from sqlalchemy.orm import sessionmaker  # noqa: E402
+
+
+def _test_database_url() -> str:
+    return os.environ["TEST_DATABASE_URL"].strip()
+
+
+@pytest.fixture(scope="session")
+def engine():
+    eng = build_engine(_test_database_url())
+    Base.metadata.drop_all(eng)
+    Base.metadata.create_all(eng)
+    yield eng
+    Base.metadata.drop_all(eng)
+
+
+@pytest.fixture(scope="session")
+def session_factory(engine):
+    """
+    測試專用 Session 工廠。
+
+    要點：唔可以用 app.db 的 module-level SessionLocal，
+    因為佢 bind 住 app.db 預設 engine（DATABASE_URL），
+    而測試要行 TEST_DATABASE_URL —— 否則測試會寫入正式庫。
+    """
+    return sessionmaker(
+        bind=engine, autoflush=False, expire_on_commit=False, future=True
+    )
+
+
+@pytest.fixture(scope="session")
+def scenario(session_factory) -> dict:
+    """構造一次 loop4 場景，整個測試 session 共用。"""
+    with session_factory() as session:
+        result = seed_loop4(session)
+        session.commit()
+    return result
+
+
+@pytest.fixture()
+def db_session(session_factory) -> Session:
+    session = session_factory()
+    try:
+        yield session
+    finally:
+        session.close()
+
+
+@pytest.fixture()
+def client(engine, scenario):
+    """
+    FastAPI TestClient（starlette 提供）。
+
+    註：httpx 0.28+ 嘅 ASGITransport 已移除 sync `__enter__`，
+    所以同步測試要用 TestClient（內部以 portal 驅動 ASGI app），
+    而不是 `with httpx.Client(transport=ASGITransport(app))`。
+    """
+    from fastapi.testclient import TestClient
+
+    from app.main import app
+
+    with TestClient(app) as c:
+        yield c
+
+
+@pytest.fixture(scope="session")
+def period(scenario) -> str:
+    return scenario["period"]
