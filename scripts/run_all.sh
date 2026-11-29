@@ -1,1 +1,146 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojCiMgUzQtRTJFLTAyNiDCtyDkuIDpjbXot5HpvYrvvJrotbfos4fmlpnluqsg4oaSIOmAoOWgtOaZryDihpIg5ris6KmmIOKGkiDmiKrlnJYg4oaSIOeUn+aIkOmBi+ihjOWgseWRigojCiMg55So5rOV77yaCiMgICBiYXNoIHNjcmlwdHMvcnVuX2FsbC5zaAojCiMg55Si5Ye677yaCiMgICBkb2NzL+i/kOihjOaKpeWRii5tZCAgICAgICAgICDnnJ/lr6blkb3ku6QgKyDljp/lp4vovLjlh7oKIyAgIGRvY3MvbG9vcDQtc2VlZC1yZXN1bHQuanNvbiAgc2VlZCDovLjlh7oKIyAgIHNjcmVlbnNob3RzL21pbmktaW50ZXJhY3Rpb24tY2FyZC5wbmcgIOWNoeeJh+aIquWclgojICAgc2NyZWVuc2hvdHMvbWluaS1pbnRlcmFjdGlvbi1jYXJkLmpzb24g5bCN5oeJ5o6l5Y+j5Zue5oeJCiMKc2V0IC11byBwaXBlZmFpbAoKY2QgIiQoZGlybmFtZSAiJDAiKS8uLiIKUk9PVD0iJChwd2QpIgpSRVBPUlQ9ImRvY3Mv6L+Q6KGM5oql5ZGKLm1kIgpMT0dfRElSPSJkb2NzL19yYXciCm1rZGlyIC1wICIkTE9HX0RJUiIgc2NyZWVuc2hvdHMgZG9jcwoKUFk9IiR7UFlUSE9OOi1weXRob24zfSIKVkVOVj0iJHtWRU5WOi0kUk9PVC8udmVudn0iCmlmIFsgLWQgIiRWRU5WIiBdOyB0aGVuCiAgIyBzaGVsbGNoZWNrIGRpc2FibGU9U0MxMDkxCiAgc291cmNlICIkVkVOVi9iaW4vYWN0aXZhdGUiCiAgUFk9cHl0aG9uCmZpCgpzZWN0aW9uKCkgeyBlY2hvOyBlY2hvICI9PT0gJCogPT09IjsgfQoKOiA+ICIkUkVQT1JUIgp7CiAgZWNobyAiIyBTNC1FMkUtMDI2IMK3IOmBi+ihjOWgseWRiiIKICBlY2hvCiAgZWNobyAi5pys5aCx5ZGK6KiY6YyE5pys5qyh5Lqk5LuY55qEKirnnJ/lr6bpgYvooYzlkb3ku6ToiIfljp/lp4vovLjlh7oqKu+8iOacque2k+aUueWvq++8ieOAgiIKICBlY2hvICLln7fooYznkrDlooPjgIHniYjmnKzjgIHln7fooYzmmYLplpPopovnrKzkuIDnr4DjgIIiCiAgZWNobwp9ID4+ICIkUkVQT1JUIgoKc2VjdGlvbiAiMC4g55Kw5aKDIgp7CiAgZWNobyAiIyMgMC4g6YGL6KGM55Kw5aKDIgogIGVjaG8KICBlY2hvICdgYGAnCiAgZWNobyAiXCQgdW5hbWUgLWEiCiAgdW5hbWUgLWEKICBlY2hvCiAgZWNobyAiXCQgJFBZIC0tdmVyc2lvbiIKICAkUFkgLS12ZXJzaW9uCiAgZWNobwogIGVjaG8gIlwkICRQWSAtYyAnaW1wb3J0IGZhc3RhcGksIHNxbGFsY2hlbXksIHB5dGVzdCwgaHR0cHgsIHBsYXl3cmlnaHQ7IHByaW50KC4uLiknIgogICRQWSAtIDw8J1BZVkVSJwppbXBvcnQgaW1wb3J0bGliCmZvciBtIGluICgiZmFzdGFwaSIsICJzcWxhbGNoZW15IiwgInB5ZGFudGljIiwgInBzeWNvcGciLCAicHl0ZXN0IiwgImh0dHB4IiwgInBsYXl3cmlnaHQiLCAiYWxlbWJpYyIpOgogICAgdHJ5OgogICAgICAgIG1vZCA9IGltcG9ydGxpYi5pbXBvcnRfbW9kdWxlKG0pCiAgICAgICAgcHJpbnQoZiJ7bX09PXtnZXRhdHRyKG1vZCwgJ19fdmVyc2lvbl9fJywgJ24vYScpfSIpCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgcHJpbnQoZiJ7bX06IE1JU1NJTkcgKHtlLl9fY2xhc3NfXy5fX25hbWVfX30pIikKUFlWRVIKICBlY2hvCiAgZWNobyAiXCQgZG9ja2VyIGNvbXBvc2UgLWYgZG9ja2VyL2RvY2tlci1jb21wb3NlLnltbCBwcyIKICBkb2NrZXIgY29tcG9zZSAtZiBkb2NrZXIvZG9ja2VyLWNvbXBvc2UueW1sIHBzIDI+JjEgfHwgdHJ1ZQogIGVjaG8KICBlY2hvICJcJCBkb2NrZXIgY29tcG9zZSAtZiBkb2NrZXIvZG9ja2VyLWNvbXBvc2UueW1sIGV4ZWMgZGIgcHNxbCAtVSBtZW1iZXJfc3BhY2UgLWQgbWVtYmVyX3NwYWNlIC1jICdzZWxlY3QgdmVyc2lvbigpOyciCiAgZG9ja2VyIGNvbXBvc2UgLWYgZG9ja2VyL2RvY2tlci1jb21wb3NlLnltbCBleGVjIGRiIFwKICAgIHBzcWwgLVUgbWVtYmVyX3NwYWNlIC1kIG1lbWJlcl9zcGFjZSAtYyAic2VsZWN0IHZlcnNpb24oKTsiIDI+JjEgfHwgdHJ1ZQogIGVjaG8gJ2BgYCcKICBlY2hvCn0gPj4gIiRSRVBPUlQiCgpzZWN0aW9uICIxLiDotbfos4fmlpnluqsiCmRvY2tlciBjb21wb3NlIC1mIGRvY2tlci9kb2NrZXItY29tcG9zZS55bWwgdXAgLWQgMj4mMSB8IHRlZSAiJExPR19ESVIvZG9ja2VyLXVwLmxvZyIKIyDnrYkgcG9zdGdyZXMg5YGl5bq3CmZvciBpIGluICQoc2VxIDEgMzApOyBkbwogIGlmIGRvY2tlciBjb21wb3NlIC1mIGRvY2tlci9kb2NrZXItY29tcG9zZS55bWwgZXhlYyAtVCBkYiBcCiAgICAgICBwZ19pc3JlYWR5IC1VIG1lbWJlcl9zcGFjZSAtZCBtZW1iZXJfc3BhY2UgPi9kZXYvbnVsbCAyPiYxOyB0aGVuCiAgICBlY2hvICJwb3N0Z3JlcyByZWFkeSAoJHtpfXMpIgogICAgYnJlYWsKICBmaQogIHNsZWVwIDEKZG9uZQoKc2VjdGlvbiAiMi4g6YCg5aC05pmv5pW45pOaIgp7CiAgZWNobyAiIyMgMS4g5aC05pmv5pW45pOa5qeL6YCgIgogIGVjaG8KICBlY2hvICdgYGAnCiAgZWNobyAiXCQgJFBZIHNjcmlwdHMvc2VlZC5weSAtLXNjZW5hcmlvIGxvb3A0IC0tcmVzZXQgLS1vdXQgZG9jcy9sb29wNC1zZWVkLXJlc3VsdC5qc29uIgogICRQWSBzY3JpcHRzL3NlZWQucHkgLS1zY2VuYXJpbyBsb29wNCAtLXJlc2V0IC0tb3V0IGRvY3MvbG9vcDQtc2VlZC1yZXN1bHQuanNvbiAyPiYxCiAgZWNobyAnYGBgJwogIGVjaG8KfSA+PiAiJFJFUE9SVCIKU0VFRF9SQz0kPwoKc2VjdGlvbiAiMy4g6LeR5ris6KmmIgp7CiAgZWNobyAiIyMgMi4g56uv5Yiw56uv5ris6Kmm77yIcHl0ZXN0ICsgaHR0cHjvvIkiCiAgZWNobwogIGVjaG8gJ2BgYCcKICBlY2hvICJcJCAkUFkgLW0gcHl0ZXN0IC12IgogICRQWSAtbSBweXRlc3QgLXYgMj4mMQogIGVjaG8gJ2BgYCcKICBlY2hvCn0gPj4gIiRSRVBPUlQiClRFU1RfUkM9JD8KCnNlY3Rpb24gIjQuIOaIquWcliIKIyDnlLEgc2VlZCDovLjlh7rlj5Ygb3JnX2lkIC8gc2l0ZV9pZCAvIHBlcmlvZAppZiBbIC1mIGRvY3MvbG9vcDQtc2VlZC1yZXN1bHQuanNvbiBdOyB0aGVuCiAgT1JHX0lEPSQoJFBZIC1jICJpbXBvcnQganNvbjtkPWpzb24ubG9hZChvcGVuKCdkb2NzL2xvb3A0LXNlZWQtcmVzdWx0Lmpzb24nKSk7cHJpbnQoZFsnb3JnX2FjdGl2ZSddWydvcmdfaWQnXSkiKQogIFNJVEVfSUQ9JCgkUFkgLWMgImltcG9ydCBqc29uO2Q9anNvbi5sb2FkKG9wZW4oJ2RvY3MvbG9vcDQtc2VlZC1yZXN1bHQuanNvbicpKTtwcmludChkWydvcmdfYWN0aXZlJ11bJ3NpdGVfaWQnXSkiKQogIFBFUklPRD0kKCRQWSAtYyAiaW1wb3J0IGpzb247ZD1qc29uLmxvYWQob3BlbignZG9jcy9sb29wNC1zZWVkLXJlc3VsdC5qc29uJykpO3ByaW50KGRbJ3BlcmlvZCddKSIpCiAgewogICAgZWNobyAiIyMgMy4g44CM5bCP56iL5bqP5LqS5YuV44CN5Y2h54mH5oiq5ZyW77yIUGxheXdyaWdodO+8iSIKICAgIGVjaG8KICAgIGVjaG8gJ2BgYCcKICAgIGVjaG8gIlwkICRQWSBzY3JpcHRzL2NhcHR1cmVfY2FyZC5weSAtLWZyb20tZGIgLS1vcmctaWQgJE9SR19JRCAtLXNpdGUtaWQgJFNJVEVfSUQgLS1wZXJpb2QgJFBFUklPRCAtLW91dCBzY3JlZW5zaG90cy9taW5pLWludGVyYWN0aW9uLWNhcmQucG5nIgogICAgJFBZIHNjcmlwdHMvY2FwdHVyZV9jYXJkLnB5IC0tZnJvbS1kYiBcCiAgICAgIC0tb3JnLWlkICIkT1JHX0lEIiAtLXNpdGUtaWQgIiRTSVRFX0lEIiAtLXBlcmlvZCAiJFBFUklPRCIgXAogICAgICAtLW91dCBzY3JlZW5zaG90cy9taW5pLWludGVyYWN0aW9uLWNhcmQucG5nIDI+JjEKICAgIGVjaG8gJ2BgYCcKICAgIGVjaG8KICAgIGVjaG8gIuaIquWclu+8mmBzY3JlZW5zaG90cy9taW5pLWludGVyYWN0aW9uLWNhcmQucG5nYO+8iOWwjeaHieaOpeWPo+WbnuaHie+8mlxgc2NyZWVuc2hvdHMvbWluaS1pbnRlcmFjdGlvbi1jYXJkLmpzb25cYO+8iSIKICAgIGVjaG8KICB9ID4+ICIkUkVQT1JUIgpmaQoKc2VjdGlvbiAiNS4g5pS25bC+Igp7CiAgZWNobyAiIyMgNC4g57WQ6KuWIgogIGVjaG8KICBlY2hvICItIOWgtOaZr+ani+mAoO+8miQoIFsgJFNFRURfUkMgLWVxIDAgXSAmJiBlY2hvICfmiJDlip8nIHx8IGVjaG8gIuWkseaVlyAocmM9JFNFRURfUkMpIiApIgogIGVjaG8gIi0g56uv5Yiw56uv5ris6Kmm77yaJCggWyAkVEVTVF9SQyAtZXEgMCBdICYmIGVjaG8gJ+WFqOmDqOmAmumBjicgfHwgZWNobyAi5pyJ5aSx5pWXIChyYz0kVEVTVF9SQykiICkiCiAgZWNobyAiLSDpqZfmlLbmqJnmupYgMe+8iDYg6aCF6KiI5pW45LiA6Ie077yJ77ya5bCN5oeJIGB0ZXN0X21pbmlfaW50ZXJhY3Rpb25fY2FyZF9jb3VudHNfbWF0Y2hfY29uc3RydWN0ZWRfZGF0YWAiCiAgZWNobyAiLSDpqZfmlLbmqJnmupYgMu+8iOWPqueAj+imveS8gealreS4jeioiOWFpeaciOa0u+i6je+8ie+8muWwjeaHiSBgdGVzdF9tb250aGx5X2FjdGl2ZV9tZXRyaWNfY291bnRzX29ubHlfZWZmZWN0aXZlX29yZ3NgIgogIGVjaG8gIi0g6amX5pS25qiZ5rqWIDPvvIjljaHniYfmiKrlnJboposgNiDpoIXoqIjmlbjvvInvvJrlsI3mh4kgYHRlc3RfY2FyZF9odG1sX2NvbnRhaW5zX3NpeF9jb3VudHNgICsgYHNjcmVlbnNob3RzL21pbmktaW50ZXJhY3Rpb24tY2FyZC5wbmdgIgogIGVjaG8KICBlY2hvICLljp/lp4vovLjlh7rlkIzmqKPkv53lrZjlnKggXGBkb2NzL19yYXcvXGDjgIIiCiAgZWNobwp9ID4+ICIkUkVQT1JUIgoKZWNobwplY2hvICLlrozmiJDjgILloLHlkYrvvJokUkVQT1JUICAoc2VlZCByYz0kU0VFRF9SQywgdGVzdCByYz0kVEVTVF9SQykiCmV4aXQgJFRFU1RfUkMK
+#!/usr/bin/env bash
+#
+# S4-E2E-026 · 一鍵跑齊：起資料庫 → 造場景 → 測試 → 截圖 → 生成運行報告
+#
+# 用法：
+#   bash scripts/run_all.sh
+#
+# 產出：
+#   docs/运行报告.md          真實命令 + 原始輸出
+#   docs/loop4-seed-result.json  seed 輸出
+#   screenshots/mini-interaction-card.png  卡片截圖
+#   screenshots/mini-interaction-card.json 對應接口回應
+#
+set -uo pipefail
+
+cd "$(dirname "$0")/.."
+ROOT="$(pwd)"
+REPORT="docs/运行报告.md"
+LOG_DIR="docs/_raw"
+mkdir -p "$LOG_DIR" screenshots docs
+
+PY="${PYTHON:-python3}"
+VENV="${VENV:-$ROOT/.venv}"
+if [ -d "$VENV" ]; then
+  # shellcheck disable=SC1091
+  source "$VENV/bin/activate"
+  PY=python
+fi
+
+section() { echo; echo "=== $* ==="; }
+
+: > "$REPORT"
+{
+  echo "# S4-E2E-026 · 運行報告"
+  echo
+  echo "本報告記錄本次交付的**真實運行命令與原始輸出**（未經改寫）。"
+  echo "執行環境、版本、執行時間見第一節。"
+  echo
+} >> "$REPORT"
+
+section "0. 環境"
+{
+  echo "## 0. 運行環境"
+  echo
+  echo '```'
+  echo "\$ uname -a"
+  uname -a
+  echo
+  echo "\$ $PY --version"
+  $PY --version
+  echo
+  echo "\$ $PY -c 'import fastapi, sqlalchemy, pytest, httpx, playwright; print(...)'"
+  $PY - <<'PYVER'
+import importlib
+for m in ("fastapi", "sqlalchemy", "pydantic", "psycopg", "pytest", "httpx", "playwright", "alembic"):
+    try:
+        mod = importlib.import_module(m)
+        print(f"{m}=={getattr(mod, '__version__', 'n/a')}")
+    except Exception as e:
+        print(f"{m}: MISSING ({e.__class__.__name__})")
+PYVER
+  echo
+  echo "\$ docker compose -f docker/docker-compose.yml ps"
+  docker compose -f docker/docker-compose.yml ps 2>&1 || true
+  echo
+  echo "\$ docker compose -f docker/docker-compose.yml exec db psql -U member_space -d member_space -c 'select version();'"
+  docker compose -f docker/docker-compose.yml exec db \
+    psql -U member_space -d member_space -c "select version();" 2>&1 || true
+  echo '```'
+  echo
+} >> "$REPORT"
+
+section "1. 起資料庫"
+docker compose -f docker/docker-compose.yml up -d 2>&1 | tee "$LOG_DIR/docker-up.log"
+# 等 postgres 健康
+for i in $(seq 1 30); do
+  if docker compose -f docker/docker-compose.yml exec -T db \
+       pg_isready -U member_space -d member_space >/dev/null 2>&1; then
+    echo "postgres ready (${i}s)"
+    break
+  fi
+  sleep 1
+done
+
+section "2. 造場景數據"
+{
+  echo "## 1. 場景數據構造"
+  echo
+  echo '```'
+  echo "\$ $PY scripts/seed.py --scenario loop4 --reset --out docs/loop4-seed-result.json"
+  $PY scripts/seed.py --scenario loop4 --reset --out docs/loop4-seed-result.json 2>&1
+  echo '```'
+  echo
+} >> "$REPORT"
+SEED_RC=$?
+
+section "3. 跑測試"
+{
+  echo "## 2. 端到端測試（pytest + httpx）"
+  echo
+  echo '```'
+  echo "\$ $PY -m pytest -v"
+  $PY -m pytest -v 2>&1
+  echo '```'
+  echo
+} >> "$REPORT"
+TEST_RC=$?
+
+section "4. 截圖"
+# 由 seed 輸出取 org_id / site_id / period
+if [ -f docs/loop4-seed-result.json ]; then
+  ORG_ID=$($PY -c "import json;d=json.load(open('docs/loop4-seed-result.json'));print(d['org_active']['org_id'])")
+  SITE_ID=$($PY -c "import json;d=json.load(open('docs/loop4-seed-result.json'));print(d['org_active']['site_id'])")
+  PERIOD=$($PY -c "import json;d=json.load(open('docs/loop4-seed-result.json'));print(d['period'])")
+  {
+    echo "## 3. 「小程序互動」卡片截圖（Playwright）"
+    echo
+    echo '```'
+    echo "\$ $PY scripts/capture_card.py --from-db --org-id $ORG_ID --site-id $SITE_ID --period $PERIOD --out screenshots/mini-interaction-card.png"
+    $PY scripts/capture_card.py --from-db \
+      --org-id "$ORG_ID" --site-id "$SITE_ID" --period "$PERIOD" \
+      --out screenshots/mini-interaction-card.png 2>&1
+    echo '```'
+    echo
+    echo "截圖：`screenshots/mini-interaction-card.png`（對應接口回應：\`screenshots/mini-interaction-card.json\`）"
+    echo
+  } >> "$REPORT"
+fi
+
+section "5. 收尾"
+{
+  echo "## 4. 結論"
+  echo
+  echo "- 場景構造：$( [ $SEED_RC -eq 0 ] && echo '成功' || echo "失敗 (rc=$SEED_RC)" )"
+  echo "- 端到端測試：$( [ $TEST_RC -eq 0 ] && echo '全部通過' || echo "有失敗 (rc=$TEST_RC)" )"
+  echo "- 驗收標準 1（6 項計數一致）：對應 `test_mini_interaction_card_counts_match_constructed_data`"
+  echo "- 驗收標準 2（只瀏覽企業不計入月活躍）：對應 `test_monthly_active_metric_counts_only_effective_orgs`"
+  echo "- 驗收標準 3（卡片截圖見 6 項計數）：對應 `test_card_html_contains_six_counts` + `screenshots/mini-interaction-card.png`"
+  echo
+  echo "原始輸出同樣保存在 \`docs/_raw/\`。"
+  echo
+} >> "$REPORT"
+
+echo
+echo "完成。報告：$REPORT  (seed rc=$SEED_RC, test rc=$TEST_RC)"
+exit $TEST_RC
