@@ -1,1 +1,73 @@
-ewogICJvcmdfaWQiOiAiYmE1MGUxYjctOTUxYy00YjU5LTg4ZmYtNTA4NmIzZTM2YTE5IiwKICAic2l0ZV9pZCI6ICI3ZDYzYzRjYy1mNDM2LTRlNGMtODI3OC03ODA0MzY1NDY5ODQiLAogICJvcmdfbmFtZSI6ICLmmJ/mtbfmmbrog73oo73pgKDvvIjomZvmp4vvvIkiLAogICJwZXJpb2QiOiAiMjAyNi0xMSIsCiAgImNvdW50cyI6IHsKICAgICJjZXJ0aWZpZWRfbWVtYmVyX2NvdW50IjogMSwKICAgICJkZW1hbmRfY291bnQiOiAxLAogICAgImFjdGl2aXR5X3NpZ251cF9jb3VudCI6IDIsCiAgICAiYWN0aXZpdHlfY2hlY2tpbl9jb3VudCI6IDEsCiAgICAiYnV0bGVyX3F1ZXN0aW9uX2NvdW50IjogMywKICAgICJlc2NhbGF0ZWRfY291bnQiOiAxCiAgfSwKICAiYWxsX3NvdXJjZV9taW5pIjogdHJ1ZSwKICAiaW50ZXJhY3Rpb25fcm93cyI6IFsKICAgIHsKICAgICAgImludGVyYWN0aW9uX3R5cGUiOiAiY2VydGlmaWNhdGlvbiIsCiAgICAgICJzb3VyY2UiOiAibWluaSIsCiAgICAgICJvY2N1cnJlZF9hdCI6ICIyMDI2LTExLTE2IDEwOjAwOjAwKzAwOjAwIiwKICAgICAgImNvbnRlbnQiOiAi5LyB5qWt6LOH6LOq6KqN6K2J6YCa6YGOIiwKICAgICAgImVzY2FsYXRlZCI6IGZhbHNlCiAgICB9LAogICAgewogICAgICAiaW50ZXJhY3Rpb25fdHlwZSI6ICJkZW1hbmRfcHVibGlzaCIsCiAgICAgICJzb3VyY2UiOiAibWluaSIsCiAgICAgICJvY2N1cnJlZF9hdCI6ICIyMDI2LTExLTE3IDEwOjAwOjAwKzAwOjAwIiwKICAgICAgImNvbnRlbnQiOiAi55m85biD6ZyA5rGC77ya5bCL5om+57K+5a+G57WQ5qeL5Lu25L6b5oeJ5ZWGIiwKICAgICAgImVzY2FsYXRlZCI6IGZhbHNlCiAgICB9LAogICAgewogICAgICAiaW50ZXJhY3Rpb25fdHlwZSI6ICJhY3Rpdml0eV9zaWdudXAiLAogICAgICAic291cmNlIjogIm1pbmkiLAogICAgICAib2NjdXJyZWRfYXQiOiAiMjAyNi0xMS0xOCAxMDowMDowMCswMDowMCIsCiAgICAgICJjb250ZW50IjogIuWgseWQjea0u+WLle+8muS+m+mcgOimi+mdouacgyDCtyDlsIjloLQiLAogICAgICAiZXNjYWxhdGVkIjogZmFsc2UKICAgIH0sCiAgICB7CiAgICAgICJpbnRlcmFjdGlvbl90eXBlIjogImFjdGl2aXR5X3NpZ251cCIsCiAgICAgICJzb3VyY2UiOiAibWluaSIsCiAgICAgICJvY2N1cnJlZF9hdCI6ICIyMDI2LTExLTE4IDEwOjAwOjAwKzAwOjAwIiwKICAgICAgImNvbnRlbnQiOiAi5aCx5ZCN5rS75YuV77ya55Si5qWt5bCN5o6l5pyDIMK3IOeni+Wto+WgtCIsCiAgICAgICJlc2NhbGF0ZWQiOiBmYWxzZQogICAgfSwKICAgIHsKICAgICAgImludGVyYWN0aW9uX3R5cGUiOiAiYWN0aXZpdHlfY2hlY2tpbiIsCiAgICAgICJzb3VyY2UiOiAibWluaSIsCiAgICAgICJvY2N1cnJlZF9hdCI6ICIyMDI2LTExLTE5IDEwOjAwOjAwKzAwOjAwIiwKICAgICAgImNvbnRlbnQiOiAi57C95Yiw77ya55Si5qWt5bCN5o6l5pyDIMK3IOeni+Wto+WgtCIsCiAgICAgICJlc2NhbGF0ZWQiOiBmYWxzZQogICAgfSwKICAgIHsKICAgICAgImludGVyYWN0aW9uX3R5cGUiOiAiYnV0bGVyX3F1ZXN0aW9uIiwKICAgICAgInNvdXJjZSI6ICJtaW5pIiwKICAgICAgIm9jY3VycmVkX2F0IjogIjIwMjYtMTEtMjAgMTA6MDA6MDArMDA6MDAiLAogICAgICAiY29udGVudCI6ICLmg7Pkuobop6PmtLvli5XloLHlkI3lvoznmoTloLTlnLDlronmjpIiLAogICAgICAiZXNjYWxhdGVkIjogZmFsc2UKICAgIH0sCiAgICB7CiAgICAgICJpbnRlcmFjdGlvbl90eXBlIjogImJ1dGxlcl9xdWVzdGlvbiIsCiAgICAgICJzb3VyY2UiOiAibWluaSIsCiAgICAgICJvY2N1cnJlZF9hdCI6ICIyMDI2LTExLTIxIDEwOjAwOjAwKzAwOjAwIiwKICAgICAgImNvbnRlbnQiOiAi6KuL5Y2U5Yqp5bCN5o6l5ZCM6aGe55Si5qWt55qE5LiK5LiL5ri46LOH5rqQIiwKICAgICAgImVzY2FsYXRlZCI6IHRydWUKICAgIH0sCiAgICB7CiAgICAgICJpbnRlcmFjdGlvbl90eXBlIjogImJ1dGxlcl9xdWVzdGlvbiIsCiAgICAgICJzb3VyY2UiOiAibWluaSIsCiAgICAgICJvY2N1cnJlZF9hdCI6ICIyMDI2LTExLTIyIDEwOjAwOjAwKzAwOjAwIiwKICAgICAgImNvbnRlbnQiOiAi6ZyA5rGC55m85biD5b6M5aSa5LmF5pyD5pyJ5o6o6Jam5L6b5oeJ5ZWG77yfIiwKICAgICAgImVzY2FsYXRlZCI6IGZhbHNlCiAgICB9CiAgXQp9
+{
+  "org_id": "ba50e1b7-951c-4b59-88ff-5086b3e36a19",
+  "site_id": "7d63c4cc-f436-4e4c-8278-780436546984",
+  "org_name": "星海智能製造（虛構）",
+  "period": "2026-11",
+  "counts": {
+    "certified_member_count": 1,
+    "demand_count": 1,
+    "activity_signup_count": 2,
+    "activity_checkin_count": 1,
+    "butler_question_count": 3,
+    "escalated_count": 1
+  },
+  "all_source_mini": true,
+  "interaction_rows": [
+    {
+      "interaction_type": "certification",
+      "source": "mini",
+      "occurred_at": "2026-11-16 10:00:00+00:00",
+      "content": "企業資質認證通過",
+      "escalated": false
+    },
+    {
+      "interaction_type": "demand_publish",
+      "source": "mini",
+      "occurred_at": "2026-11-17 10:00:00+00:00",
+      "content": "發布需求：尋找精密結構件供應商",
+      "escalated": false
+    },
+    {
+      "interaction_type": "activity_signup",
+      "source": "mini",
+      "occurred_at": "2026-11-18 10:00:00+00:00",
+      "content": "報名活動：供需見面會 · 專場",
+      "escalated": false
+    },
+    {
+      "interaction_type": "activity_signup",
+      "source": "mini",
+      "occurred_at": "2026-11-18 10:00:00+00:00",
+      "content": "報名活動：產業對接會 · 秋季場",
+      "escalated": false
+    },
+    {
+      "interaction_type": "activity_checkin",
+      "source": "mini",
+      "occurred_at": "2026-11-19 10:00:00+00:00",
+      "content": "簽到：產業對接會 · 秋季場",
+      "escalated": false
+    },
+    {
+      "interaction_type": "butler_question",
+      "source": "mini",
+      "occurred_at": "2026-11-20 10:00:00+00:00",
+      "content": "想了解活動報名後的場地安排",
+      "escalated": false
+    },
+    {
+      "interaction_type": "butler_question",
+      "source": "mini",
+      "occurred_at": "2026-11-21 10:00:00+00:00",
+      "content": "請協助對接同類產業的上下游資源",
+      "escalated": true
+    },
+    {
+      "interaction_type": "butler_question",
+      "source": "mini",
+      "occurred_at": "2026-11-22 10:00:00+00:00",
+      "content": "需求發布後多久會有推薦供應商？",
+      "escalated": false
+    }
+  ]
+}
