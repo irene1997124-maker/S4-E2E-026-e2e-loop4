@@ -1,1 +1,235 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIKUzQtRTJFLTAyNiDCtyDloLTmma/mlbjmk5rmp4vpgKDlmajjgIIKCueUqOazle+8mgogICAgcHl0aG9uIHNjcmlwdHMvc2VlZC5weSAtLXNjZW5hcmlvIGxvb3A0CiAgICBweXRob24gc2NyaXB0cy9zZWVkLnB5IC0tc2NlbmFyaW8gbG9vcDQgLS1yZXNldAoKYC0tc2NlbmFyaW8gbG9vcDRgIOS+neW3peWWruOAjOWJjee9ruaVuOaTmuOAjeauteiQveani+mAoO+8mgoKICDkvIHmpa0gQe+8iG9yZ19hY3RpdmUgLyBzaXRlX2FjdGl2Ze+8icK3IOacg+WToSBNMe+8iOS6kuWLleacg+WToe+8iQogICAgLSDlrozmiJDoqo3orYkgMSDmrKEKICAgIC0g55m85biD6ZyA5rGCIDEg5qKdCiAgICAtIOWgseWQjea0u+WLlSAyIOWgtO+8iOWFtuS4rSAxIOWgtOewveWIsO+8iQogICAgLSDnrqHlrrbmj5DllY8gMyDmrKHvvIjlhbbkuK0gMSDmrKHovYnkurrlt6XvvIkKCiAg5LyB5qWtIELvvIhvcmdfYnJvd3NlIC8gc2l0ZV9icm93c2XvvInCtyDmnIPlk6EgTTLvvIjlj6rngI/opr3vvIkKICAgIC0g5Y+q54CP6Ka96aCB6Z2i77yM54Sh5YW25LuW5pON5L2cCiAgICAtIOaJgOWcqOS8gealreeVtuaciOeEoeWFtuS7luS6kuWLlQoK5omA5pyJ5LqS5YuVIHNvdXJjZT1taW5p44CC5pW45pOa5YWo6YOo6Jmb5qeL77yM5LiN5ZCr5Lu75L2V55yf5a+m5YCL5Lq65oiW5LyB5qWt5L+h5oGv44CCCuS6kuWLleaZgumWk+WFqOmDqOiQveWcqOOAjOeVtuaciOOAje+8iOS7pSBzZWVkIOWft+ihjOeVtuWkqeaJgOWcqOaciOS7veioiO+8ie+8jArku6Xkvr/mnIjmtLvouo3mjIfmqJnmjInnlbbmnIjntbHoqIjjgIIKIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IG9zCmltcG9ydCBzeXMKaW1wb3J0IHV1aWQKZnJvbSBkYXRldGltZSBpbXBvcnQgZGF0ZXRpbWUsIHRpbWVkZWx0YSwgdGltZXpvbmUKCiMg5YWB6Kix5LulIGBweXRob24gc2NyaXB0cy9zZWVkLnB5YCDnm7TmjqXln7fooYwKc3lzLnBhdGguaW5zZXJ0KDAsIG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkpKQoKZnJvbSBzcWxhbGNoZW15Lm9ybSBpbXBvcnQgU2Vzc2lvbiAgIyBub3FhOiBFNDAyCgpmcm9tIGFwcC5kYiBpbXBvcnQgU2Vzc2lvbkxvY2FsLCBidWlsZF9lbmdpbmUgICMgbm9xYTogRTQwMgpmcm9tIGFwcC5tb2RlbHMgaW1wb3J0ICggICMgbm9xYTogRTQwMgogICAgQWN0aXZpdHksCiAgICBBY3Rpdml0eUNoZWNraW4sCiAgICBBY3Rpdml0eVNpZ251cCwKICAgIEJhc2UsCiAgICBCdXRsZXJRdWVzdGlvbiwKICAgIERlbWFuZCwKICAgIE1lbWJlciwKICAgIE1lbWJlckNlcnRpZmljYXRpb24sCiAgICBNZW1iZXJJbnRlcmFjdGlvbiwKICAgIE9yZywKKQoKU0NFTkFSSU9fTE9PUDQgPSAibG9vcDQiCgojOiDmnJ/mnJvlgLzvvIjlr6vlhaXmuKzoqabnlKjvvJvmuKzoqabmqpTmnIPnlKjlkIzkuIDntYTmlbjlrZfmlrfoqIDvvIkKRVhQRUNURURfQ09VTlRTID0gewogICAgImNlcnRpZmllZF9tZW1iZXJfY291bnQiOiAxLAogICAgImRlbWFuZF9jb3VudCI6IDEsCiAgICAiYWN0aXZpdHlfc2lnbnVwX2NvdW50IjogMiwKICAgICJhY3Rpdml0eV9jaGVja2luX2NvdW50IjogMSwKICAgICJidXRsZXJfcXVlc3Rpb25fY291bnQiOiAzLAogICAgImVzY2FsYXRlZF9jb3VudCI6IDEsCn0KCgpkZWYgX21vbnRoX3N0YXJ0KGRheXNfYWdvOiBpbnQgPSA1KSAtPiBkYXRldGltZToKICAgICIiIueVtuaciOWFp+OAgei3neS7iiBkYXlzX2FnbyDml6XnmoQgVVRDIOaZgumWk++8iOeiuuS/neiQveWcqOeVtuaciO+8ieOAgiIiIgogICAgbm93ID0gZGF0ZXRpbWUubm93KHRpbWV6b25lLnV0YykKICAgIGRheSA9IG1heCgxLCBub3cuZGF5IC0gZGF5c19hZ28pCiAgICByZXR1cm4gbm93LnJlcGxhY2UoZGF5PWRheSwgaG91cj0xMCwgbWludXRlPTAsIHNlY29uZD0wLCBtaWNyb3NlY29uZD0wKQoKCmRlZiBzZWVkX2xvb3A0KHNlc3Npb246IFNlc3Npb24pIC0+IGRpY3Q6CiAgICAiIiLmp4vpgKAgbG9vcDQg5aC05pmv44CC5Zue5YKz5ZCE54mp5Lu2IGlkIOaWueS+v+W+jOe6jOaWt+iogOOAgiIiIgogICAgbm93ID0gZGF0ZXRpbWUubm93KHRpbWV6b25lLnV0YykKICAgIHBlcmlvZCA9IG5vdy5zdHJmdGltZSgiJVktJW0iKQoKICAgIG9yZ19hX2lkLCBzaXRlX2FfaWQgPSB1dWlkLnV1aWQ0KCksIHV1aWQudXVpZDQoKQogICAgb3JnX2JfaWQsIHNpdGVfYl9pZCA9IHV1aWQudXVpZDQoKSwgdXVpZC51dWlkNCgpCgogICAgb3JnX2EgPSBPcmcoCiAgICAgICAgaWQ9b3JnX2FfaWQsIG9yZ19pZD1vcmdfYV9pZCwgc2l0ZV9pZD1zaXRlX2FfaWQsCiAgICAgICAgbmFtZT0i5pif5rW35pm66IO96KO96YCg77yI6Jmb5qeL77yJIiwgc3RhdHVzPSJhY3RpdmUiLCBzY2VuYXJpb190YWc9Imxvb3A0X2FjdGl2ZSIsCiAgICApCiAgICBvcmdfYiA9IE9yZygKICAgICAgICBpZD1vcmdfYl9pZCwgb3JnX2lkPW9yZ19iX2lkLCBzaXRlX2lkPXNpdGVfYl9pZCwKICAgICAgICBuYW1lPSLpgaDlsbHllYbosr/vvIjomZvmp4vvvIkiLCBzdGF0dXM9ImFjdGl2ZSIsIHNjZW5hcmlvX3RhZz0ibG9vcDRfYnJvd3NlX29ubHkiLAogICAgKQogICAgc2Vzc2lvbi5hZGRfYWxsKFtvcmdfYSwgb3JnX2JdKQoKICAgIG0xID0gTWVtYmVyKAogICAgICAgIGlkPXV1aWQudXVpZDQoKSwgb3JnX2lkPW9yZ19hX2lkLCBzaXRlX2lkPXNpdGVfYV9pZCwKICAgICAgICBuYW1lPSLmnpfnpLrkvosiLCBwaG9uZT0iMTM4MDAwMDAwMDEiLCBzdGF0dXM9ImFjdGl2ZSIsCiAgICAgICAgbGV2ZWw9ImdvbGQiLCBzY2VuYXJpb190YWc9Imxvb3A0X2ludGVyYWN0aXZlX21lbWJlciIsCiAgICApCiAgICBtMiA9IE1lbWJlcigKICAgICAgICBpZD11dWlkLnV1aWQ0KCksIG9yZ19pZD1vcmdfYl9pZCwgc2l0ZV9pZD1zaXRlX2JfaWQsCiAgICAgICAgbmFtZT0i5ZGo56S65L6LIiwgcGhvbmU9IjEzODAwMDAwMDAyIiwgc3RhdHVzPSJhY3RpdmUiLAogICAgICAgIGxldmVsPSJub3JtYWwiLCBzY2VuYXJpb190YWc9Imxvb3A0X2Jyb3dzZV9vbmx5X21lbWJlciIsCiAgICApCiAgICBzZXNzaW9uLmFkZF9hbGwoW20xLCBtMl0pCiAgICBzZXNzaW9uLmZsdXNoKCkKCiAgICBpbnRlcmFjdGlvbnM6IGxpc3RbTWVtYmVySW50ZXJhY3Rpb25dID0gW10KCiAgICBkZWYgYWRkX2ludGVyYWN0aW9uKG1lbWJlciwgaXR5cGUsIGNvbnRlbnQsIG9jY3VycmVkX2F0LCAqLCByZWZfaWQ9Tm9uZSwKICAgICAgICAgICAgICAgICAgICAgICAgZXNjYWxhdGVkPUZhbHNlKToKICAgICAgICByb3cgPSBNZW1iZXJJbnRlcmFjdGlvbigKICAgICAgICAgICAgaWQ9dXVpZC51dWlkNCgpLCBvcmdfaWQ9bWVtYmVyLm9yZ19pZCwgc2l0ZV9pZD1tZW1iZXIuc2l0ZV9pZCwKICAgICAgICAgICAgbWVtYmVyX2lkPW1lbWJlci5pZCwgaW50ZXJhY3Rpb25fdHlwZT1pdHlwZSwgc291cmNlPSJtaW5pIiwKICAgICAgICAgICAgY29udGVudD1jb250ZW50LCByZWZfaWQ9cmVmX2lkLCBlc2NhbGF0ZWQ9ZXNjYWxhdGVkLAogICAgICAgICAgICBvY2N1cnJlZF9hdD1vY2N1cnJlZF9hdCwgY3JlYXRlZF9ieT0ic2VlZCIsCiAgICAgICAgKQogICAgICAgIGludGVyYWN0aW9ucy5hcHBlbmQocm93KQogICAgICAgIHNlc3Npb24uYWRkKHJvdykKICAgICAgICByZXR1cm4gcm93CgogICAgIyDilIDilIAg5LyB5qWtIEEgLyDmnIPlk6EgTTEg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACiAgICBjZXJ0ID0gTWVtYmVyQ2VydGlmaWNhdGlvbigKICAgICAgICBpZD11dWlkLnV1aWQ0KCksIG9yZ19pZD1vcmdfYV9pZCwgc2l0ZV9pZD1zaXRlX2FfaWQsIG1lbWJlcl9pZD1tMS5pZCwKICAgICAgICBjZXJ0aWZpY2F0aW9uX3R5cGU9ImNvbXBhbnkiLCBzdGF0dXM9ImFwcHJvdmVkIiwgY3JlYXRlZF9ieT0ic2VlZCIsCiAgICApCiAgICBzZXNzaW9uLmFkZChjZXJ0KQogICAgYWRkX2ludGVyYWN0aW9uKG0xLCAiY2VydGlmaWNhdGlvbiIsICLkvIHmpa3os4fos6roqo3orYnpgJrpgY4iLAogICAgICAgICAgICAgICAgICAgIF9tb250aF9zdGFydCgxMiksIHJlZl9pZD1jZXJ0LmlkKQoKICAgIGRlbWFuZCA9IERlbWFuZCgKICAgICAgICBpZD11dWlkLnV1aWQ0KCksIG9yZ19pZD1vcmdfYV9pZCwgc2l0ZV9pZD1zaXRlX2FfaWQsIG1lbWJlcl9pZD1tMS5pZCwKICAgICAgICB0aXRsZT0i5bCL5om+57K+5a+G57WQ5qeL5Lu25L6b5oeJ5ZWGIiwgYW1vdW50X2NlbnRzPTEyMDAwMDAwLCBzdGF0dXM9Im9wZW4iLAogICAgICAgIGNyZWF0ZWRfYnk9InNlZWQiLAogICAgKQogICAgc2Vzc2lvbi5hZGQoZGVtYW5kKQogICAgYWRkX2ludGVyYWN0aW9uKG0xLCAiZGVtYW5kX3B1Ymxpc2giLCAi55m85biD6ZyA5rGC77ya5bCL5om+57K+5a+G57WQ5qeL5Lu25L6b5oeJ5ZWGIiwKICAgICAgICAgICAgICAgICAgICBfbW9udGhfc3RhcnQoMTEpLCByZWZfaWQ9ZGVtYW5kLmlkKQoKICAgIGFjdDEgPSBBY3Rpdml0eSgKICAgICAgICBpZD11dWlkLnV1aWQ0KCksIG9yZ19pZD1vcmdfYV9pZCwgc2l0ZV9pZD1zaXRlX2FfaWQsCiAgICAgICAgdGl0bGU9IueUoualreWwjeaOpeacgyDCtyDnp4vlraPloLQiLCBzdGF0dXM9Im9wZW4iLCBjcmVhdGVkX2J5PSJzZWVkIiwKICAgICkKICAgIGFjdDIgPSBBY3Rpdml0eSgKICAgICAgICBpZD11dWlkLnV1aWQ0KCksIG9yZ19pZD1vcmdfYV9pZCwgc2l0ZV9pZD1zaXRlX2FfaWQsCiAgICAgICAgdGl0bGU9IuS+m+mcgOimi+mdouacgyDCtyDlsIjloLQiLCBzdGF0dXM9Im9wZW4iLCBjcmVhdGVkX2J5PSJzZWVkIiwKICAgICkKICAgIHNlc3Npb24uYWRkX2FsbChbYWN0MSwgYWN0Ml0pCiAgICBzZXNzaW9uLmZsdXNoKCkKCiAgICBmb3IgYWN0IGluIChhY3QxLCBhY3QyKToKICAgICAgICBzaWdudXAgPSBBY3Rpdml0eVNpZ251cCgKICAgICAgICAgICAgaWQ9dXVpZC51dWlkNCgpLCBvcmdfaWQ9b3JnX2FfaWQsIHNpdGVfaWQ9c2l0ZV9hX2lkLAogICAgICAgICAgICBhY3Rpdml0eV9pZD1hY3QuaWQsIG1lbWJlcl9pZD1tMS5pZCwgY3JlYXRlZF9ieT0ic2VlZCIsCiAgICAgICAgKQogICAgICAgIHNlc3Npb24uYWRkKHNpZ251cCkKICAgICAgICBhZGRfaW50ZXJhY3Rpb24obTEsICJhY3Rpdml0eV9zaWdudXAiLCBmIuWgseWQjea0u+WLle+8mnthY3QudGl0bGV9IiwKICAgICAgICAgICAgICAgICAgICAgICAgX21vbnRoX3N0YXJ0KDEwKSwgcmVmX2lkPWFjdC5pZCkKCiAgICBjaGVja2luID0gQWN0aXZpdHlDaGVja2luKAogICAgICAgIGlkPXV1aWQudXVpZDQoKSwgb3JnX2lkPW9yZ19hX2lkLCBzaXRlX2lkPXNpdGVfYV9pZCwKICAgICAgICBhY3Rpdml0eV9pZD1hY3QxLmlkLCBtZW1iZXJfaWQ9bTEuaWQsIGNyZWF0ZWRfYnk9InNlZWQiLAogICAgKQogICAgc2Vzc2lvbi5hZGQoY2hlY2tpbikKICAgIGFkZF9pbnRlcmFjdGlvbihtMSwgImFjdGl2aXR5X2NoZWNraW4iLCBmIuewveWIsO+8mnthY3QxLnRpdGxlfSIsCiAgICAgICAgICAgICAgICAgICAgX21vbnRoX3N0YXJ0KDkpLCByZWZfaWQ9YWN0MS5pZCkKCiAgICBxdWVzdGlvbnMgPSBbCiAgICAgICAgKCLmg7Pkuobop6PmtLvli5XloLHlkI3lvoznmoTloLTlnLDlronmjpIiLCBGYWxzZSksCiAgICAgICAgKCLoq4vljZTliqnlsI3mjqXlkIzpoZ7nlKLmpa3nmoTkuIrkuIvmuLjos4fmupAiLCBUcnVlKSwKICAgICAgICAoIumcgOaxgueZvOW4g+W+jOWkmuS5heacg+acieaOqOiWpuS+m+aHieWVhu+8nyIsIEZhbHNlKSwKICAgIF0KICAgIGZvciBpLCAocSwgZXNjKSBpbiBlbnVtZXJhdGUocXVlc3Rpb25zKToKICAgICAgICBicSA9IEJ1dGxlclF1ZXN0aW9uKAogICAgICAgICAgICBpZD11dWlkLnV1aWQ0KCksIG9yZ19pZD1vcmdfYV9pZCwgc2l0ZV9pZD1zaXRlX2FfaWQsIG1lbWJlcl9pZD1tMS5pZCwKICAgICAgICAgICAgcXVlc3Rpb249cSwgZXNjYWxhdGVkPWVzYywgY3JlYXRlZF9ieT0ic2VlZCIsCiAgICAgICAgKQogICAgICAgIHNlc3Npb24uYWRkKGJxKQogICAgICAgIGFkZF9pbnRlcmFjdGlvbihtMSwgImJ1dGxlcl9xdWVzdGlvbiIsIHEsIF9tb250aF9zdGFydCg4IC0gaSksCiAgICAgICAgICAgICAgICAgICAgICAgIHJlZl9pZD1icS5pZCwgZXNjYWxhdGVkPWVzYykKCiAgICAjIOKUgOKUgCDkvIHmpa0gQiAvIOacg+WToSBNMu+8iOWPqueAj+imve+8ieKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAogICAgZm9yIGksIHBhZ2UgaW4gZW51bWVyYXRlKCgi5LyB5qWt6aaW6aCBIiwgIuWgtOWcsOWIl+ihqCIsICLmtLvli5XoqbPmg4UiKSk6CiAgICAgICAgYWRkX2ludGVyYWN0aW9uKG0yLCAicGFnZV92aWV3IiwgZiLngI/opr3poIHpnaLvvJp7cGFnZX0iLAogICAgICAgICAgICAgICAgICAgICAgICBfbW9udGhfc3RhcnQoNyAtIGkpKQoKICAgIHNlc3Npb24uZmx1c2goKQoKICAgIHJldHVybiB7CiAgICAgICAgInBlcmlvZCI6IHBlcmlvZCwKICAgICAgICAib3JnX2FjdGl2ZSI6IHsKICAgICAgICAgICAgIm9yZ19pZCI6IHN0cihvcmdfYV9pZCksICJzaXRlX2lkIjogc3RyKHNpdGVfYV9pZCksCiAgICAgICAgICAgICJuYW1lIjogb3JnX2EubmFtZSwgIm1lbWJlcl9pZCI6IHN0cihtMS5pZCksICJtZW1iZXJfbmFtZSI6IG0xLm5hbWUsCiAgICAgICAgfSwKICAgICAgICAib3JnX2Jyb3dzZV9vbmx5IjogewogICAgICAgICAgICAib3JnX2lkIjogc3RyKG9yZ19iX2lkKSwgInNpdGVfaWQiOiBzdHIoc2l0ZV9iX2lkKSwKICAgICAgICAgICAgIm5hbWUiOiBvcmdfYi5uYW1lLCAibWVtYmVyX2lkIjogc3RyKG0yLmlkKSwgIm1lbWJlcl9uYW1lIjogbTIubmFtZSwKICAgICAgICB9LAogICAgICAgICJleHBlY3RlZF9jb3VudHMiOiBFWFBFQ1RFRF9DT1VOVFMsCiAgICAgICAgImV4cGVjdGVkX21ldHJpYyI6IHsibnVtZXJhdG9yIjogMSwgImRlbm9taW5hdG9yIjogMiwgInZhbHVlIjogMC41fSwKICAgIH0KCgpkZWYgbWFpbigpIC0+IGludDoKICAgIHBhcnNlciA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKGRlc2NyaXB0aW9uPSJTNC1FMkUtMDI2IOWgtOaZr+aVuOaTmuani+mAoCIpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCItLXNjZW5hcmlvIiwgcmVxdWlyZWQ9VHJ1ZSwgY2hvaWNlcz1bU0NFTkFSSU9fTE9PUDRdKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS1yZXNldCIsIGFjdGlvbj0ic3RvcmVfdHJ1ZSIsIGhlbHA9IuWFiOa4heepuuaJgOacieihqOWGjeani+mAoCIpCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCItLW91dCIsIGRlZmF1bHQ9IiIsIGhlbHA9IuaKiuani+mAoOe1kOaenOWvq+aIkCBKU09OIOaqlCIpCiAgICBhcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoKQoKICAgIGVuZ2luZSA9IGJ1aWxkX2VuZ2luZSgpCiAgICBpZiBhcmdzLnJlc2V0OgogICAgICAgIEJhc2UubWV0YWRhdGEuZHJvcF9hbGwoZW5naW5lKQogICAgICAgIHByaW50KCJbc2VlZF0g5bey5riF56m65YWo6YOo6KGoIikKICAgIEJhc2UubWV0YWRhdGEuY3JlYXRlX2FsbChlbmdpbmUpCiAgICBwcmludCgiW3NlZWRdIOihqOe1kOani+W3suWwsee3kiIpCgogICAgd2l0aCBTZXNzaW9uTG9jYWwoKSBhcyBzZXNzaW9uOgogICAgICAgIHJlc3VsdCA9IHNlZWRfbG9vcDQoc2Vzc2lvbikKICAgICAgICBzZXNzaW9uLmNvbW1pdCgpCgogICAgcHJpbnQoZiJbc2VlZF0gc2NlbmFyaW89e2FyZ3Muc2NlbmFyaW99IOani+mAoOWujOaIkCIpCiAgICBmb3Igb3JnX2tleSwgb3JnIGluIHJlc3VsdC5pdGVtcygpOgogICAgICAgIGlmIGlzaW5zdGFuY2Uob3JnLCBkaWN0KSBhbmQgIm9yZ19pZCIgaW4gb3JnOgogICAgICAgICAgICBwcmludChmIltzZWVkXSAgIHtvcmdfa2V5fToge29yZ1snbmFtZSddfSAgb3JnPXtvcmdbJ29yZ19pZCddfSAgbWVtYmVyPXtvcmdbJ21lbWJlcl9pZCddfSIpCiAgICBwcmludChmIltzZWVkXSBwZXJpb2Q9e3Jlc3VsdFsncGVyaW9kJ119ICBleHBlY3RlZF9jb3VudHM9e3Jlc3VsdFsnZXhwZWN0ZWRfY291bnRzJ119IikKCiAgICBpZiBhcmdzLm91dDoKICAgICAgICBpbXBvcnQganNvbgoKICAgICAgICB3aXRoIG9wZW4oYXJncy5vdXQsICJ3IiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICAgICAganNvbi5kdW1wKHJlc3VsdCwgZiwgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MikKICAgICAgICBwcmludChmIltzZWVkXSDlt7Llr6vlh7oge2FyZ3Mub3V0fSIpCgogICAgcmV0dXJuIDAKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgcmFpc2UgU3lzdGVtRXhpdChtYWluKCkpCg==
+#!/usr/bin/env python3
+"""
+S4-E2E-026 · 場景數據構造器。
+
+用法：
+    python scripts/seed.py --scenario loop4
+    python scripts/seed.py --scenario loop4 --reset
+
+`--scenario loop4` 依工單「前置數據」段落構造：
+
+  企業 A（org_active / site_active）· 會員 M1（互動會員）
+    - 完成認證 1 次
+    - 發布需求 1 條
+    - 報名活動 2 場（其中 1 場簽到）
+    - 管家提問 3 次（其中 1 次轉人工）
+
+  企業 B（org_browse / site_browse）· 會員 M2（只瀏覽）
+    - 只瀏覽頁面，無其他操作
+    - 所在企業當月無其他互動
+
+所有互動 source=mini。數據全部虛構，不含任何真實個人或企業信息。
+互動時間全部落在「當月」（以 seed 執行當天所在月份計），
+以便月活躍指標按當月統計。
+"""
+
+from __future__ import annotations
+
+import argparse
+import os
+import sys
+import uuid
+from datetime import datetime, timedelta, timezone
+
+# 允許以 `python scripts/seed.py` 直接執行
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from sqlalchemy.orm import Session  # noqa: E402
+
+from app.db import SessionLocal, build_engine  # noqa: E402
+from app.models import (  # noqa: E402
+    Activity,
+    ActivityCheckin,
+    ActivitySignup,
+    Base,
+    ButlerQuestion,
+    Demand,
+    Member,
+    MemberCertification,
+    MemberInteraction,
+    Org,
+)
+
+SCENARIO_LOOP4 = "loop4"
+
+#: 期望值（寫入測試用；測試檔會用同一組數字斷言）
+EXPECTED_COUNTS = {
+    "certified_member_count": 1,
+    "demand_count": 1,
+    "activity_signup_count": 2,
+    "activity_checkin_count": 1,
+    "butler_question_count": 3,
+    "escalated_count": 1,
+}
+
+
+def _month_start(days_ago: int = 5) -> datetime:
+    """當月內、距今 days_ago 日的 UTC 時間（確保落在當月）。"""
+    now = datetime.now(timezone.utc)
+    day = max(1, now.day - days_ago)
+    return now.replace(day=day, hour=10, minute=0, second=0, microsecond=0)
+
+
+def seed_loop4(session: Session) -> dict:
+    """構造 loop4 場景。回傳各物件 id 方便後續斷言。"""
+    now = datetime.now(timezone.utc)
+    period = now.strftime("%Y-%m")
+
+    org_a_id, site_a_id = uuid.uuid4(), uuid.uuid4()
+    org_b_id, site_b_id = uuid.uuid4(), uuid.uuid4()
+
+    org_a = Org(
+        id=org_a_id, org_id=org_a_id, site_id=site_a_id,
+        name="星海智能製造（虛構）", status="active", scenario_tag="loop4_active",
+    )
+    org_b = Org(
+        id=org_b_id, org_id=org_b_id, site_id=site_b_id,
+        name="遠山商貿（虛構）", status="active", scenario_tag="loop4_browse_only",
+    )
+    session.add_all([org_a, org_b])
+
+    m1 = Member(
+        id=uuid.uuid4(), org_id=org_a_id, site_id=site_a_id,
+        name="林示例", phone="13800000001", status="active",
+        level="gold", scenario_tag="loop4_interactive_member",
+    )
+    m2 = Member(
+        id=uuid.uuid4(), org_id=org_b_id, site_id=site_b_id,
+        name="周示例", phone="13800000002", status="active",
+        level="normal", scenario_tag="loop4_browse_only_member",
+    )
+    session.add_all([m1, m2])
+    session.flush()
+
+    interactions: list[MemberInteraction] = []
+
+    def add_interaction(member, itype, content, occurred_at, *, ref_id=None,
+                        escalated=False):
+        row = MemberInteraction(
+            id=uuid.uuid4(), org_id=member.org_id, site_id=member.site_id,
+            member_id=member.id, interaction_type=itype, source="mini",
+            content=content, ref_id=ref_id, escalated=escalated,
+            occurred_at=occurred_at, created_by="seed",
+        )
+        interactions.append(row)
+        session.add(row)
+        return row
+
+    # ── 企業 A / 會員 M1 ───────────────────────────────────────────────
+    cert = MemberCertification(
+        id=uuid.uuid4(), org_id=org_a_id, site_id=site_a_id, member_id=m1.id,
+        certification_type="company", status="approved", created_by="seed",
+    )
+    session.add(cert)
+    add_interaction(m1, "certification", "企業資質認證通過",
+                    _month_start(12), ref_id=cert.id)
+
+    demand = Demand(
+        id=uuid.uuid4(), org_id=org_a_id, site_id=site_a_id, member_id=m1.id,
+        title="尋找精密結構件供應商", amount_cents=12000000, status="open",
+        created_by="seed",
+    )
+    session.add(demand)
+    add_interaction(m1, "demand_publish", "發布需求：尋找精密結構件供應商",
+                    _month_start(11), ref_id=demand.id)
+
+    act1 = Activity(
+        id=uuid.uuid4(), org_id=org_a_id, site_id=site_a_id,
+        title="產業對接會 · 秋季場", status="open", created_by="seed",
+    )
+    act2 = Activity(
+        id=uuid.uuid4(), org_id=org_a_id, site_id=site_a_id,
+        title="供需見面會 · 專場", status="open", created_by="seed",
+    )
+    session.add_all([act1, act2])
+    session.flush()
+
+    for act in (act1, act2):
+        signup = ActivitySignup(
+            id=uuid.uuid4(), org_id=org_a_id, site_id=site_a_id,
+            activity_id=act.id, member_id=m1.id, created_by="seed",
+        )
+        session.add(signup)
+        add_interaction(m1, "activity_signup", f"報名活動：{act.title}",
+                        _month_start(10), ref_id=act.id)
+
+    checkin = ActivityCheckin(
+        id=uuid.uuid4(), org_id=org_a_id, site_id=site_a_id,
+        activity_id=act1.id, member_id=m1.id, created_by="seed",
+    )
+    session.add(checkin)
+    add_interaction(m1, "activity_checkin", f"簽到：{act1.title}",
+                    _month_start(9), ref_id=act1.id)
+
+    questions = [
+        ("想了解活動報名後的場地安排", False),
+        ("請協助對接同類產業的上下游資源", True),
+        ("需求發布後多久會有推薦供應商？", False),
+    ]
+    for i, (q, esc) in enumerate(questions):
+        bq = ButlerQuestion(
+            id=uuid.uuid4(), org_id=org_a_id, site_id=site_a_id, member_id=m1.id,
+            question=q, escalated=esc, created_by="seed",
+        )
+        session.add(bq)
+        add_interaction(m1, "butler_question", q, _month_start(8 - i),
+                        ref_id=bq.id, escalated=esc)
+
+    # ── 企業 B / 會員 M2（只瀏覽）──────────────────────────────────────
+    for i, page in enumerate(("企業首頁", "場地列表", "活動詳情")):
+        add_interaction(m2, "page_view", f"瀏覽頁面：{page}",
+                        _month_start(7 - i))
+
+    session.flush()
+
+    return {
+        "period": period,
+        "org_active": {
+            "org_id": str(org_a_id), "site_id": str(site_a_id),
+            "name": org_a.name, "member_id": str(m1.id), "member_name": m1.name,
+        },
+        "org_browse_only": {
+            "org_id": str(org_b_id), "site_id": str(site_b_id),
+            "name": org_b.name, "member_id": str(m2.id), "member_name": m2.name,
+        },
+        "expected_counts": EXPECTED_COUNTS,
+        "expected_metric": {"numerator": 1, "denominator": 2, "value": 0.5},
+    }
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="S4-E2E-026 場景數據構造")
+    parser.add_argument("--scenario", required=True, choices=[SCENARIO_LOOP4])
+    parser.add_argument("--reset", action="store_true", help="先清空所有表再構造")
+    parser.add_argument("--out", default="", help="把構造結果寫成 JSON 檔")
+    args = parser.parse_args()
+
+    engine = build_engine()
+    if args.reset:
+        Base.metadata.drop_all(engine)
+        print("[seed] 已清空全部表")
+    Base.metadata.create_all(engine)
+    print("[seed] 表結構已就緒")
+
+    with SessionLocal() as session:
+        result = seed_loop4(session)
+        session.commit()
+
+    print(f"[seed] scenario={args.scenario} 構造完成")
+    for org_key, org in result.items():
+        if isinstance(org, dict) and "org_id" in org:
+            print(f"[seed]   {org_key}: {org['name']}  org={org['org_id']}  member={org['member_id']}")
+    print(f"[seed] period={result['period']}  expected_counts={result['expected_counts']}")
+
+    if args.out:
+        import json
+
+        with open(args.out, "w", encoding="utf-8") as f:
+            json.dump(result, f, ensure_ascii=False, indent=2)
+        print(f"[seed] 已寫出 {args.out}")
+
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
