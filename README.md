@@ -1,1 +1,255 @@
-IyBTNC1FMkUtMDI2IMK3IOacg+WToeepuumWk+W5s+WPsCDCtyDplonnkrDlm5vvvJrlsI/nqIvluo/ooYzngrrlm57mtYHlvoznmoTmnIPlk6Hnlavlg4/oiIfmnIjmtLvmoLjlsI0KCuerr+WIsOerr+iBr+iqv+iIh+WbnuatuOa4rOippuWIh+eJh++8muWwj+eoi+W6j+ihjOeCuuWbnua1gSDihpIg5Lit5Y+w44CM5bCP56iL5bqP5LqS5YuV44CN5Y2h54mHIC8g5pyD5ZOh55Wr5YOPIC8g5pyI5rS76LqN5pyD5ZOh5LyB5qWt5L2U5q+U44CCCgrmioDooZPmo6fvvIjlsI3pvYrlt6Xllq7ntbHkuIDmioDooZPntITlrprvvInvvJpQeXRob24gMy4xMSsgLyBGYXN0QVBJIC8gU1FMQWxjaGVteSAyIC8gQWxlbWJpYyAvIFBvc3RncmVTUUwgMTYgKHBndmVjdG9yKSAvIFJlZGlz77yb5ris6Kmm55SoIHB5dGVzdCArIGh0dHB477yb5Y2h54mH5oiq5ZyW55SoIFBsYXl3cmlnaHTjgIIKCioq5omA5pyJ5ris6Kmm5pW45pOa5Z2H54K66Jmb5qeL77yM5LiN5ZCr5Lu75L2V55yf5a+m5YCL5Lq65L+h5oGv5oiW5LyB5qWt5L+h5oGv77yb5Lqk5LuY54mp5Lit5LiN5Ye654++5a6i5oi25ZCN56ix44CCKioKCi0tLQoKIyMg5LiA44CB5pyJ5pWI5LqS5YuV55qE5a6a576p77yI5bel5Zau5piO56K66KaB5rGC5a+r5YWlIFJFQURNRe+8iQoKPiAqKuacieaViOS6kuWLlSA9IOiqjeitiSAvIOeZvOW4g+mcgOaxgiAvIOWgseWQjea0u+WLlSAvIOewveWIsCAvIOeuoeWutuaPkOWVj++8jOS4lCBgc291cmNlID0gbWluaWDjgIIqKgo+ICoq57SU54CP6Ka977yIYHBhZ2Vfdmlld2AgLyBgYnJvd3NlYO+8ieS4jeioiOWFpeOAgioqCgrmjqjlsI7lh7rnmoTkuInmop3lj6PlvpHvvJoKCnwg5Y+j5b6RIHwg5a6a576pIHwKfC0tLXwtLS18Cnwg5LyB5qWt44CM5bCP56iL5bqP5LqS5YuV44CN5Y2h54mHIDYg6aCF6KiI5pW4IHwg5Y+q57Wx6KiIIGBzb3VyY2UgPSBtaW5pYCDnmoTkupLli5XvvJvoqo3orYnoga/nuavkurrmlbjmjIkqKuWOu+mHjeacg+WToeaVuCoq6KiI77yI5ZCM5LiA5pyD5ZOh6YeN6KSH6KqN6K2J5Y+q566XIDEg5YCL6IGv57mr5Lq677yJ77yb6L2J5Lq65bel5pW4ID0g566h5a625o+Q5ZWP5LitIGBlc2NhbGF0ZWQgPSB0cnVlYCDnmoTmrKHmlbggfAp8IOacg+WToeeVq+WDj+OAjOacieaViOS6kuWLleasoeaVuOOAjSB8IOipsuacg+WToeeVtuaciOespuWQiOS4iui/sOWumue+qeeahOS6kuWLleethuaVuO+8iOe0lOeAj+imveS4jeioiO+8iSB8Cnwg5pyI5rS76LqN5pyD5ZOh5LyB5qWt5L2U5q+UIHwgKirliIblrZAqKiA9IOeVtuaciOaciSDiiaUxIOasoeacieaViOS6kuWLleeahOacg+WToeS8gealreaVuO+8myoq5YiG5q+NKiogPSDnlbbmnIjmnInmnIPlk6HkupLli5XvvIgqKuWQq+e0lOeAj+imvSoq77yJ55qE5pyD5ZOh5LyB5qWt5pW444CC5Y+q54CP6Ka955qE5pyD5ZOhIOKGkiDoqIjlhaXliIbmr43jgIEqKuS4jeioiOWFpeWIhuWtkCoqIHwKCuS6kuWLlemhnuWei+iIh+ioiOaVuOeahOWwjeaHie+8iGBhcHAvbW9kZWxzLnB5YCDnmoQgYEVGRkVDVElWRV9JTlRFUkFDVElPTl9UWVBFU2DvvInvvJoKCnwg5LqS5YuV6aGe5Z6LIGBpbnRlcmFjdGlvbl90eXBlYCB8IOacieaViCB8IOiQveWFpeWTquS4gOmgheioiOaVuCB8CnwtLS18LS0tfC0tLXwKfCBgY2VydGlmaWNhdGlvbmAgfCDinIUgfCDoqo3orYnoga/nuavkurrmlbjvvIjmjInmnIPlk6Hljrvph43vvIkgfAp8IGBkZW1hbmRfcHVibGlzaGAgfCDinIUgfCDpnIDmsYLmlbggfAp8IGBhY3Rpdml0eV9zaWdudXBgIHwg4pyFIHwg5aCx5ZCN5pW4IHwKfCBgYWN0aXZpdHlfY2hlY2tpbmAgfCDinIUgfCDnsL3liLDmlbggfAp8IGBidXRsZXJfcXVlc3Rpb25gIHwg4pyFIHwg5o+Q5ZWP5pW477yI5YW25LitIGBlc2NhbGF0ZWRgIOeahOWPpuioiOi9ieS6uuW3peaVuO+8iSB8CnwgYHBhZ2Vfdmlld2AgLyBgYnJvd3NlYCB8IOKdjCB8IOS4jeioiOWFpeS7u+S9leacieaViOioiOaVuCB8CgotLS0KCiMjIOS6jOOAgeS+neiztOW3peWWrueahOWwjeaOpem7nu+8iOaOpeWPo+aogSAvIG1vY2sg5YWI6KGM77yJCgrlt6Xllq7kvp3os7QgYFMzLU1JTklg44CBYFMyLUNSTWDjgIFgUzMtREFTSGDjgIFgUzMtVFJLYO+8jOacrOWWruS7peaOpeWPo+aogSAvIG1vY2sg5YWI6KGM77yM5bCN5o6l6bue5aaC5LiL77yaCgp8IOS+neiztOW3peWWriB8IOacrOWWrueUqOS7gOm6vOaJv+aOpSB8IOWwjeaOpem7nu+8iOacquS+huaPm+ecn+WvpuacjeWLmeaZguimgeaUueWTquijoe+8iSB8CnwtLS18LS0tfC0tLXwKfCAqKlMzLU1JTkkqKu+8iOacg+WToeWwj+eoi+W6jyB2Me+8iSB8IGBhcHAvbW9kZWxzLnB5YCDnmoQgYE1lbWJlckludGVyYWN0aW9uYO+8iOWwj+eoi+W6j+err+avj+asoeaTjeS9nOS4gOihjO+8jOWQqyBgc291cmNlYO+8iSB8IOecn+WvpuaOpeWFpeaZgu+8jOaKiuWwj+eoi+W6j+eahOWfi+m7nuWbnuWCs+aUueeCuuWvq+WFpSBgbWVtYmVyX2ludGVyYWN0aW9uYO+8m+ashOS9jSBgaW50ZXJhY3Rpb25fdHlwZWAg6ZyA6IiH5bCP56iL5bqP56uv5LqL5Lu25ZCN5bCN6b2K77yI6KaLIGBhcHAvbW9kZWxzLnB5OjpBTExfSU5URVJBQ1RJT05fVFlQRVNg77yJIHwKfCAqKlMyLUNSTSoq77yIQ1JNIOaguOW/g+Wwjeixoe+8iSB8IGBhcHAvbW9kZWxzLnB5YCDnmoQgYE1lbWJlcmDvvIjmnIPlk6HvvInjgIFgT3JnYO+8iOS8gealre+8ie+8m2BNZW1iZXJDZXJ0aWZpY2F0aW9uYCB8IOecn+WvpuaOpeWFpeaZgu+8jOacg+WToS/kvIHmpa3kuLvmqpTmlLnnlLEgQ1JNIOacjeWLmeaPkOS+m++8m+acrOWWruWPquiugCBgbWVtYmVyLm9yZ19pZCAvIG1lbWJlci5zaXRlX2lkIC8gbWVtYmVyLmxldmVsYCB8CnwgKipTMy1EQVNIKirvvIjnrqHnkIbpp5Xpp5voiZnvvIkgfCBgYXBwL3NlcnZpY2VzLnB5Ojptb250aGx5X2FjdGl2ZV9tZW1iZXJfb3Jnc2DvvIjmjIfmqJnlj6PlvpHoqIjnrpfvvIkgfCDnnJ/lr6bmjqXlhaXmmYLvvIzmnKzlh73mlbjmlLnngrrlkbzlj6sgYFMzLURBU0hgIOeahOaMh+aomeWPo+W+keW6q++8iGBTMy1EQVNILTAwMWAgLyBgUzMtREFTSC0wMDJg77yJ5omA5a6a576p55qE5Y+j5b6R5qKd55uu77yb5o6l5Y+j6Lev5b6R5L+d5oyBIGBHRVQgL2FwaS92MS9kYXNoYm9hcmQvbWV0cmljcy9tb250aGx5LWFjdGl2ZS1tZW1iZXItb3Jnc2Ag5LiN6K6KIHwKfCAqKlMzLVRSSyoq77yI5Z+L6bue6IiH5o6h6ZuG77yJIHwgYGFwcC9tb2RlbHMucHlgIOeahCBgTWVtYmVySW50ZXJhY3Rpb25gIHwg55yf5a+m5o6l5YWl5pmC77yMYHNvdXJjZWAg5qyE5L2N5pS555Sx5Z+L6bue57O757Wx5aGr5a+r77yb5pys5Zau55qEIGBzb3VyY2UgPSBtaW5pYCDpgY7mv77mop3ku7blj6/nm7TmjqXmsr/nlKggfAoK5o6l5Y+j5aWR57SE5YWo5paH6KaLIFtgZG9jcy/mjqXlj6PlpZHnuqYubWRgXShkb2NzL+aOpeWPo+Wlkee6pi5tZCnjgIIKCi0tLQoKIyMg5LiJ44CB6LOH5paZ5bqrCgpQb3N0Z3JlU1FMIDE2ICsgcGd2ZWN0b3LvvIjmnKzllq7mnKrnlKjliLDlkJHph4/mrITkvY3vvIzkvYbnkrDlooPoiIflrqLmiLbpg6jnvbLkuIDoh7TvvInjgIIKCualreWLmeihqOe1seS4gOWQq++8mmBpZGAoVVVJRCnjgIFgb3JnX2lkYOOAgWBzaXRlX2lkYOOAgWBjcmVhdGVkX2F0YOOAgWBjcmVhdGVkX2J5YOOAgWB1cGRhdGVkX2F0YOOAgWBkZWxldGVkX2F0YO+8iOi7n+WIqumZpO+8jOaJgOacieafpeipouS4gOW+i+aOkumZpCBgZGVsZXRlZF9hdCBJUyBOT1QgTlVMTGDvvInjgILph5HpoY3ku6XjgIzliIbjgI3lrZjmlbTmlbjvvIhgZGVtYW5kLmFtb3VudF9jZW50c2DvvInjgIIKCnwg6KGoIHwg55So6YCUIHwKfC0tLXwtLS18CnwgYG9yZ2AgfCDmnIPlk6HkvIHmpa3vvIjmnIjmtLvntbHoqIjnmoTkvIHmpa3nspLluqbvvIkgfAp8IGBtZW1iZXJgIHwg5pyD5ZOhIHwKfCBgbWVtYmVyX2ludGVyYWN0aW9uYCB8ICoq5bCP56iL5bqP6KGM54K65Zue5rWB5piO57SwKirvvIjmoLjlv4Pkuovlr6booajvvIkgfAp8IGBtZW1iZXJfY2VydGlmaWNhdGlvbmAgLyBgZGVtYW5kYCAvIGBhY3Rpdml0eWAgLyBgYWN0aXZpdHlfc2lnbnVwYCAvIGBhY3Rpdml0eV9jaGVja2luYCAvIGBidXRsZXJfcXVlc3Rpb25gIHwg5ZCE6aCF5qWt5YuZ5LqL5a+m6KGo77yM5L6b6KiI5pW46IiH5oiq5ZyW5qC45bCNIHwKCi0tLQoKIyMg5Zub44CB6YGL6KGM5pa55rOVCgojIyMgNC4xIOi1t+eSsOWigwoKYGBgYmFzaAojIDEpIOizh+aWmeW6qyArIFJlZGlzCmRvY2tlciBjb21wb3NlIC1mIGRvY2tlci9kb2NrZXItY29tcG9zZS55bWwgdXAgLWQKZG9ja2VyIGNvbXBvc2UgLWYgZG9ja2VyL2RvY2tlci1jb21wb3NlLnltbCBleGVjIGRiIFwKICBwc3FsIC1VIG1lbWJlcl9zcGFjZSAtZCBtZW1iZXJfc3BhY2UgLWMgInNlbGVjdCB2ZXJzaW9uKCk7IgoKIyAyKSBQeXRob24g55Kw5aKDCnB5dGhvbjMgLW0gdmVudiAudmVudiAmJiBzb3VyY2UgLnZlbnYvYmluL2FjdGl2YXRlCnBpcCBpbnN0YWxsIC1yIHJlcXVpcmVtZW50cy50eHQKCiMgMykg55Kw5aKD6K6K5pW477yI6YWN572u6IiH5a+G6ZGw5Y+q5b6e55Kw5aKD6K6K5pW46K6A5Y+W77yJCiMgICAg55u05o6lIGV4cG9ydO+8jOaIluWvq+WFpSAuZW52IOW+jCBzb3VyY2XvvIguZW52IOS4jeWFpeeJiOacrOW6q++8iQpleHBvcnQgREFUQUJBU0VfVVJMPSJwb3N0Z3Jlc3FsK3BzeWNvcGc6Ly9tZW1iZXJfc3BhY2VAMTI3LjAuMC4xOjU0MzIvbWVtYmVyX3NwYWNlIgpleHBvcnQgVEVTVF9EQVRBQkFTRV9VUkw9InBvc3RncmVzcWwrcHN5Y29wZzovL21lbWJlcl9zcGFjZUAxMjcuMC4wLjE6NTQzMi9tZW1iZXJfc3BhY2VfdGVzdCIKZXhwb3J0IFJFRElTX1VSTD0icmVkaXM6Ly8xMjcuMC4wLjE6NjM3OS8wIgojIOiLpeeUqCAuZW52IOaqlO+8muaKiuS4iumdouS4ieihjOWvq+WFpSAuZW5277yM5YaNIHNldCAtYSAmJiAuIC4vLmVudiAmJiBzZXQgK2EKCiMgNCkgUGxheXdyaWdodO+8iOaIquWclueUqO+8iQpwbGF5d3JpZ2h0IGluc3RhbGwgY2hyb21pdW0KYGBgCgojIyMgNC4yIOani+mAoOWgtOaZr+aVuOaTmgoKYGBgYmFzaApweXRob24gc2NyaXB0cy9zZWVkLnB5IC0tc2NlbmFyaW8gbG9vcDQgLS1yZXNldCAtLW91dCBkb2NzL2xvb3A0LXNlZWQtcmVzdWx0Lmpzb24KYGBgCgpgLS1zY2VuYXJpbyBsb29wNGAg5L6d5bel5Zau44CM5YmN572u5pW45pOa44CN5q616JC95qeL6YCg77yaCgp8IOWwjeixoSB8IOWFp+WuuSB8CnwtLS18LS0tfAp8IOS8gealrSBBIMK3IOacg+WToSBNMSB8IOWujOaIkOiqjeitiSAqKjEqKiDmrKHjgIHnmbzluIPpnIDmsYIgKioxKiog5qKd44CB5aCx5ZCN5rS75YuVICoqMioqIOWgtO+8iOWFtuS4rSAqKjEqKiDloLTnsL3liLDvvInjgIHnrqHlrrbmj5DllY8gKiozKiog5qyh77yI5YW25LitICoqMSoqIOasoei9ieS6uuW3pe+8iSB8Cnwg5LyB5qWtIEIgwrcg5pyD5ZOhIE0yIHwg5Y+q54CP6Ka96aCB6Z2i77yM54Sh5YW25LuW5pON5L2c77yb5omA5Zyo5LyB5qWt55W25pyI54Sh5YW25LuW5LqS5YuVIHwKCuaJgOacieS6kuWLlSBgc291cmNlID0gbWluaWDvvIzmmYLplpPlhajpg6jokL3lnKjnlbbmnIjjgIIKCiMjIyA0LjJiIOeSsOWig+iuiuaVuOS4gOimvQoK6YWN572u6IiH5a+G6ZGw5Y+q5b6e55Kw5aKD6K6K5pW46K6A5Y+W77yI5bel5Zau57Wx5LiA5oqA6KGT57SE5a6a77yJ77yM5pys5Zau55So5Yiw55qE5Y+q5pyJ5LiJ5YCL77yaCgp8IOiuiuaVuCB8IOeUqOmAlCB8IOmgkOiorSAvIOekuuS+iyB8CnwtLS18LS0tfC0tLXwKfCBgREFUQUJBU0VfVVJMYCB8IOS4u+izh+aWmeW6q+mAo+e3mu+8iHNlZWQg5a+r5YWl44CB5pyN5YuZ6YGL6KGM77yJIHwgYHBvc3RncmVzcWwrcHN5Y29wZzovL21lbWJlcl9zcGFjZUAxMjcuMC4wLjE6NTQzMi9tZW1iZXJfc3BhY2VgIHwKfCBgVEVTVF9EQVRBQkFTRV9VUkxgIHwg5ris6Kmm5bCI55So6LOH5paZ5bqr77yI5ris6Kmm5pyDIGRyb3AvcmVjcmVhdGUg6KGo77yJIHwg5ZCM5LiK77yM5bqr5ZCN5pS5IGBfdGVzdGAgfAp8IGBSRURJU19VUkxgIHwgUmVkaXPvvIjntbHkuIDmioDooZPntITlrprljIXlkKsgUmVkaXPvvJvmnKzllq7muKzoqabmnKrkvp3os7TvvIkgfCBgcmVkaXM6Ly8xMjcuMC4wLjE6NjM3OS8wYCB8CgoqKuaGkeitieiZleeQhioq77ya5pys5YCJ5bqrKirkuI3lkKvku7vkvZXlr4bnorzmiJbph5HpkbAqKuOAguacrOWcsOmWi+eZvOaOoSBQb3N0Z3JlU1FMIGB0cnVzdGAg6KqN6K2J77yI54Sh5a+G56K877yMYGRvY2tlci9kb2NrZXItY29tcG9zZS55bWxgIOWFpyBgUE9TVEdSRVNfSE9TVF9BVVRIX01FVEhPRDogdHJ1c3Rg77yJ77yb6YOo572y5Yiw5a6i5oi255Kw5aKD5pmC77yM5a+G56K85LiA5b6L55Sx55Kw5aKD6K6K5pW4IC8gc2VjcmV0IOazqOWFpe+8jOS+i+Wmgu+8mgoKYGBgYmFzaApleHBvcnQgREFUQUJBU0VfVVJMPSJwb3N0Z3Jlc3FsK3BzeWNvcGc6Ly88dXNlcj46PHBhc3N3b3JkPkA8aG9zdD46NTQzMi88ZGI+IgpgYGAKCumFjee9ruiIh+WvhumRsOWPquW+nueSsOWig+iuiuaVuOiugOWPlu+8iOW3peWWrue1seS4gOaKgOihk+e0hOWumu+8ie+8jOatpOiZleeEoeS7u+S9leS+i+WkluOAggoKPiBgLmVudi5leGFtcGxlYCDmnKrmlLbpjITmlrzmnKzlgInluqvvvIhHaXRIdWIg57ay6aCB5LiK5YKz5pyD55Wl6YGO5LulIGAuYCDplovpoK3nmoTmqpTmoYjvvInvvIwKPiDmlYXkuIrooajljbPngrrlrozmlbTmuIXllq7vvJvnhafmioTljbPlj6/vvIznhKHpnIDpoY3lpJbmqpTmoYjjgIIKCiMjIyA0LjMg6LeR5ris6KmmCgpgYGBiYXNoCnB5dGVzdCAtdgpgYGAKCiMjIyA0LjQg6LW35pyN5YuZICsg5oiq5ZyWCgpgYGBiYXNoCiMg6LW35pyN5YuZCnV2aWNvcm4gYXBwLm1haW46YXBwIC0taG9zdCAxMjcuMC4wLjEgLS1wb3J0IDgwOTkKCiMg5oiq5ZyW77yI5Y+m5LiA5YCL57WC56uv77ybb3JnX2lkIC8gc2l0ZV9pZCDlj5boh6ogc2VlZCDovLjlh7rvvIkKcHl0aG9uIHNjcmlwdHMvY2FwdHVyZV9jYXJkLnB5IFwKICAtLWJhc2UtdXJsIGh0dHA6Ly8xMjcuMC4wLjE6ODA5OSBcCiAgLS1vcmctaWQgPE9SR19JRD4gLS1zaXRlLWlkIDxTSVRFX0lEPiAtLXBlcmlvZCAyMDI2LTExIFwKICAtLW91dCBzY3JlZW5zaG90cy9taW5pLWludGVyYWN0aW9uLWNhcmQucG5nCmBgYAoK5Lmf5Y+v5Lul5LiN6LW35pyN5YuZ77yM55u05o6l6K6A5pys5Zyw5bqr5oiq5ZyW77yaCgpgYGBiYXNoCnB5dGhvbiBzY3JpcHRzL2NhcHR1cmVfY2FyZC5weSAtLWZyb20tZGIgLS1vcmctaWQgPE9SR19JRD4gLS1zaXRlLWlkIDxTSVRFX0lEPiBcCiAgLS1vdXQgc2NyZWVuc2hvdHMvbWluaS1pbnRlcmFjdGlvbi1jYXJkLnBuZwpgYGAKCi0tLQoKIyMg5LqU44CB5pys5qyh6YGL6KGM57WQ5p6c77yI5pGY6KaB77yJCgp8IOmgheebriB8IOe1kOaenCB8CnwtLS18LS0tfAp8IOeSsOWigyB8IFBvc3RncmVTUUwgKioxNi4xNioq77yI55yf5a+m5a+m5L6L77yM6Z2eIFNRTGl0Ze+8j21vY2vvvInCtyBQeXRob24gMy4xMy4xMiDCtyBtYWNPUyBhcm02NCB8Cnwg56uv5Yiw56uv5ris6KmmIHwgKioxMCBwYXNzZWQqKu+8iHB5dGVzdCA4LjQuMiArIGh0dHB4IDAuMjkuMCArIEZhc3RBUEkgVGVzdENsaWVudO+8iSB8Cnwg5LyB5qWtIEEgNiDpoIXoqIjmlbggfCDoqo3orYnoga/nuavkurogKioxKiogwrcg55m85biD6ZyA5rGCICoqMSoqIMK3IOa0u+WLleWgseWQjSAqKjIqKiDCtyDmtLvli5XnsL3liLAgKioxKiogwrcg566h5a625o+Q5ZWPICoqMyoqIMK3IOi9ieS6uuW3pSAqKjEqKiB8Cnwg5LyB5qWtIELvvIjlj6rngI/opr3vvIkgfCA2IOmgheWFqOmDqCAqKjAqKiB8Cnwg5pyI5rS76LqN5pyD5ZOh5LyB5qWt5L2U5q+UIHwgbnVtZXJhdG9yICoqMSoqIC8gZGVub21pbmF0b3IgKioyKiogLyB2YWx1ZSAqKjAuNSoq77yb5Y+q54CP6Ka95LyB5qWt6JC95ZyoIGBpbmFjdGl2ZV9vcmdfaWRzYCB8CgrlrozmlbTlkb3ku6ToiIfljp/lp4vovLjlh7roposgW2Bkb2NzL+i/kOihjOaKpeWRii5tZGBdKGRvY3Mv6L+Q6KGM5oql5ZGKLm1kKeOAggoKIyMg5YWt44CB6amX5pS25qiZ5rqW5bCN54WnCgp8ICMgfCDpqZfmlLbmqJnmupYgfCDlsI3mh4nnlKjkvosgfCDnlKLlh7ogfAp8LS0tfC0tLXwtLS18LS0tfAp8IDEgfCA2IOmgheioiOaVuOiIh+ani+mAoOaVuOaTmuWujOWFqOS4gOiHtCB8IGB0ZXN0cy90ZXN0X2xvb3A0LnB5Ojp0ZXN0X21pbmlfaW50ZXJhY3Rpb25fY2FyZF9jb3VudHNfbWF0Y2hfY29uc3RydWN0ZWRfZGF0YWAgfCDopovkuIvmlrnjgIzpgYvooYzloLHlkYrjgI0gfAp8IDIgfCDlj6rngI/opr3nmoTlsI3nhafkvIHmpa3kuI3oqIjlhaXmnIjmtLvouo0gfCBgdGVzdHMvdGVzdF9sb29wNC5weTo6dGVzdF9tb250aGx5X2FjdGl2ZV9tZXRyaWNfY291bnRzX29ubHlfZWZmZWN0aXZlX29yZ3NgIHwg5oyH5qiZ5o6l5Y+j5Zue5YKzIGBudW1lcmF0b3I9MSAvIGRlbm9taW5hdG9yPTIgLyB2YWx1ZT0wLjVg77yM5Y+q54CP6Ka95LyB5qWt6JC95ZyoIGBpbmFjdGl2ZV9vcmdfaWRzYCB8CnwgMyB8IOWNoeeJh+aIquWcluS4reiDveeci+WIsCA2IOmgheioiOaVuCB8IGB0ZXN0cy90ZXN0X2xvb3A0LnB5Ojp0ZXN0X2NhcmRfaHRtbF9jb250YWluc19zaXhfY291bnRzYCArIGBzY3JpcHRzL2NhcHR1cmVfY2FyZC5weWAgfCBgc2NyZWVuc2hvdHMvbWluaS1pbnRlcmFjdGlvbi1jYXJkLnBuZ2AgfAoKLS0tCgojIyDkuIPjgIHkuqTku5jnianmuIXllq4KCnwg5Lqk5LuY54mpIHwg5L2N572uIHwKfC0tLXwtLS18Cnwg55So5L6L5paH5Lu2IHwgYHRlc3RzL3Rlc3RfbG9vcDQucHlg44CBYHRlc3RzL2NvbmZ0ZXN0LnB5YCB8CnwgbG9vcDQg5aC05pmv5pW45pOaIHwgYHNjcmlwdHMvc2VlZC5weWDvvIhgLS1zY2VuYXJpbyBsb29wNGDvvInjgIFgZG9jcy9sb29wNC1zZWVkLXJlc3VsdC5qc29uYCB8Cnwg5oiq5ZyWIHwgYHNjcmVlbnNob3RzL21pbmktaW50ZXJhY3Rpb24tY2FyZC5wbmdg77yI5LqS5YuV5LyB5qWt77yMNiDpoIXoqIjmlbggPSAxLzEvMi8xLzMvMe+8iTxicj5gc2NyZWVuc2hvdHMvbWluaS1pbnRlcmFjdGlvbi1jYXJkLWJyb3dzZS1vbmx5LnBuZ2DvvIjlj6rngI/opr3lsI3nhafkvIHmpa3vvIw2IOmgheWFqOmDqCAw77yJPGJyPuWQhOmZhCBgLmpzb25gID0g5bCN5oeJ5o6l5Y+j5Zue5oeJIHwKfCDpgYvooYzloLHlkYogfCBgZG9jcy/ov5DooYzmiqXlkYoubWRgIOKAlOKAlCDnnJ/lr6blkb3ku6ToiIfljp/lp4vovLjlh7rvvIjmnKrmlLnlr6vvvIk8YnI+YGRvY3MvX3Jhdy9gIOWOn+Wni+i8uOWHuuaqlO+8iOeSsOWig+OAgXNlZWTjgIFweXRlc3TjgIHmjqXlj6Plm57mh4nvvIkgfAp8IFJFQURNRSB8IOacrOaWh+S7tiB8CgojIyMg5Y2h54mH5YWn5a655paH5a2X6L2J6YyE77yI5L6b5Lul5paH5a2X5qC45bCN5oiq5ZyW77yJCgrmiKrlnJbngrogUE5H77yb5Lul5LiL54K65Y2h54mH5YWn5a6555qE5paH5a2X6L2J6YyE77yM5YWp5Lu95YWn5a655LiA6Ie077yIYHNjcmVlbnNob3RzL21pbmktaW50ZXJhY3Rpb24tY2FyZC50eHRg77yJ77yaCgoqKmBzY3JlZW5zaG90cy9taW5pLWludGVyYWN0aW9uLWNhcmQucG5nYO+8iOS6kuWLleS8gealreOAjOaYn+a1t+aZuuiDveijvemAoO+8iOiZm+ani++8ieOAje+8jDIwMjYtMTHvvIzlhajpg6ggc291cmNlPW1pbmnvvIkqKgoKfCDoqIjmlbjmoLwgfCDlgLwgfAp8LS0tfC0tLXwKfCDoqo3orYnoga/nuavkurogfCAqKjEqKiB8Cnwg55m85biD6ZyA5rGCIHwgKioxKiogfAp8IOa0u+WLleWgseWQjSB8ICoqMioqIHwKfCDmtLvli5XnsL3liLAgfCAqKjEqKiB8Cnwg566h5a625o+Q5ZWPIHwgKiozKiogfAp8IOi9ieS6uuW3pSB8ICoqMSoqIHwKCuS6kuWLleaYjue0sOWFsSA4IOihjO+8jOWFqOmDqCBgc291cmNlPW1pbmlg77yaY2VydGlmaWNhdGlvbigxMS0xNikg4oaSIGRlbWFuZF9wdWJsaXNoKDExLTE3KSDihpIgYWN0aXZpdHlfc2lnbnVwKDExLTE4KSDDlzIg4oaSIGFjdGl2aXR5X2NoZWNraW4oMTEtMTkpIOKGkiBidXRsZXJfcXVlc3Rpb24oMTEtMjAsIOWQpikg4oaSIGJ1dGxlcl9xdWVzdGlvbigxMS0yMSwgKirmmK8qKikg4oaSIGJ1dGxlcl9xdWVzdGlvbigxMS0yMiwg5ZCmKQoKKipgc2NyZWVuc2hvdHMvbWluaS1pbnRlcmFjdGlvbi1jYXJkLWJyb3dzZS1vbmx5LnBuZ2DvvIjlj6rngI/opr3lsI3nhafkvIHmpa3jgIzpgaDlsbHllYbosr/vvIjomZvmp4vvvInjgI3vvIkqKgoKfCDoqIjmlbjmoLwgfCDlgLwgfAp8LS0tfC0tLXwKfCDoqo3orYnoga/nuavkurogfCAqKjAqKiB8Cnwg55m85biD6ZyA5rGCIHwgKiowKiogfAp8IOa0u+WLleWgseWQjSB8ICoqMCoqIHwKfCDmtLvli5XnsL3liLAgfCAqKjAqKiB8Cnwg566h5a625o+Q5ZWPIHwgKiowKiogfAp8IOi9ieS6uuW3pSB8ICoqMCoqIHwKCuS6kuWLleaYjue0sOWFsSAzIOihjO+8jOWFqOmDqOeCuiBgcGFnZV92aWV3YO+8iOe0lOeAj+imve+8jOaVheS4jeioiOWFpeS7u+S9leacieaViOioiOaVuO+8ieOAggoKIyMjIOaIquWclumgkOimvQoKIVvlsI/nqIvluo/kupLli5XljaHniYcg4oCUIOS6kuWLleS8gealrV0oc2NyZWVuc2hvdHMvbWluaS1pbnRlcmFjdGlvbi1jYXJkLnBuZykKCiFb5bCP56iL5bqP5LqS5YuV5Y2h54mHIOKAlCDlj6rngI/opr3lsI3nhafkvIHmpa1dKHNjcmVlbnNob3RzL21pbmktaW50ZXJhY3Rpb24tY2FyZC1icm93c2Utb25seS5wbmcpCgotLS0KCiMjIOWFq+OAgeWAieW6q+e1kOaniwoKYGBgCmFwcC8KICBtb2RlbHMucHkgICAgICBTUUxBbGNoZW15IDIg5qih5Z6LICsg5pyJ5pWI5LqS5YuV5Y+j5b6R5bi45pW4CiAgZGIucHkgICAgICAgICAgRW5naW5lIC8gU2Vzc2lvbu+8iOmAo+e3muWtl+S4suWPquW+nueSsOWig+iuiuaVuOiugOWPlu+8iQogIHNjaGVtYXMucHkgICAgIFB5ZGFudGljIOWHuuWFpeWPg+aVuAogIHNlcnZpY2VzLnB5ICAgIOioiOaVuOiIh+aMh+aomeioiOeul++8iOWPo+W+kembhuS4reWcqOatpO+8iQogIGNhcmRzLnB5ICAgICAgIOOAjOWwj+eoi+W6j+S6kuWLleOAjeWNoeeJhyBIVE1MIOa4suafk++8iOaIquWclueUqO+8iQogIG1haW4ucHkgICAgICAgIEZhc3RBUEkg5LiJ5YCL5o6l5Y+jCnNjcmlwdHMvCiAgc2VlZC5weSAgICAgICAgICAgICAtLXNjZW5hcmlvIGxvb3A0IOWgtOaZr+ani+mAoAogIGNhcHR1cmVfY2FyZC5weSAgICAgUGxheXdyaWdodCDmiKrlnJYKdGVzdHMvCiAgY29uZnRlc3QucHkgICAgICAgICBmaXh0dXJl77yI542o56uL5ris6Kmm5bqrICsg5aC05pmv77yJCiAgdGVzdF9sb29wNC5weSAgICAgICDnq6/liLDnq6/nlKjkvosKZG9ja2VyLwogIGRvY2tlci1jb21wb3NlLnltbCAgUG9zdGdyZVNRTCAxNiAocGd2ZWN0b3IpICsgUmVkaXMKZG9jcy8KICDmjqXlj6PlpZHnuqYubWQgICAgICAgICAg5LiJ5YCL5o6l5Y+j55qE5aWR57SE6IiH5bCN5o6l6bueCiAg6L+Q6KGM5oql5ZGKLm1kICAgICAgICAgIOecn+WvpumBi+ihjOWRveS7pOiIh+WOn+Wni+i8uOWHugpgYGAKCi0tLQoKIyMg5Lmd44CB5rOo5oSP5LqL6aCFCgotIOacrOWWrioq5LiN5byV5YWlKirku7vkvZXlkJHlooPlpJblgrPpgIHos4fmlpnnmoTnrKzkuInmlrkgU0RL77yb5omA5pyJ5L6d6LO054K6IFBvc3RncmVTUUwgLyBSZWRpcyAvIFBsYXl3cmlnaHQg562J5pys5Zyw57WE5Lu244CCCi0g5omA5pyJ5o6l5Y+j54Sh6ZyA55m75YWl5Y2z5Y+v6Kiq5ZWP77yI5ris6Kmm5YiH54mH5oCn6LOq77yJ77yb5q2j5byP55Kw5aKD55qE6ZGR5qyK55Sx5Lit5Y+w57Wx5LiA6JmV55CG77yM5LiN5Zyo5pys5Zau56+E5ZyN44CCCi0gYHNjcmlwdHMvc2VlZC5weWAg55Si55Sf55qE5LyB5qWt5ZCN44CB5pyD5ZOh5ZCN44CB6Zu76Kmx5YWo6YOo54K66Jmb5qeL5ris6Kmm6LOH5paZ44CCCg==
+# S4-E2E-026 · 會員空間平台 · 閉環四：小程序行為回流後的會員畫像與月活核對
+
+端到端聯調與回歸測試切片：小程序行為回流 → 中台「小程序互動」卡片 / 會員畫像 / 月活躍會員企業佔比。
+
+技術棧（對齊工單統一技術約定）：Python 3.11+ / FastAPI / SQLAlchemy 2 / Alembic / PostgreSQL 16 (pgvector) / Redis；測試用 pytest + httpx；卡片截圖用 Playwright。
+
+**所有測試數據均為虛構，不含任何真實個人信息或企業信息；交付物中不出現客戶名稱。**
+
+---
+
+## 一、有效互動的定義（工單明確要求寫入 README）
+
+> **有效互動 = 認證 / 發布需求 / 報名活動 / 簽到 / 管家提問，且 `source = mini`。**
+> **純瀏覽（`page_view` / `browse`）不計入。**
+
+推導出的三條口徑：
+
+| 口徑 | 定義 |
+|---|---|
+| 企業「小程序互動」卡片 6 項計數 | 只統計 `source = mini` 的互動；認證聯繫人數按**去重會員數**計（同一會員重複認證只算 1 個聯繫人）；轉人工數 = 管家提問中 `escalated = true` 的次數 |
+| 會員畫像「有效互動次數」 | 該會員當月符合上述定義的互動筆數（純瀏覽不計） |
+| 月活躍會員企業佔比 | **分子** = 當月有 ≥1 次有效互動的會員企業數；**分母** = 當月有會員互動（**含純瀏覽**）的會員企業數。只瀏覽的會員 → 計入分母、**不計入分子** |
+
+互動類型與計數的對應（`app/models.py` 的 `EFFECTIVE_INTERACTION_TYPES`）：
+
+| 互動類型 `interaction_type` | 有效 | 落入哪一項計數 |
+|---|---|---|
+| `certification` | ✅ | 認證聯繫人數（按會員去重） |
+| `demand_publish` | ✅ | 需求數 |
+| `activity_signup` | ✅ | 報名數 |
+| `activity_checkin` | ✅ | 簽到數 |
+| `butler_question` | ✅ | 提問數（其中 `escalated` 的另計轉人工數） |
+| `page_view` / `browse` | ❌ | 不計入任何有效計數 |
+
+---
+
+## 二、依賴工單的對接點（接口樁 / mock 先行）
+
+工單依賴 `S3-MINI`、`S2-CRM`、`S3-DASH`、`S3-TRK`，本單以接口樁 / mock 先行，對接點如下：
+
+| 依賴工單 | 本單用什麼承接 | 對接點（未來換真實服務時要改哪裡） |
+|---|---|---|
+| **S3-MINI**（會員小程序 v1） | `app/models.py` 的 `MemberInteraction`（小程序端每次操作一行，含 `source`） | 真實接入時，把小程序的埋點回傳改為寫入 `member_interaction`；欄位 `interaction_type` 需與小程序端事件名對齊（見 `app/models.py::ALL_INTERACTION_TYPES`） |
+| **S2-CRM**（CRM 核心對象） | `app/models.py` 的 `Member`（會員）、`Org`（企業）；`MemberCertification` | 真實接入時，會員/企業主檔改由 CRM 服務提供；本單只讀 `member.org_id / member.site_id / member.level` |
+| **S3-DASH**（管理駕駛艙） | `app/services.py::monthly_active_member_orgs`（指標口徑計算） | 真實接入時，本函數改為呼叫 `S3-DASH` 的指標口徑庫（`S3-DASH-001` / `S3-DASH-002`）所定義的口徑條目；接口路徑保持 `GET /api/v1/dashboard/metrics/monthly-active-member-orgs` 不變 |
+| **S3-TRK**（埋點與採集） | `app/models.py` 的 `MemberInteraction` | 真實接入時，`source` 欄位改由埋點系統填寫；本單的 `source = mini` 過濾條件可直接沿用 |
+
+接口契約全文見 [`docs/接口契约.md`](docs/接口契约.md)。
+
+---
+
+## 三、資料庫
+
+PostgreSQL 16 + pgvector（本單未用到向量欄位，但環境與客戶部署一致）。
+
+業務表統一含：`id`(UUID)、`org_id`、`site_id`、`created_at`、`created_by`、`updated_at`、`deleted_at`（軟刪除，所有查詢一律排除 `deleted_at IS NOT NULL`）。金額以「分」存整數（`demand.amount_cents`）。
+
+| 表 | 用途 |
+|---|---|
+| `org` | 會員企業（月活統計的企業粒度） |
+| `member` | 會員 |
+| `member_interaction` | **小程序行為回流明細**（核心事實表） |
+| `member_certification` / `demand` / `activity` / `activity_signup` / `activity_checkin` / `butler_question` | 各項業務事實表，供計數與截圖核對 |
+
+---
+
+## 四、運行方法
+
+### 4.1 起環境
+
+```bash
+# 1) 資料庫 + Redis
+docker compose -f docker/docker-compose.yml up -d
+docker compose -f docker/docker-compose.yml exec db \
+  psql -U member_space -d member_space -c "select version();"
+
+# 2) Python 環境
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+
+# 3) 環境變數（配置與密鑰只從環境變數讀取）
+#    直接 export，或寫入 .env 後 source（.env 不入版本庫）
+export DATABASE_URL="postgresql+psycopg://member_space@127.0.0.1:5432/member_space"
+export TEST_DATABASE_URL="postgresql+psycopg://member_space@127.0.0.1:5432/member_space_test"
+export REDIS_URL="redis://127.0.0.1:6379/0"
+# 若用 .env 檔：把上面三行寫入 .env，再 set -a && . ./.env && set +a
+
+# 4) Playwright（截圖用）
+playwright install chromium
+```
+
+### 4.2 構造場景數據
+
+```bash
+python scripts/seed.py --scenario loop4 --reset --out docs/loop4-seed-result.json
+```
+
+`--scenario loop4` 依工單「前置數據」段落構造：
+
+| 對象 | 內容 |
+|---|---|
+| 企業 A · 會員 M1 | 完成認證 **1** 次、發布需求 **1** 條、報名活動 **2** 場（其中 **1** 場簽到）、管家提問 **3** 次（其中 **1** 次轉人工） |
+| 企業 B · 會員 M2 | 只瀏覽頁面，無其他操作；所在企業當月無其他互動 |
+
+所有互動 `source = mini`，時間全部落在當月。
+
+### 4.2b 環境變數一覽
+
+配置與密鑰只從環境變數讀取（工單統一技術約定），本單用到的只有三個：
+
+| 變數 | 用途 | 預設 / 示例 |
+|---|---|---|
+| `DATABASE_URL` | 主資料庫連線（seed 寫入、服務運行） | `postgresql+psycopg://member_space@127.0.0.1:5432/member_space` |
+| `TEST_DATABASE_URL` | 測試專用資料庫（測試會 drop/recreate 表） | 同上，庫名改 `_test` |
+| `REDIS_URL` | Redis（統一技術約定包含 Redis；本單測試未依賴） | `redis://127.0.0.1:6379/0` |
+
+**憑證處理**：本倉庫**不含任何密碼或金鑰**。本地開發採 PostgreSQL `trust` 認證（無密碼，`docker/docker-compose.yml` 內 `POSTGRES_HOST_AUTH_METHOD: trust`）；部署到客戶環境時，密碼一律由環境變數 / secret 注入，例如：
+
+```bash
+export DATABASE_URL="postgresql+psycopg://<user>:<password>@<host>:5432/<db>"
+```
+
+配置與密鑰只從環境變數讀取（工單統一技術約定），此處無任何例外。
+
+> `.env.example` 未收錄於本倉庫（GitHub 網頁上傳會略過以 `.` 開頭的檔案），
+> 故上表即為完整清單；照抄即可，無需額外檔案。
+
+### 4.3 跑測試
+
+```bash
+pytest -v
+```
+
+### 4.4 起服務 + 截圖
+
+```bash
+# 起服務
+uvicorn app.main:app --host 127.0.0.1 --port 8099
+
+# 截圖（另一個終端；org_id / site_id 取自 seed 輸出）
+python scripts/capture_card.py \
+  --base-url http://127.0.0.1:8099 \
+  --org-id <ORG_ID> --site-id <SITE_ID> --period 2026-11 \
+  --out screenshots/mini-interaction-card.png
+```
+
+也可以不起服務，直接讀本地庫截圖：
+
+```bash
+python scripts/capture_card.py --from-db --org-id <ORG_ID> --site-id <SITE_ID> \
+  --out screenshots/mini-interaction-card.png
+```
+
+---
+
+## 五、本次運行結果（摘要）
+
+| 項目 | 結果 |
+|---|---|
+| 環境 | PostgreSQL **16.16**（真實實例，非 SQLite／mock）· Python 3.13.12 · macOS arm64 |
+| 端到端測試 | **10 passed**（pytest 8.4.2 + httpx 0.29.0 + FastAPI TestClient） |
+| 企業 A 6 項計數 | 認證聯繫人 **1** · 發布需求 **1** · 活動報名 **2** · 活動簽到 **1** · 管家提問 **3** · 轉人工 **1** |
+| 企業 B（只瀏覽） | 6 項全部 **0** |
+| 月活躍會員企業佔比 | numerator **1** / denominator **2** / value **0.5**；只瀏覽企業落在 `inactive_org_ids` |
+
+完整命令與原始輸出見 [`docs/运行报告.md`](docs/运行报告.md)。
+
+## 六、驗收標準對照
+
+| # | 驗收標準 | 對應用例 | 產出 |
+|---|---|---|---|
+| 1 | 6 項計數與構造數據完全一致 | `tests/test_loop4.py::test_mini_interaction_card_counts_match_constructed_data` | 見下方「運行報告」 |
+| 2 | 只瀏覽的對照企業不計入月活躍 | `tests/test_loop4.py::test_monthly_active_metric_counts_only_effective_orgs` | 指標接口回傳 `numerator=1 / denominator=2 / value=0.5`，只瀏覽企業落在 `inactive_org_ids` |
+| 3 | 卡片截圖中能看到 6 項計數 | `tests/test_loop4.py::test_card_html_contains_six_counts` + `scripts/capture_card.py` | `screenshots/mini-interaction-card.png` |
+
+---
+
+## 七、交付物清單
+
+| 交付物 | 位置 |
+|---|---|
+| 用例文件 | `tests/test_loop4.py`、`tests/conftest.py` |
+| loop4 場景數據 | `scripts/seed.py`（`--scenario loop4`）、`docs/loop4-seed-result.json` |
+| 截圖 | `screenshots/mini-interaction-card.png`（互動企業，6 項計數 = 1/1/2/1/3/1）<br>`screenshots/mini-interaction-card-browse-only.png`（只瀏覽對照企業，6 項全部 0）<br>各附 `.json` = 對應接口回應 |
+| 運行報告 | `docs/运行报告.md` —— 真實命令與原始輸出（未改寫）<br>`docs/_raw/` 原始輸出檔（環境、seed、pytest、接口回應） |
+| README | 本文件 |
+
+### 卡片內容文字轉錄（供以文字核對截圖）
+
+截圖為 PNG；以下為卡片內容的文字轉錄，兩份內容一致（`screenshots/mini-interaction-card.txt`）：
+
+**`screenshots/mini-interaction-card.png`（互動企業「星海智能製造（虛構）」，2026-11，全部 source=mini）**
+
+| 計數格 | 值 |
+|---|---|
+| 認證聯繫人 | **1** |
+| 發布需求 | **1** |
+| 活動報名 | **2** |
+| 活動簽到 | **1** |
+| 管家提問 | **3** |
+| 轉人工 | **1** |
+
+互動明細共 8 行，全部 `source=mini`：certification(11-16) → demand_publish(11-17) → activity_signup(11-18) ×2 → activity_checkin(11-19) → butler_question(11-20, 否) → butler_question(11-21, **是**) → butler_question(11-22, 否)
+
+**`screenshots/mini-interaction-card-browse-only.png`（只瀏覽對照企業「遠山商貿（虛構）」）**
+
+| 計數格 | 值 |
+|---|---|
+| 認證聯繫人 | **0** |
+| 發布需求 | **0** |
+| 活動報名 | **0** |
+| 活動簽到 | **0** |
+| 管家提問 | **0** |
+| 轉人工 | **0** |
+
+互動明細共 3 行，全部為 `page_view`（純瀏覽，故不計入任何有效計數）。
+
+### 截圖預覽
+
+![小程序互動卡片 — 互動企業](screenshots/mini-interaction-card.png)
+
+![小程序互動卡片 — 只瀏覽對照企業](screenshots/mini-interaction-card-browse-only.png)
+
+---
+
+## 八、倉庫結構
+
+```
+app/
+  models.py      SQLAlchemy 2 模型 + 有效互動口徑常數
+  db.py          Engine / Session（連線字串只從環境變數讀取）
+  schemas.py     Pydantic 出入參數
+  services.py    計數與指標計算（口徑集中在此）
+  cards.py       「小程序互動」卡片 HTML 渲染（截圖用）
+  main.py        FastAPI 三個接口
+scripts/
+  seed.py             --scenario loop4 場景構造
+  capture_card.py     Playwright 截圖
+tests/
+  conftest.py         fixture（獨立測試庫 + 場景）
+  test_loop4.py       端到端用例
+docker/
+  docker-compose.yml  PostgreSQL 16 (pgvector) + Redis
+docs/
+  接口契约.md          三個接口的契約與對接點
+  运行报告.md          真實運行命令與原始輸出
+```
+
+---
+
+## 九、注意事項
+
+- 本單**不引入**任何向境外傳送資料的第三方 SDK；所有依賴為 PostgreSQL / Redis / Playwright 等本地組件。
+- 所有接口無需登入即可訪問（測試切片性質）；正式環境的鑑權由中台統一處理，不在本單範圍。
+- `scripts/seed.py` 產生的企業名、會員名、電話全部為虛構測試資料。
