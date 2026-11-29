@@ -1,1 +1,24 @@
-IiIiJHttZXNzYWdlfQoKUmV2aXNpb24gSUQ6ICR7dXBfcmV2aXNpb259ClJldmlzZXM6ICR7ZG93bl9yZXZpc2lvbiB8IGNvbW1hLG59CkNyZWF0ZSBEYXRlOiAke2NyZWF0ZV9kYXRlfQoiIiIKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKZnJvbSBhbGVtYmljIGltcG9ydCBvcAppbXBvcnQgc3FsYWxjaGVteSBhcyBzYQoke2ltcG9ydHMgaWYgaW1wb3J0cyBlbHNlICIifQoKcmV2aXNpb24gPSAke3JlcHIodXBfcmV2aXNpb24pfQpkb3duX3JldmlzaW9uID0gJHtyZXByKGRvd25fcmV2aXNpb24pfQpicmFuY2hfbGFiZWxzID0gJHtyZXByKGJyYW5jaF9sYWJlbHMpfQpkZXBlbmRzX29uID0gJHtyZXByKGRlcGVuZHNfb24pfQoKCmRlZiB1cGdyYWRlKCkgLT4gTm9uZToKICAgICR7dXBncmFkZXMgaWYgdXBncmFkZXMgZWxzZSAicGFzcyJ9CgoKZGVmIGRvd25ncmFkZSgpIC0+IE5vbmU6CiAgICAke2Rvd25ncmFkZXMgaWYgZG93bmdyYWRlcyBlbHNlICJwYXNzIn0K
+"""${message}
+
+Revision ID: ${up_revision}
+Revises: ${down_revision | comma,n}
+Create Date: ${create_date}
+"""
+from __future__ import annotations
+
+from alembic import op
+import sqlalchemy as sa
+${imports if imports else ""}
+
+revision = ${repr(up_revision)}
+down_revision = ${repr(down_revision)}
+branch_labels = ${repr(branch_labels)}
+depends_on = ${repr(depends_on)}
+
+
+def upgrade() -> None:
+    ${upgrades if upgrades else "pass"}
+
+
+def downgrade() -> None:
+    ${downgrades if downgrades else "pass"}
