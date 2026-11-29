@@ -1,1 +1,187 @@
-IiIiClM0LUUyRS0wMjYgwrcg44CM5bCP56iL5bqP5LqS5YuV44CN5Y2h54mHIEhUTUwg5riy5p+T44CCCgrnlKjmlrwgUGxheXdyaWdodCDmiKrlnJbvvJrpqZfmlLbmqJnmupbnrKwgMyDmop3opoHmsYLjgIzljaHniYfmiKrlnJbkuK3og73nnIvliLAgNiDpoIXoqIjmlbjjgI3vvIwK5omA5Lul5ZGi5bqm6Ly45Ye65ZiFIEhUTUwg5b+F6aCI5oqKIDYg6aCF6KiI5pW45YWo6YOo5riy5p+T5Ye65Zqf44CCCgrmqKPlvI/msr/nlKggVERlc2lnbu+8iOW3peWWrue1seS4gOaKgOihk+e0hOWumu+8muW3peS9nOWPsOWJjeerryBSZWFjdCArIFR5cGVTY3JpcHQgKyBURGVzaWdu77yJ77yMCuS9huacrOWWruWPquWBmumdnOaFiyBIVE1MIOWIh+eJh++8jOeUqOWan+eUoueUn+WPr+aguOWwjeeahOaIquWcluOAggoiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBodG1sCmZyb20gdHlwaW5nIGltcG9ydCBNYXBwaW5nCgojOiA2IOmgheioiOaVuOWcqOWNoeeJh+S4iueahOmhr+ekuumghuW6j+iIh+S4reaWh+WQjQpDT1VOVF9MQUJFTFM6IHR1cGxlW3R1cGxlW3N0ciwgc3RyXSwgLi4uXSA9ICgKICAgICgiY2VydGlmaWVkX21lbWJlcl9jb3VudCIsICLoqo3orYnoga/nuavkuroiKSwKICAgICgiZGVtYW5kX2NvdW50IiwgIueZvOW4g+mcgOaxgiIpLAogICAgKCJhY3Rpdml0eV9zaWdudXBfY291bnQiLCAi5rS75YuV5aCx5ZCNIiksCiAgICAoImFjdGl2aXR5X2NoZWNraW5fY291bnQiLCAi5rS75YuV57C95YiwIiksCiAgICAoImJ1dGxlcl9xdWVzdGlvbl9jb3VudCIsICLnrqHlrrbmj5DllY8iKSwKICAgICgiZXNjYWxhdGVkX2NvdW50IiwgIui9ieS6uuW3pSIpLAopCgpfQ0FSRF9DU1MgPSAiIiIKOnJvb3QgewogIC0tdGQtYnJhbmQtY29sb3ItNzogIzAwNTJkOTsKICAtLXRkLWJyYW5kLWNvbG9yLTE6ICNmMmYzZmY7CiAgLS10ZC1icmFuZC1jb2xvci0yOiAjZDllMWZmOwogIC0tdGQtdGV4dC1jb2xvci1wcmltYXJ5OiAjMDAwMDAwOwogIC0tdGQtdGV4dC1jb2xvci1zZWNvbmRhcnk6IHJnYmEoMCwgMCwgMCwgMC42KTsKICAtLXRkLWJnLWNvbG9yLWNvbnRhaW5lcjogI2ZmZmZmZjsKICAtLXRkLWJnLWNvbG9yLXBhZ2U6ICNmM2YzZjM7CiAgLS10ZC1ib3JkZXItY29sb3I6ICNlN2U3ZTc7CiAgLS10ZC1yYWRpdXMtZGVmYXVsdDogNnB4OwogIC0tdGQtcmFkaXVzLWxhcmdlOiA5cHg7Cn0KKiB7IGJveC1zaXppbmc6IGJvcmRlci1ib3g7IH0KYm9keSB7CiAgbWFyZ2luOiAwOwogIHBhZGRpbmc6IDI0cHg7CiAgYmFja2dyb3VuZDogdmFyKC0tdGQtYmctY29sb3ItcGFnZSk7CiAgZm9udC1mYW1pbHk6IC1hcHBsZS1zeXN0ZW0sICJQaW5nRmFuZyBTQyIsICJIZWx2ZXRpY2EgTmV1ZSIsIEFyaWFsLCBzYW5zLXNlcmlmOwogIGNvbG9yOiB2YXIoLS10ZC10ZXh0LWNvbG9yLXByaW1hcnkpOwp9Ci5jYXJkIHsKICB3aWR0aDogNzYwcHg7CiAgYmFja2dyb3VuZDogdmFyKC0tdGQtYmctY29sb3ItY29udGFpbmVyKTsKICBib3JkZXItcmFkaXVzOiB2YXIoLS10ZC1yYWRpdXMtbGFyZ2UpOwogIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLXRkLWJvcmRlci1jb2xvcik7CiAgcGFkZGluZzogMjRweDsKfQouY2FyZF9faGVhZCB7CiAgZGlzcGxheTogZmxleDsKICBhbGlnbi1pdGVtczogYmFzZWxpbmU7CiAganVzdGlmeS1jb250ZW50OiBzcGFjZS1iZXR3ZWVuOwogIG1hcmdpbi1ib3R0b206IDRweDsKfQouY2FyZF9fdGl0bGUgeyBmb250LXNpemU6IDIwcHg7IGZvbnQtd2VpZ2h0OiA2MDA7IGxpbmUtaGVpZ2h0OiAyOHB4OyB9Ci5jYXJkX19tZXRhIHsgZm9udC1zaXplOiAxM3B4OyBjb2xvcjogdmFyKC0tdGQtdGV4dC1jb2xvci1zZWNvbmRhcnkpOyBsaW5lLWhlaWdodDogMjBweDsgfQouY2FyZF9fc3ViIHsKICBmb250LXNpemU6IDEzcHg7IGNvbG9yOiB2YXIoLS10ZC10ZXh0LWNvbG9yLXNlY29uZGFyeSk7CiAgbGluZS1oZWlnaHQ6IDIwcHg7IG1hcmdpbi1ib3R0b206IDIwcHg7Cn0KLmNvdW50cyB7CiAgZGlzcGxheTogZ3JpZDsKICBncmlkLXRlbXBsYXRlLWNvbHVtbnM6IHJlcGVhdCgzLCAxZnIpOwogIGdhcDogMTJweDsKfQouY291bnQgewogIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLXRkLWJvcmRlci1jb2xvcik7CiAgYm9yZGVyLXJhZGl1czogdmFyKC0tdGQtcmFkaXVzLWRlZmF1bHQpOwogIHBhZGRpbmc6IDE2cHg7CiAgYmFja2dyb3VuZDogdmFyKC0tdGQtYmctY29sb3ItY29udGFpbmVyKTsKfQouY291bnRfX3ZhbHVlIHsKICBmb250LXNpemU6IDI4cHg7IGZvbnQtd2VpZ2h0OiA2MDA7IGxpbmUtaGVpZ2h0OiAzNnB4OwogIGNvbG9yOiB2YXIoLS10ZC1icmFuZC1jb2xvci03KTsKICBmb250LXZhcmlhbnQtbnVtZXJpYzogdGFidWxhci1udW1zOwp9Ci5jb3VudF9fbGFiZWwgeyBmb250LXNpemU6IDEzcHg7IGNvbG9yOiB2YXIoLS10ZC10ZXh0LWNvbG9yLXNlY29uZGFyeSk7IGxpbmUtaGVpZ2h0OiAyMHB4OyB9Ci5jb3VudF9fdGFnIHsKICBkaXNwbGF5OiBpbmxpbmUtYmxvY2s7IG1hcmdpbi1sZWZ0OiA4cHg7IHBhZGRpbmc6IDAgNnB4OwogIGZvbnQtc2l6ZTogMTFweDsgbGluZS1oZWlnaHQ6IDE4cHg7IGJvcmRlci1yYWRpdXM6IDNweDsKICBiYWNrZ3JvdW5kOiB2YXIoLS10ZC1icmFuZC1jb2xvci0xKTsgY29sb3I6IHZhcigtLXRkLWJyYW5kLWNvbG9yLTcpOwp9Ci5jb3VudHNfX2Zvb3RlciB7CiAgbWFyZ2luLXRvcDogMTZweDsgZm9udC1zaXplOiAxMnB4OyBjb2xvcjogdmFyKC0tdGQtdGV4dC1jb2xvci1zZWNvbmRhcnkpOwogIGxpbmUtaGVpZ2h0OiAxOHB4Owp9CnRhYmxlLnJvd3MgeyB3aWR0aDogMTAwJTsgYm9yZGVyLWNvbGxhcHNlOiBjb2xsYXBzZTsgbWFyZ2luLXRvcDogMTZweDsgfQp0YWJsZS5yb3dzIHRoLCB0YWJsZS5yb3dzIHRkIHsKICB0ZXh0LWFsaWduOiBsZWZ0OyBmb250LXNpemU6IDEycHg7IGxpbmUtaGVpZ2h0OiAyMHB4OwogIHBhZGRpbmc6IDZweCA4cHg7IGJvcmRlci1ib3R0b206IDFweCBzb2xpZCB2YXIoLS10ZC1ib3JkZXItY29sb3IpOwp9CnRhYmxlLnJvd3MgdGggeyBjb2xvcjogdmFyKC0tdGQtdGV4dC1jb2xvci1zZWNvbmRhcnkpOyBmb250LXdlaWdodDogNDAwOyB9CnRhYmxlLnJvd3MgdGQubnVtIHsgZm9udC12YXJpYW50LW51bWVyaWM6IHRhYnVsYXItbnVtczsgfQouYmFkZ2UgewogIGRpc3BsYXk6IGlubGluZS1ibG9jazsgcGFkZGluZzogMCA2cHg7IGZvbnQtc2l6ZTogMTFweDsgbGluZS1oZWlnaHQ6IDE4cHg7CiAgYm9yZGVyLXJhZGl1czogM3B4OyBiYWNrZ3JvdW5kOiB2YXIoLS10ZC1icmFuZC1jb2xvci0yKTsgY29sb3I6IHZhcigtLXRkLWJyYW5kLWNvbG9yLTcpOwp9CiIiIgoKCmRlZiBfZm10X3RzKHZhbHVlKSAtPiBzdHI6CiAgICAiIiLmioogSVNPIOaZgumWk+aIs+agvOW8j+WMluaIkOaYk+iugOeahCBVVEMg6aGv56S677yIMjAyNi0xMS0xNiAxMDowMO+8ieOAgiIiIgogICAgcyA9IHN0cih2YWx1ZSkKICAgIGlmIHMuZW5kc3dpdGgoIiswMDowMCIpOgogICAgICAgIHMgPSBzWzotNl0KICAgIGlmIHMuZW5kc3dpdGgoIloiKToKICAgICAgICBzID0gc1s6LTFdCiAgICByZXR1cm4gc1s6MTZdCgoKZGVmIHJlbmRlcl9taW5pX2ludGVyYWN0aW9uX2NhcmQoCiAgICAqLAogICAgb3JnX25hbWU6IHN0ciwKICAgIHBlcmlvZDogc3RyLAogICAgY291bnRzOiBNYXBwaW5nW3N0ciwgaW50XSwKICAgIGFsbF9zb3VyY2VfbWluaTogYm9vbCA9IFRydWUsCiAgICBpbnRlcmFjdGlvbl9yb3dzOiBsaXN0W2RpY3RdIHwgTm9uZSA9IE5vbmUsCiAgICBvcmdfaWQ6IHN0ciA9ICIiLAogICAgc2l0ZV9pZDogc3RyID0gIiIsCikgLT4gc3RyOgogICAgIiIiCiAgICDmuLLmn5PjgIzlsI/nqIvluo/kupLli5XjgI3ljaHniYcgSFRNTOOAggoKICAgIDYg6aCF6KiI5pW45b+F5a6a5YWo6YOo5Ye654++77yM5Y2h54mH5LiK5ZCM5pmC5YiX5Ye65LqS5YuV5piO57Sw77yI5LqS5YuV6aGe5Z6LIC8g5L6G5rqQIC8g5pmC6ZaT77yJ44CCCiAgICAiIiIKICAgIGl0ZW1zID0gW10KICAgIGZvciBrZXksIGxhYmVsIGluIENPVU5UX0xBQkVMUzoKICAgICAgICB2YWx1ZSA9IGludChjb3VudHMuZ2V0KGtleSwgMCkpCiAgICAgICAgaXRlbXMuYXBwZW5kKAogICAgICAgICAgICAnPGRpdiBjbGFzcz0iY291bnQiIGRhdGEtY291bnQta2V5PSJ7a2V5fSI+JwogICAgICAgICAgICAnPGRpdiBjbGFzcz0iY291bnRfX3ZhbHVlIj57dmFsdWV9PC9kaXY+JwogICAgICAgICAgICAnPGRpdiBjbGFzcz0iY291bnRfX2xhYmVsIj57bGFiZWx9PC9kaXY+JwogICAgICAgICAgICAiPC9kaXY+Ii5mb3JtYXQoa2V5PWtleSwgdmFsdWU9dmFsdWUsIGxhYmVsPWh0bWwuZXNjYXBlKGxhYmVsKSkKICAgICAgICApCgogICAgcm93c19odG1sID0gIiIKICAgIGlmIGludGVyYWN0aW9uX3Jvd3M6CiAgICAgICAgYm9keSA9IFtdCiAgICAgICAgZm9yIHIgaW4gaW50ZXJhY3Rpb25fcm93czoKICAgICAgICAgICAgdCA9IGh0bWwuZXNjYXBlKHN0cihyLmdldCgiaW50ZXJhY3Rpb25fdHlwZSIsICIiKSkpCiAgICAgICAgICAgIHNyYyA9IGh0bWwuZXNjYXBlKHN0cihyLmdldCgic291cmNlIiwgIiIpKSkKICAgICAgICAgICAgdHMgPSBodG1sLmVzY2FwZShfZm10X3RzKHIuZ2V0KCJvY2N1cnJlZF9hdCIsICIiKSkpCiAgICAgICAgICAgIGVzYyA9ICLmmK8iIGlmIHIuZ2V0KCJlc2NhbGF0ZWQiKSBlbHNlICLlkKYiCiAgICAgICAgICAgIGJvZHkuYXBwZW5kKAogICAgICAgICAgICAgICAgZiI8dHI+PHRkPnt0fTwvdGQ+PHRkPjxzcGFuIGNsYXNzPSdiYWRnZSc+e3NyY308L3NwYW4+PC90ZD4iCiAgICAgICAgICAgICAgICBmIjx0ZD57dHN9PC90ZD48dGQgY2xhc3M9J251bSc+e2VzY308L3RkPjwvdHI+IgogICAgICAgICAgICApCiAgICAgICAgcm93c19odG1sID0gKAogICAgICAgICAgICAiPHRhYmxlIGNsYXNzPSdyb3dzJz48dGhlYWQ+PHRyPjx0aD7kupLli5XpoZ7lnos8L3RoPjx0aD7kvobmupA8L3RoPiIKICAgICAgICAgICAgIjx0aD7mmYLplpM8L3RoPjx0aD7ovYnkurrlt6U8L3RoPjwvdHI+PC90aGVhZD48dGJvZHk+IgogICAgICAgICAgICArICIiLmpvaW4oYm9keSkKICAgICAgICAgICAgKyAiPC90Ym9keT48L3RhYmxlPiIKICAgICAgICApCgogICAgc3JjX3RhZyA9ICgKICAgICAgICAnPHNwYW4gY2xhc3M9ImNvdW50X190YWciPuWFqOmDqCBzb3VyY2U9bWluaTwvc3Bhbj4nCiAgICAgICAgaWYgYWxsX3NvdXJjZV9taW5pCiAgICAgICAgZWxzZSAnPHNwYW4gY2xhc3M9ImNvdW50X190YWciPuWQq+mdniBtaW5pIOS+hua6kDwvc3Bhbj4nCiAgICApCgogICAgcmV0dXJuIGYiIiI8IWRvY3R5cGUgaHRtbD4KPGh0bWwgbGFuZz0iemgtSGFudCI+CjxoZWFkPgo8bWV0YSBjaGFyc2V0PSJ1dGYtOCI+Cjx0aXRsZT7lsI/nqIvluo/kupLli5Ugwrcge2h0bWwuZXNjYXBlKG9yZ19uYW1lKX08L3RpdGxlPgo8c3R5bGU+e19DQVJEX0NTU308L3N0eWxlPgo8L2hlYWQ+Cjxib2R5Pgo8ZGl2IGNsYXNzPSJjYXJkIiBkYXRhLW9yZy1pZD0ie2h0bWwuZXNjYXBlKG9yZ19pZCl9IiBkYXRhLXNpdGUtaWQ9IntodG1sLmVzY2FwZShzaXRlX2lkKX0iPgogIDxkaXYgY2xhc3M9ImNhcmRfX2hlYWQiPgogICAgPGRpdiBjbGFzcz0iY2FyZF9fdGl0bGUiPuWwj+eoi+W6j+S6kuWLlTwvZGl2PgogICAgPGRpdiBjbGFzcz0iY2FyZF9fbWV0YSI+e2h0bWwuZXNjYXBlKHBlcmlvZCl9PC9kaXY+CiAgPC9kaXY+CiAgPGRpdiBjbGFzcz0iY2FyZF9fc3ViIj57aHRtbC5lc2NhcGUob3JnX25hbWUpfXtzcmNfdGFnfTwvZGl2PgogIDxkaXYgY2xhc3M9ImNvdW50cyI+eycnLmpvaW4oaXRlbXMpfTwvZGl2PgogIDxkaXYgY2xhc3M9ImNvdW50c19fZm9vdGVyIj4KICAgIOacieaViOS6kuWLlSA9IOiqjeitiSAvIOeZvOW4g+mcgOaxgiAvIOWgseWQjea0u+WLlSAvIOewveWIsCAvIOeuoeWutuaPkOWVj++8jOS4lCBzb3VyY2U9bWluae+8m+e0lOeAj+imveS4jeioiOWFpeOAggogIDwvZGl2PgogIHtyb3dzX2h0bWx9CjwvZGl2Pgo8L2JvZHk+CjwvaHRtbD4iIiIK
+"""
+S4-E2E-026 · 「小程序互動」卡片 HTML 渲染。
+
+用於 Playwright 截圖：驗收標準第 3 條要求「卡片截圖中能看到 6 項計數」，
+所以呢度輸出嘅 HTML 必須把 6 項計數全部渲染出嚟。
+
+樣式沿用 TDesign（工單統一技術約定：工作台前端 React + TypeScript + TDesign），
+但本單只做靜態 HTML 切片，用嚟產生可核對的截圖。
+"""
+
+from __future__ import annotations
+
+import html
+from typing import Mapping
+
+#: 6 項計數在卡片上的顯示順序與中文名
+COUNT_LABELS: tuple[tuple[str, str], ...] = (
+    ("certified_member_count", "認證聯繫人"),
+    ("demand_count", "發布需求"),
+    ("activity_signup_count", "活動報名"),
+    ("activity_checkin_count", "活動簽到"),
+    ("butler_question_count", "管家提問"),
+    ("escalated_count", "轉人工"),
+)
+
+_CARD_CSS = """
+:root {
+  --td-brand-color-7: #0052d9;
+  --td-brand-color-1: #f2f3ff;
+  --td-brand-color-2: #d9e1ff;
+  --td-text-color-primary: #000000;
+  --td-text-color-secondary: rgba(0, 0, 0, 0.6);
+  --td-bg-color-container: #ffffff;
+  --td-bg-color-page: #f3f3f3;
+  --td-border-color: #e7e7e7;
+  --td-radius-default: 6px;
+  --td-radius-large: 9px;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 24px;
+  background: var(--td-bg-color-page);
+  font-family: -apple-system, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+  color: var(--td-text-color-primary);
+}
+.card {
+  width: 760px;
+  background: var(--td-bg-color-container);
+  border-radius: var(--td-radius-large);
+  border: 1px solid var(--td-border-color);
+  padding: 24px;
+}
+.card__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+.card__title { font-size: 20px; font-weight: 600; line-height: 28px; }
+.card__meta { font-size: 13px; color: var(--td-text-color-secondary); line-height: 20px; }
+.card__sub {
+  font-size: 13px; color: var(--td-text-color-secondary);
+  line-height: 20px; margin-bottom: 20px;
+}
+.counts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.count {
+  border: 1px solid var(--td-border-color);
+  border-radius: var(--td-radius-default);
+  padding: 16px;
+  background: var(--td-bg-color-container);
+}
+.count__value {
+  font-size: 28px; font-weight: 600; line-height: 36px;
+  color: var(--td-brand-color-7);
+  font-variant-numeric: tabular-nums;
+}
+.count__label { font-size: 13px; color: var(--td-text-color-secondary); line-height: 20px; }
+.count__tag {
+  display: inline-block; margin-left: 8px; padding: 0 6px;
+  font-size: 11px; line-height: 18px; border-radius: 3px;
+  background: var(--td-brand-color-1); color: var(--td-brand-color-7);
+}
+.counts__footer {
+  margin-top: 16px; font-size: 12px; color: var(--td-text-color-secondary);
+  line-height: 18px;
+}
+table.rows { width: 100%; border-collapse: collapse; margin-top: 16px; }
+table.rows th, table.rows td {
+  text-align: left; font-size: 12px; line-height: 20px;
+  padding: 6px 8px; border-bottom: 1px solid var(--td-border-color);
+}
+table.rows th { color: var(--td-text-color-secondary); font-weight: 400; }
+table.rows td.num { font-variant-numeric: tabular-nums; }
+.badge {
+  display: inline-block; padding: 0 6px; font-size: 11px; line-height: 18px;
+  border-radius: 3px; background: var(--td-brand-color-2); color: var(--td-brand-color-7);
+}
+"""
+
+
+def _fmt_ts(value) -> str:
+    """把 ISO 時間戳格式化成易讀的 UTC 顯示（2026-11-16 10:00）。"""
+    s = str(value)
+    if s.endswith("+00:00"):
+        s = s[:-6]
+    if s.endswith("Z"):
+        s = s[:-1]
+    return s[:16]
+
+
+def render_mini_interaction_card(
+    *,
+    org_name: str,
+    period: str,
+    counts: Mapping[str, int],
+    all_source_mini: bool = True,
+    interaction_rows: list[dict] | None = None,
+    org_id: str = "",
+    site_id: str = "",
+) -> str:
+    """
+    渲染「小程序互動」卡片 HTML。
+
+    6 項計數必定全部出現，卡片上同時列出互動明細（互動類型 / 來源 / 時間）。
+    """
+    items = []
+    for key, label in COUNT_LABELS:
+        value = int(counts.get(key, 0))
+        items.append(
+            '<div class="count" data-count-key="{key}">'
+            '<div class="count__value">{value}</div>'
+            '<div class="count__label">{label}</div>'
+            "</div>".format(key=key, value=value, label=html.escape(label))
+        )
+
+    rows_html = ""
+    if interaction_rows:
+        body = []
+        for r in interaction_rows:
+            t = html.escape(str(r.get("interaction_type", "")))
+            src = html.escape(str(r.get("source", "")))
+            ts = html.escape(_fmt_ts(r.get("occurred_at", "")))
+            esc = "是" if r.get("escalated") else "否"
+            body.append(
+                f"<tr><td>{t}</td><td><span class='badge'>{src}</span></td>"
+                f"<td>{ts}</td><td class='num'>{esc}</td></tr>"
+            )
+        rows_html = (
+            "<table class='rows'><thead><tr><th>互動類型</th><th>來源</th>"
+            "<th>時間</th><th>轉人工</th></tr></thead><tbody>"
+            + "".join(body)
+            + "</tbody></table>"
+        )
+
+    src_tag = (
+        '<span class="count__tag">全部 source=mini</span>'
+        if all_source_mini
+        else '<span class="count__tag">含非 mini 來源</span>'
+    )
+
+    return f"""<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>小程序互動 · {html.escape(org_name)}</title>
+<style>{_CARD_CSS}</style>
+</head>
+<body>
+<div class="card" data-org-id="{html.escape(org_id)}" data-site-id="{html.escape(site_id)}">
+  <div class="card__head">
+    <div class="card__title">小程序互動</div>
+    <div class="card__meta">{html.escape(period)}</div>
+  </div>
+  <div class="card__sub">{html.escape(org_name)}{src_tag}</div>
+  <div class="counts">{''.join(items)}</div>
+  <div class="counts__footer">
+    有效互動 = 認證 / 發布需求 / 報名活動 / 簽到 / 管家提問，且 source=mini；純瀏覽不計入。
+  </div>
+  {rows_html}
+</div>
+</body>
+</html>"""
