@@ -1,1 +1,51 @@
-IiIiClM0LUUyRS0wMjYgwrcg6LOH5paZ5bqr6YCj57ea6IiHIFNlc3Npb24g566h55CG44CCCgrphY3nva7oiIflr4bpkbDlj6rlvp7nkrDlooPorormlbjoroDlj5bvvIjlt6Xllq7ntbHkuIDmioDooZPntITlrprvvInjgIIKIiIiCgpmcm9tIF9fZnV0dXJlX18gaW1wb3J0IGFubm90YXRpb25zCgppbXBvcnQgb3MKCmZyb20gc3FsYWxjaGVteSBpbXBvcnQgY3JlYXRlX2VuZ2luZQpmcm9tIHNxbGFsY2hlbXkub3JtIGltcG9ydCBTZXNzaW9uLCBzZXNzaW9ubWFrZXIKCiM6IOm7mOiqjemAo+e3muWtl+S4su+8iOacrOWcsOmWi+eZvOeUqCB0cnVzdCDoqo3orYnvvIznhKHlr4bnorzvvInjgIIKIzog6YOo572y5pmC5b+F6aCI5Lul55Kw5aKD6K6K5pW4IERBVEFCQVNFX1VSTCDopobok4sg4oCU4oCUIOaGkeitieS4jeiQveaWvOeoi+W8j+eivOOAggpERUZBVUxUX0RBVEFCQVNFX1VSTCA9ICJwb3N0Z3Jlc3FsK3BzeWNvcGc6Ly9tZW1iZXJfc3BhY2VAMTI3LjAuMC4xOjU0MzIvbWVtYmVyX3NwYWNlIgoKCmRlZiBkYXRhYmFzZV91cmwoKSAtPiBzdHI6CiAgICAiIiLlvp7nkrDlooPorormlbjoroDlj5bos4fmlpnluqvpgKPnt5rlrZfkuLLjgIIiIiIKICAgIHVybCA9IG9zLmVudmlyb24uZ2V0KCJEQVRBQkFTRV9VUkwiLCAiIikuc3RyaXAoKQogICAgaWYgbm90IHVybDoKICAgICAgICByYWlzZSBSdW50aW1lRXJyb3IoCiAgICAgICAgICAgICLnvLrlsJHnkrDlooPorormlbggREFUQUJBU0VfVVJM44CCIgogICAgICAgICAgICAi5Y+D6ICDIC5lbnYuZXhhbXBsZe+8iOacrOWWruS9v+eUqCBQb3N0Z3JlU1FMIDE2ICsgcGd2ZWN0b3LvvInjgIIiCiAgICAgICAgKQogICAgcmV0dXJuIHVybAoKCmRlZiBidWlsZF9lbmdpbmUodXJsOiBzdHIgfCBOb25lID0gTm9uZSk6CiAgICAiIiLlu7rnq4sgU1FMQWxjaGVteSBFbmdpbmXjgIIiIiIKICAgIHRhcmdldCA9IHVybCBvciBkYXRhYmFzZV91cmwoKQogICAga3dhcmdzOiBkaWN0ID0geyJwb29sX3ByZV9waW5nIjogVHJ1ZSwgImZ1dHVyZSI6IFRydWV9CiAgICBpZiB0YXJnZXQuc3RhcnRzd2l0aCgicG9zdGdyZXNxbCIpOgogICAgICAgICMg5ris6Kmm55Kw5aKD55SoIHBzeWNvcGcgM++8m+eEoSBwZ3ZlY3RvciDmmYLkuqblj6/mraPluLjllZ/li5XvvIjmk7TlsZXngrrpgbjnlKjvvIkKICAgICAgICBrd2FyZ3NbImNvbm5lY3RfYXJncyJdID0geyJjbGllbnRfZW5jb2RpbmciOiAidXRmOCJ9CiAgICByZXR1cm4gY3JlYXRlX2VuZ2luZSh0YXJnZXQsICoqa3dhcmdzKQoKCmVuZ2luZSA9IGJ1aWxkX2VuZ2luZSgpCgpTZXNzaW9uTG9jYWwgPSBzZXNzaW9ubWFrZXIoYmluZD1lbmdpbmUsIGF1dG9mbHVzaD1GYWxzZSwgZXhwaXJlX29uX2NvbW1pdD1GYWxzZSwgZnV0dXJlPVRydWUpCgoKZGVmIGdldF9zZXNzaW9uKCkgLT4gU2Vzc2lvbjoKICAgICIiIkZhc3RBUEkg5L6d6LO05rOo5YWl55So44CCIiIiCiAgICBzZXNzaW9uID0gU2Vzc2lvbkxvY2FsKCkKICAgIHRyeToKICAgICAgICB5aWVsZCBzZXNzaW9uCiAgICBmaW5hbGx5OgogICAgICAgIHNlc3Npb24uY2xvc2UoKQo=
+"""
+S4-E2E-026 · 資料庫連線與 Session 管理。
+
+配置與密鑰只從環境變數讀取（工單統一技術約定）。
+"""
+
+from __future__ import annotations
+
+import os
+
+from sqlalchemy import create_engine
+from sqlalchemy.orm import Session, sessionmaker
+
+#: 默認連線字串（本地開發用 trust 認證，無密碼）。
+#: 部署時必須以環境變數 DATABASE_URL 覆蓋 —— 憑證不落於程式碼。
+DEFAULT_DATABASE_URL = "postgresql+psycopg://member_space@127.0.0.1:5432/member_space"
+
+
+def database_url() -> str:
+    """從環境變數讀取資料庫連線字串。"""
+    url = os.environ.get("DATABASE_URL", "").strip()
+    if not url:
+        raise RuntimeError(
+            "缺少環境變數 DATABASE_URL。"
+            "參考 .env.example（本單使用 PostgreSQL 16 + pgvector）。"
+        )
+    return url
+
+
+def build_engine(url: str | None = None):
+    """建立 SQLAlchemy Engine。"""
+    target = url or database_url()
+    kwargs: dict = {"pool_pre_ping": True, "future": True}
+    if target.startswith("postgresql"):
+        # 測試環境用 psycopg 3；無 pgvector 時亦可正常啟動（擴展為選用）
+        kwargs["connect_args"] = {"client_encoding": "utf8"}
+    return create_engine(target, **kwargs)
+
+
+engine = build_engine()
+
+SessionLocal = sessionmaker(bind=engine, autoflush=False, expire_on_commit=False, future=True)
+
+
+def get_session() -> Session:
+    """FastAPI 依賴注入用。"""
+    session = SessionLocal()
+    try:
+        yield session
+    finally:
+        session.close()
