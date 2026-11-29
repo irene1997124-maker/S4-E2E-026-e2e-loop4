@@ -1,1 +1,234 @@
-IiIiClM0LUUyRS0wMjYgwrcg5pyD5ZOh56m66ZaT5bmz5Y+wIMK3IOmWieeSsOWbm++8muWwj+eoi+W6j+ihjOeCuuWbnua1geW+jOeahOacg+WToeeVq+WDj+iIh+aciOa0u+aguOWwjQoK5pW45pOa5qih5Z6L77yIU1FMQWxjaGVteSAyLjAgZGVjbGFyYXRpdmXvvInjgIIKCue1seS4gOaKgOihk+e0hOWumu+8iOW3peWWruWOn+aWh++8ie+8mgogIC0g5qWt5YuZ6KGo57Wx5LiA5ZCrIGlkKFVVSUQp44CBb3JnX2lk44CBc2l0ZV9pZOOAgWNyZWF0ZWRfYXTjgIFjcmVhdGVkX2J544CBCiAgICB1cGRhdGVkX2F044CBZGVsZXRlZF9hdO+8iOi7n+WIqumZpO+8iQogIC0g6YeR6aGN5LiA5b6L5Lul44CM5YiG44CN5a2Y5pW05pW4CiAgLSDphY3nva7oiIflr4bpkbDlj6rlvp7nkrDlooPorormlbjoroDlj5YKICAtIOS4jeW+l+W8leWFpeWQkeWig+WklueZvOmAgeaVuOaTmueahOesrOS4ieaWuSBTREsKCuacrOWWruWPquWBmuOAjOWwj+eoi+W6j+ihjOeCuuWbnua1gSDihpIg5pyD5ZOh55Wr5YOPIC8g5pyI5rS75qC45bCN44CN6YCZ5qKd6ZaJ55Kw77yMCua2ieWPiueahOS6kuWLleS6i+WvpuS7pSBgbWVtYmVyX2ludGVyYWN0aW9uYCDkuIDlvLXmmI7ntLDooajngrrmupbvvIwK5YW26aSY5qWt5YuZ6KGo5Y+q5L+d55WZ6K6A5Y+W6KiI5pW45omA6ZyA55qE5pyA5bCP5qyE5L2N44CCCiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IHV1aWQKZnJvbSBkYXRldGltZSBpbXBvcnQgZGF0ZXRpbWUsIHRpbWV6b25lCgpmcm9tIHNxbGFsY2hlbXkgaW1wb3J0ICgKICAgIEJvb2xlYW4sCiAgICBEYXRlVGltZSwKICAgIEZvcmVpZ25LZXksCiAgICBJbmRleCwKICAgIEludGVnZXIsCiAgICBTdHJpbmcsCiAgICBUZXh0LAogICAgZnVuYywKKQpmcm9tIHNxbGFsY2hlbXkuZGlhbGVjdHMucG9zdGdyZXNxbCBpbXBvcnQgVVVJRCBhcyBQR1VVSUQKZnJvbSBzcWxhbGNoZW15Lm9ybSBpbXBvcnQgRGVjbGFyYXRpdmVCYXNlLCBNYXBwZWQsIG1hcHBlZF9jb2x1bW4sIHJlbGF0aW9uc2hpcAoKCmNsYXNzIEJhc2UoRGVjbGFyYXRpdmVCYXNlKToKICAgIHBhc3MKCgpkZWYgX3V1aWQoKSAtPiB1dWlkLlVVSUQ6CiAgICByZXR1cm4gdXVpZC51dWlkNCgpCgoKZGVmIF9ub3coKSAtPiBkYXRldGltZToKICAgIHJldHVybiBkYXRldGltZS5ub3codGltZXpvbmUudXRjKQoKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiMg5Li76aGM77ya5pyJ5pWI5LqS5YuV55qE5Yik5a6a5Y+j5b6RCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCgojOiDmnInmlYjkupLli5XpoZ7lnovvvIjlt6Xllq7mmI7norrliJfoiInvvJroqo3orYnjgIHnmbzluIPjgIHloLHlkI3jgIHnsL3liLDjgIHmj5DllY/vvIzkuI3lkKvntJTngI/opr3vvIkKRUZGRUNUSVZFX0lOVEVSQUNUSU9OX1RZUEVTID0gZnJvemVuc2V0KAogICAgeyJjZXJ0aWZpY2F0aW9uIiwgImRlbWFuZF9wdWJsaXNoIiwgImFjdGl2aXR5X3NpZ251cCIsICJhY3Rpdml0eV9jaGVja2luIiwgImJ1dGxlcl9xdWVzdGlvbiJ9CikKCiM6IOmdnuacieaViOS6kuWLlemhnuWei++8mue0lOeAj+imve+8iOacg+WToeWPquWBmumBjumAmemhnuaTjeS9nCDihpIg5omA5Zyo5LyB5qWt5LiN6KiI5YWl5pyI5rS76LqN5YiG5a2Q77yJCk5PTl9FRkZFQ1RJVkVfSU5URVJBQ1RJT05fVFlQRVMgPSBmcm96ZW5zZXQoeyJwYWdlX3ZpZXciLCAiYnJvd3NlIn0pCgojOiDlhajpg6jkupLli5XpoZ7lnosKQUxMX0lOVEVSQUNUSU9OX1RZUEVTID0gRUZGRUNUSVZFX0lOVEVSQUNUSU9OX1RZUEVTIHwgTk9OX0VGRkVDVElWRV9JTlRFUkFDVElPTl9UWVBFUwoKIzog5L6G5rqQ77ya5Y+q5pyJ5bCP56iL5bqP5L6G5rqQ55qE5LqS5YuV6KiI5YWl5pys5Zau5qC45bCNCk1JTklfU09VUkNFID0gIm1pbmkiCgoKY2xhc3MgTWl4aW46CiAgICAiIiLntbHkuIDlrZfmrrUgbWl4aW7vvJppZCAvIG9yZ19pZCAvIHNpdGVfaWQgLyDlu7rnq4vmm7TmlrDkurogLyDou5/liKrpmaTjgIIiIiIKCiAgICBpZDogTWFwcGVkW3V1aWQuVVVJRF0gPSBtYXBwZWRfY29sdW1uKAogICAgICAgIFBHVVVJRChhc191dWlkPVRydWUpLCBwcmltYXJ5X2tleT1UcnVlLCBkZWZhdWx0PV91dWlkCiAgICApCiAgICBvcmdfaWQ6IE1hcHBlZFt1dWlkLlVVSURdID0gbWFwcGVkX2NvbHVtbigKICAgICAgICBQR1VVSUQoYXNfdXVpZD1UcnVlKSwgbnVsbGFibGU9RmFsc2UsIGluZGV4PVRydWUKICAgICkKICAgIHNpdGVfaWQ6IE1hcHBlZFt1dWlkLlVVSURdID0gbWFwcGVkX2NvbHVtbigKICAgICAgICBQR1VVSUQoYXNfdXVpZD1UcnVlKSwgbnVsbGFibGU9RmFsc2UsIGluZGV4PVRydWUKICAgICkKICAgIGNyZWF0ZWRfYXQ6IE1hcHBlZFtkYXRldGltZV0gPSBtYXBwZWRfY29sdW1uKAogICAgICAgIERhdGVUaW1lKHRpbWV6b25lPVRydWUpLCBudWxsYWJsZT1GYWxzZSwgZGVmYXVsdD1fbm93LCBzZXJ2ZXJfZGVmYXVsdD1mdW5jLm5vdygpCiAgICApCiAgICBjcmVhdGVkX2J5OiBNYXBwZWRbc3RyXSA9IG1hcHBlZF9jb2x1bW4oU3RyaW5nKDY0KSwgbnVsbGFibGU9RmFsc2UsIGRlZmF1bHQ9InN5c3RlbSIpCiAgICB1cGRhdGVkX2F0OiBNYXBwZWRbZGF0ZXRpbWVdID0gbWFwcGVkX2NvbHVtbigKICAgICAgICBEYXRlVGltZSh0aW1lem9uZT1UcnVlKSwKICAgICAgICBudWxsYWJsZT1GYWxzZSwKICAgICAgICBkZWZhdWx0PV9ub3csCiAgICAgICAgb251cGRhdGU9X25vdywKICAgICAgICBzZXJ2ZXJfZGVmYXVsdD1mdW5jLm5vdygpLAogICAgKQogICAgZGVsZXRlZF9hdDogTWFwcGVkW2RhdGV0aW1lIHwgTm9uZV0gPSBtYXBwZWRfY29sdW1uKAogICAgICAgIERhdGVUaW1lKHRpbWV6b25lPVRydWUpLCBudWxsYWJsZT1UcnVlLCBkZWZhdWx0PU5vbmUsIGluZGV4PVRydWUKICAgICkKCgpjbGFzcyBPcmcoTWl4aW4sIEJhc2UpOgogICAgIiIi5pyD5ZOh5LyB5qWt77yI56m66ZaT77yJ44CC5pyI5rS76LqN57Wx6KiI55qE5LyB5qWt57KS5bqm44CCIiIiCgogICAgX190YWJsZW5hbWVfXyA9ICJvcmciCgogICAgbmFtZTogTWFwcGVkW3N0cl0gPSBtYXBwZWRfY29sdW1uKFN0cmluZygxMjgpLCBudWxsYWJsZT1GYWxzZSkKICAgIHN0YXR1czogTWFwcGVkW3N0cl0gPSBtYXBwZWRfY29sdW1uKFN0cmluZygzMiksIG51bGxhYmxlPUZhbHNlLCBkZWZhdWx0PSJhY3RpdmUiKQogICAgIzog5piv5ZCm54K65pys5aC05pmv5qeL6YCg55qE5bCN54Wn5LyB5qWt77yI5Y+q54CP6Ka95pyD5ZOh5omA5Zyo5LyB5qWt77yJCiAgICBzY2VuYXJpb190YWc6IE1hcHBlZFtzdHIgfCBOb25lXSA9IG1hcHBlZF9jb2x1bW4oU3RyaW5nKDMyKSwgbnVsbGFibGU9VHJ1ZSkKCgpjbGFzcyBNZW1iZXIoTWl4aW4sIEJhc2UpOgogICAgIiIi5pyD5ZOh77yI5LyB5qWt5LiL55qE5pyD5ZOh77yJ44CCIiIiCgogICAgX190YWJsZW5hbWVfXyA9ICJtZW1iZXIiCgogICAgbmFtZTogTWFwcGVkW3N0cl0gPSBtYXBwZWRfY29sdW1uKFN0cmluZyg2NCksIG51bGxhYmxlPUZhbHNlKQogICAgcGhvbmU6IE1hcHBlZFtzdHJdID0gbWFwcGVkX2NvbHVtbihTdHJpbmcoMzIpLCBudWxsYWJsZT1GYWxzZSkKICAgIHN0YXR1czogTWFwcGVkW3N0cl0gPSBtYXBwZWRfY29sdW1uKFN0cmluZygzMiksIG51bGxhYmxlPUZhbHNlLCBkZWZhdWx0PSJhY3RpdmUiKQogICAgIzog5pyD5ZOh562J57Sa562J55Wr5YOP57at5bqmCiAgICBsZXZlbDogTWFwcGVkW3N0cl0gPSBtYXBwZWRfY29sdW1uKFN0cmluZygzMiksIG51bGxhYmxlPUZhbHNlLCBkZWZhdWx0PSJub3JtYWwiKQogICAgc2NlbmFyaW9fdGFnOiBNYXBwZWRbc3RyIHwgTm9uZV0gPSBtYXBwZWRfY29sdW1uKFN0cmluZygzMiksIG51bGxhYmxlPVRydWUpCgoKY2xhc3MgTWVtYmVySW50ZXJhY3Rpb24oTWl4aW4sIEJhc2UpOgogICAgIiIiCiAgICDlsI/nqIvluo/ooYzngrrlm57mtYHmmI7ntLDjgIIKCiAgICDpgJnmmK/mnKzllq7nmoTmoLjlv4Pkuovlr6booajvvJrkuIDmrKHlsI/nqIvluo/nq6/mk43kvZwgPSDkuIDooYzjgIIKICAgIGBpbnRlcmFjdGlvbl90eXBlYCDmsbrlrproqbLmrKHmk43kvZznrpfllJTnrpfjgIzmnInmlYjkupLli5XjgI3jgIIKICAgIGBzb3VyY2VgIOW/hemgiOeCuiBgbWluaWAg5omN6KiI5YWl5pys5Zau5qC45bCN77yI5YW25LuW5L6G5rqQ77yM5aaC5a6Y57ay5oiW5b6M5Y+w77yM5LiN6KiI77yJ44CCCiAgICAiIiIKCiAgICBfX3RhYmxlbmFtZV9fID0gIm1lbWJlcl9pbnRlcmFjdGlvbiIKCiAgICBtZW1iZXJfaWQ6IE1hcHBlZFt1dWlkLlVVSURdID0gbWFwcGVkX2NvbHVtbigKICAgICAgICBQR1VVSUQoYXNfdXVpZD1UcnVlKSwgRm9yZWlnbktleSgibWVtYmVyLmlkIiksIG51bGxhYmxlPUZhbHNlLCBpbmRleD1UcnVlCiAgICApCiAgICBpbnRlcmFjdGlvbl90eXBlOiBNYXBwZWRbc3RyXSA9IG1hcHBlZF9jb2x1bW4oU3RyaW5nKDMyKSwgbnVsbGFibGU9RmFsc2UsIGluZGV4PVRydWUpCiAgICBzb3VyY2U6IE1hcHBlZFtzdHJdID0gbWFwcGVkX2NvbHVtbihTdHJpbmcoMTYpLCBudWxsYWJsZT1GYWxzZSwgaW5kZXg9VHJ1ZSkKICAgICM6IOS6pOS6kuWFp+WuueaRmOimge+8iOiZm+ani+aWh+ahiO+8iQogICAgY29udGVudDogTWFwcGVkW3N0ciB8IE5vbmVdID0gbWFwcGVkX2NvbHVtbihUZXh0LCBudWxsYWJsZT1UcnVlKQogICAgIzog6Zec6IGv5qWt5YuZ5bCN6LGh77yI6ZyA5rGCIElEIC8g5rS75YuVIElEIOetie+8ie+8jOe0lOeAj+imveaZgueCuuepugogICAgcmVmX2lkOiBNYXBwZWRbdXVpZC5VVUlEIHwgTm9uZV0gPSBtYXBwZWRfY29sdW1uKAogICAgICAgIFBHVVVJRChhc191dWlkPVRydWUpLCBudWxsYWJsZT1UcnVlLCBpbmRleD1UcnVlCiAgICApCiAgICAjOiDmmK/lkKbovYnkurrlt6XvvIjlg4UgYnV0bGVyX3F1ZXN0aW9uIOacieaEj+e+qe+8iQogICAgZXNjYWxhdGVkOiBNYXBwZWRbYm9vbF0gPSBtYXBwZWRfY29sdW1uKEJvb2xlYW4sIG51bGxhYmxlPUZhbHNlLCBkZWZhdWx0PUZhbHNlKQogICAgIzog5LqS5YuV55m855Sf5pmC6ZaT77yI5pyI5rS75oyJ5q2k5pyI5Lu95q245bGs77yJCiAgICBvY2N1cnJlZF9hdDogTWFwcGVkW2RhdGV0aW1lXSA9IG1hcHBlZF9jb2x1bW4oCiAgICAgICAgRGF0ZVRpbWUodGltZXpvbmU9VHJ1ZSksIG51bGxhYmxlPUZhbHNlLCBkZWZhdWx0PV9ub3csIGluZGV4PVRydWUKICAgICkKCiAgICBfX3RhYmxlX2FyZ3NfXyA9ICgKICAgICAgICBJbmRleCgiaXhfbWVtYmVyX2ludGVyYWN0aW9uX29yZ190eXBlX3NyYyIsICJvcmdfaWQiLCAiaW50ZXJhY3Rpb25fdHlwZSIsICJzb3VyY2UiKSwKICAgICAgICBJbmRleCgiaXhfbWVtYmVyX2ludGVyYWN0aW9uX29yZ190aW1lIiwgIm9yZ19pZCIsICJvY2N1cnJlZF9hdCIpLAogICAgKQoKICAgIEBwcm9wZXJ0eQogICAgZGVmIGlzX2VmZmVjdGl2ZShzZWxmKSAtPiBib29sOgogICAgICAgICIiIuacieaViOS6kuWLlSA9IOiqjeitiSAvIOeZvOW4gyAvIOWgseWQjSAvIOewveWIsCAvIOaPkOWVj++8jOS4lOS+hua6kOeCuuWwj+eoi+W6j+OAgiIiIgogICAgICAgIHJldHVybiAoCiAgICAgICAgICAgIHNlbGYuaW50ZXJhY3Rpb25fdHlwZSBpbiBFRkZFQ1RJVkVfSU5URVJBQ1RJT05fVFlQRVMKICAgICAgICAgICAgYW5kIHNlbGYuc291cmNlID09IE1JTklfU09VUkNFCiAgICAgICAgICAgIGFuZCBzZWxmLmRlbGV0ZWRfYXQgaXMgTm9uZQogICAgICAgICkKCgpjbGFzcyBEZW1hbmQoTWl4aW4sIEJhc2UpOgogICAgIiIi6ZyA5rGC77yI55m85biD77yJ44CC5bCN5o6l6bue77yaUzMtTUFUQ0gtMDAxIGBzdXBwbHlfZGVtYW5kYCDmqKHlnovjgIIiIiIKCiAgICBfX3RhYmxlbmFtZV9fID0gImRlbWFuZCIKCiAgICBtZW1iZXJfaWQ6IE1hcHBlZFt1dWlkLlVVSURdID0gbWFwcGVkX2NvbHVtbigKICAgICAgICBQR1VVSUQoYXNfdXVpZD1UcnVlKSwgRm9yZWlnbktleSgibWVtYmVyLmlkIiksIG51bGxhYmxlPUZhbHNlLCBpbmRleD1UcnVlCiAgICApCiAgICB0aXRsZTogTWFwcGVkW3N0cl0gPSBtYXBwZWRfY29sdW1uKFN0cmluZygxNjApLCBudWxsYWJsZT1GYWxzZSkKICAgICM6IOmHkemhjeS4gOW+i+S7peOAjOWIhuOAjeWtmOaVtOaVuAogICAgYW1vdW50X2NlbnRzOiBNYXBwZWRbaW50IHwgTm9uZV0gPSBtYXBwZWRfY29sdW1uKEludGVnZXIsIG51bGxhYmxlPVRydWUpCiAgICBzdGF0dXM6IE1hcHBlZFtzdHJdID0gbWFwcGVkX2NvbHVtbihTdHJpbmcoMzIpLCBudWxsYWJsZT1GYWxzZSwgZGVmYXVsdD0ib3BlbiIpCgoKY2xhc3MgQWN0aXZpdHkoTWl4aW4sIEJhc2UpOgogICAgIiIi5rS75YuV77yI5aCx5ZCNIC8g57C95Yiw55qE5bCN6LGh77yJ44CCIiIiCgogICAgX190YWJsZW5hbWVfXyA9ICJhY3Rpdml0eSIKCiAgICB0aXRsZTogTWFwcGVkW3N0cl0gPSBtYXBwZWRfY29sdW1uKFN0cmluZygxNjApLCBudWxsYWJsZT1GYWxzZSkKICAgIHN0YXR1czogTWFwcGVkW3N0cl0gPSBtYXBwZWRfY29sdW1uKFN0cmluZygzMiksIG51bGxhYmxlPUZhbHNlLCBkZWZhdWx0PSJvcGVuIikKCgpjbGFzcyBBY3Rpdml0eVNpZ251cChNaXhpbiwgQmFzZSk6CiAgICAiIiLmtLvli5XloLHlkI3oqJjpjITjgIIiIiIKCiAgICBfX3RhYmxlbmFtZV9fID0gImFjdGl2aXR5X3NpZ251cCIKCiAgICBhY3Rpdml0eV9pZDogTWFwcGVkW3V1aWQuVVVJRF0gPSBtYXBwZWRfY29sdW1uKAogICAgICAgIFBHVVVJRChhc191dWlkPVRydWUpLCBGb3JlaWduS2V5KCJhY3Rpdml0eS5pZCIpLCBudWxsYWJsZT1GYWxzZSwgaW5kZXg9VHJ1ZQogICAgKQogICAgbWVtYmVyX2lkOiBNYXBwZWRbdXVpZC5VVUlEXSA9IG1hcHBlZF9jb2x1bW4oCiAgICAgICAgUEdVVUlEKGFzX3V1aWQ9VHJ1ZSksIEZvcmVpZ25LZXkoIm1lbWJlci5pZCIpLCBudWxsYWJsZT1GYWxzZSwgaW5kZXg9VHJ1ZQogICAgKQoKCmNsYXNzIEFjdGl2aXR5Q2hlY2tpbihNaXhpbiwgQmFzZSk6CiAgICAiIiLmtLvli5XnsL3liLDoqJjpjITjgIIiIiIKCiAgICBfX3RhYmxlbmFtZV9fID0gImFjdGl2aXR5X2NoZWNraW4iCgogICAgYWN0aXZpdHlfaWQ6IE1hcHBlZFt1dWlkLlVVSURdID0gbWFwcGVkX2NvbHVtbigKICAgICAgICBQR1VVSUQoYXNfdXVpZD1UcnVlKSwgRm9yZWlnbktleSgiYWN0aXZpdHkuaWQiKSwgbnVsbGFibGU9RmFsc2UsIGluZGV4PVRydWUKICAgICkKICAgIG1lbWJlcl9pZDogTWFwcGVkW3V1aWQuVVVJRF0gPSBtYXBwZWRfY29sdW1uKAogICAgICAgIFBHVVVJRChhc191dWlkPVRydWUpLCBGb3JlaWduS2V5KCJtZW1iZXIuaWQiKSwgbnVsbGFibGU9RmFsc2UsIGluZGV4PVRydWUKICAgICkKCgpjbGFzcyBCdXRsZXJRdWVzdGlvbihNaXhpbiwgQmFzZSk6CiAgICAiIiLnrqHlrrbmj5DllY/vvIjlkKvovYnkurrlt6XmqJnoqJjvvInjgIIiIiIKCiAgICBfX3RhYmxlbmFtZV9fID0gImJ1dGxlcl9xdWVzdGlvbiIKCiAgICBtZW1iZXJfaWQ6IE1hcHBlZFt1dWlkLlVVSURdID0gbWFwcGVkX2NvbHVtbigKICAgICAgICBQR1VVSUQoYXNfdXVpZD1UcnVlKSwgRm9yZWlnbktleSgibWVtYmVyLmlkIiksIG51bGxhYmxlPUZhbHNlLCBpbmRleD1UcnVlCiAgICApCiAgICBxdWVzdGlvbjogTWFwcGVkW3N0cl0gPSBtYXBwZWRfY29sdW1uKFRleHQsIG51bGxhYmxlPUZhbHNlKQogICAgZXNjYWxhdGVkOiBNYXBwZWRbYm9vbF0gPSBtYXBwZWRfY29sdW1uKEJvb2xlYW4sIG51bGxhYmxlPUZhbHNlLCBkZWZhdWx0PUZhbHNlKQoKCmNsYXNzIE1lbWJlckNlcnRpZmljYXRpb24oTWl4aW4sIEJhc2UpOgogICAgIiIi5pyD5ZOh6KqN6K2J6KiY6YyE44CCIiIiCgogICAgX190YWJsZW5hbWVfXyA9ICJtZW1iZXJfY2VydGlmaWNhdGlvbiIKCiAgICBtZW1iZXJfaWQ6IE1hcHBlZFt1dWlkLlVVSURdID0gbWFwcGVkX2NvbHVtbigKICAgICAgICBQR1VVSUQoYXNfdXVpZD1UcnVlKSwgRm9yZWlnbktleSgibWVtYmVyLmlkIiksIG51bGxhYmxlPUZhbHNlLCBpbmRleD1UcnVlCiAgICApCiAgICBjZXJ0aWZpY2F0aW9uX3R5cGU6IE1hcHBlZFtzdHJdID0gbWFwcGVkX2NvbHVtbihTdHJpbmcoMzIpLCBudWxsYWJsZT1GYWxzZSwgZGVmYXVsdD0iY29tcGFueSIpCiAgICBzdGF0dXM6IE1hcHBlZFtzdHJdID0gbWFwcGVkX2NvbHVtbihTdHJpbmcoMzIpLCBudWxsYWJsZT1GYWxzZSwgZGVmYXVsdD0iYXBwcm92ZWQiKQo=
+"""
+S4-E2E-026 · 會員空間平台 · 閉環四：小程序行為回流後的會員畫像與月活核對
+
+數據模型（SQLAlchemy 2.0 declarative）。
+
+統一技術約定（工單原文）：
+  - 業務表統一含 id(UUID)、org_id、site_id、created_at、created_by、
+    updated_at、deleted_at（軟刪除）
+  - 金額一律以「分」存整數
+  - 配置與密鑰只從環境變數讀取
+  - 不得引入向境外發送數據的第三方 SDK
+
+本單只做「小程序行為回流 → 會員畫像 / 月活核對」這條閉環，
+涉及的互動事實以 `member_interaction` 一張明細表為準，
+其餘業務表只保留讀取計數所需的最小欄位。
+"""
+
+from __future__ import annotations
+
+import uuid
+from datetime import datetime, timezone
+
+from sqlalchemy import (
+    Boolean,
+    DateTime,
+    ForeignKey,
+    Index,
+    Integer,
+    String,
+    Text,
+    func,
+)
+from sqlalchemy.dialects.postgresql import UUID as PGUUID
+from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship
+
+
+class Base(DeclarativeBase):
+    pass
+
+
+def _uuid() -> uuid.UUID:
+    return uuid.uuid4()
+
+
+def _now() -> datetime:
+    return datetime.now(timezone.utc)
+
+
+# ---------------------------------------------------------------------------
+# 主題：有效互動的判定口徑
+# ---------------------------------------------------------------------------
+
+#: 有效互動類型（工單明確列舉：認證、發布、報名、簽到、提問，不含純瀏覽）
+EFFECTIVE_INTERACTION_TYPES = frozenset(
+    {"certification", "demand_publish", "activity_signup", "activity_checkin", "butler_question"}
+)
+
+#: 非有效互動類型：純瀏覽（會員只做過這類操作 → 所在企業不計入月活躍分子）
+NON_EFFECTIVE_INTERACTION_TYPES = frozenset({"page_view", "browse"})
+
+#: 全部互動類型
+ALL_INTERACTION_TYPES = EFFECTIVE_INTERACTION_TYPES | NON_EFFECTIVE_INTERACTION_TYPES
+
+#: 來源：只有小程序來源的互動計入本單核對
+MINI_SOURCE = "mini"
+
+
+class Mixin:
+    """統一字段 mixin：id / org_id / site_id / 建立更新人 / 軟刪除。"""
+
+    id: Mapped[uuid.UUID] = mapped_column(
+        PGUUID(as_uuid=True), primary_key=True, default=_uuid
+    )
+    org_id: Mapped[uuid.UUID] = mapped_column(
+        PGUUID(as_uuid=True), nullable=False, index=True
+    )
+    site_id: Mapped[uuid.UUID] = mapped_column(
+        PGUUID(as_uuid=True), nullable=False, index=True
+    )
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), nullable=False, default=_now, server_default=func.now()
+    )
+    created_by: Mapped[str] = mapped_column(String(64), nullable=False, default="system")
+    updated_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True),
+        nullable=False,
+        default=_now,
+        onupdate=_now,
+        server_default=func.now(),
+    )
+    deleted_at: Mapped[datetime | None] = mapped_column(
+        DateTime(timezone=True), nullable=True, default=None, index=True
+    )
+
+
+class Org(Mixin, Base):
+    """會員企業（空間）。月活躍統計的企業粒度。"""
+
+    __tablename__ = "org"
+
+    name: Mapped[str] = mapped_column(String(128), nullable=False)
+    status: Mapped[str] = mapped_column(String(32), nullable=False, default="active")
+    #: 是否為本場景構造的對照企業（只瀏覽會員所在企業）
+    scenario_tag: Mapped[str | None] = mapped_column(String(32), nullable=True)
+
+
+class Member(Mixin, Base):
+    """會員（企業下的會員）。"""
+
+    __tablename__ = "member"
+
+    name: Mapped[str] = mapped_column(String(64), nullable=False)
+    phone: Mapped[str] = mapped_column(String(32), nullable=False)
+    status: Mapped[str] = mapped_column(String(32), nullable=False, default="active")
+    #: 會員等級等畫像維度
+    level: Mapped[str] = mapped_column(String(32), nullable=False, default="normal")
+    scenario_tag: Mapped[str | None] = mapped_column(String(32), nullable=True)
+
+
+class MemberInteraction(Mixin, Base):
+    """
+    小程序行為回流明細。
+
+    這是本單的核心事實表：一次小程序端操作 = 一行。
+    `interaction_type` 決定該次操作算唔算「有效互動」。
+    `source` 必須為 `mini` 才計入本單核對（其他來源，如官網或後台，不計）。
+    """
+
+    __tablename__ = "member_interaction"
+
+    member_id: Mapped[uuid.UUID] = mapped_column(
+        PGUUID(as_uuid=True), ForeignKey("member.id"), nullable=False, index=True
+    )
+    interaction_type: Mapped[str] = mapped_column(String(32), nullable=False, index=True)
+    source: Mapped[str] = mapped_column(String(16), nullable=False, index=True)
+    #: 交互內容摘要（虛構文案）
+    content: Mapped[str | None] = mapped_column(Text, nullable=True)
+    #: 關聯業務對象（需求 ID / 活動 ID 等），純瀏覽時為空
+    ref_id: Mapped[uuid.UUID | None] = mapped_column(
+        PGUUID(as_uuid=True), nullable=True, index=True
+    )
+    #: 是否轉人工（僅 butler_question 有意義）
+    escalated: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
+    #: 互動發生時間（月活按此月份歸屬）
+    occurred_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), nullable=False, default=_now, index=True
+    )
+
+    __table_args__ = (
+        Index("ix_member_interaction_org_type_src", "org_id", "interaction_type", "source"),
+        Index("ix_member_interaction_org_time", "org_id", "occurred_at"),
+    )
+
+    @property
+    def is_effective(self) -> bool:
+        """有效互動 = 認證 / 發布 / 報名 / 簽到 / 提問，且來源為小程序。"""
+        return (
+            self.interaction_type in EFFECTIVE_INTERACTION_TYPES
+            and self.source == MINI_SOURCE
+            and self.deleted_at is None
+        )
+
+
+class Demand(Mixin, Base):
+    """需求（發布）。對接點：S3-MATCH-001 `supply_demand` 模型。"""
+
+    __tablename__ = "demand"
+
+    member_id: Mapped[uuid.UUID] = mapped_column(
+        PGUUID(as_uuid=True), ForeignKey("member.id"), nullable=False, index=True
+    )
+    title: Mapped[str] = mapped_column(String(160), nullable=False)
+    #: 金額一律以「分」存整數
+    amount_cents: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    status: Mapped[str] = mapped_column(String(32), nullable=False, default="open")
+
+
+class Activity(Mixin, Base):
+    """活動（報名 / 簽到的對象）。"""
+
+    __tablename__ = "activity"
+
+    title: Mapped[str] = mapped_column(String(160), nullable=False)
+    status: Mapped[str] = mapped_column(String(32), nullable=False, default="open")
+
+
+class ActivitySignup(Mixin, Base):
+    """活動報名記錄。"""
+
+    __tablename__ = "activity_signup"
+
+    activity_id: Mapped[uuid.UUID] = mapped_column(
+        PGUUID(as_uuid=True), ForeignKey("activity.id"), nullable=False, index=True
+    )
+    member_id: Mapped[uuid.UUID] = mapped_column(
+        PGUUID(as_uuid=True), ForeignKey("member.id"), nullable=False, index=True
+    )
+
+
+class ActivityCheckin(Mixin, Base):
+    """活動簽到記錄。"""
+
+    __tablename__ = "activity_checkin"
+
+    activity_id: Mapped[uuid.UUID] = mapped_column(
+        PGUUID(as_uuid=True), ForeignKey("activity.id"), nullable=False, index=True
+    )
+    member_id: Mapped[uuid.UUID] = mapped_column(
+        PGUUID(as_uuid=True), ForeignKey("member.id"), nullable=False, index=True
+    )
+
+
+class ButlerQuestion(Mixin, Base):
+    """管家提問（含轉人工標記）。"""
+
+    __tablename__ = "butler_question"
+
+    member_id: Mapped[uuid.UUID] = mapped_column(
+        PGUUID(as_uuid=True), ForeignKey("member.id"), nullable=False, index=True
+    )
+    question: Mapped[str] = mapped_column(Text, nullable=False)
+    escalated: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
+
+
+class MemberCertification(Mixin, Base):
+    """會員認證記錄。"""
+
+    __tablename__ = "member_certification"
+
+    member_id: Mapped[uuid.UUID] = mapped_column(
+        PGUUID(as_uuid=True), ForeignKey("member.id"), nullable=False, index=True
+    )
+    certification_type: Mapped[str] = mapped_column(String(32), nullable=False, default="company")
+    status: Mapped[str] = mapped_column(String(32), nullable=False, default="approved")
