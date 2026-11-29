@@ -1,1 +1,30 @@
-ewogICJwZXJpb2QiOiAiMjAyNi0xMSIsCiAgIm9yZ19hY3RpdmUiOiB7CiAgICAib3JnX2lkIjogIjgyZWYyNDQ2LWZkNGYtNDZmOC1hMWQwLTdhYTU0YTc1ZWM3OCIsCiAgICAic2l0ZV9pZCI6ICJkYWExOWE0My1mOTUzLTQ3NTEtODMxOC0zODNhNTQxMDNhYTMiLAogICAgIm5hbWUiOiAi5pif5rW35pm66IO96KO96YCg77yI6Jmb5qeL77yJIiwKICAgICJtZW1iZXJfaWQiOiAiMTVmOGI4YjUtNTk4My00ODY0LWJjNGQtMGYwNzI5MDQ5YjUwIiwKICAgICJtZW1iZXJfbmFtZSI6ICLmnpfnpLrkvosiCiAgfSwKICAib3JnX2Jyb3dzZV9vbmx5IjogewogICAgIm9yZ19pZCI6ICI4MmMyOTIwNy1mMzlmLTQ2OTUtOTdkNy1mZGRhYTgwNmFkMTkiLAogICAgInNpdGVfaWQiOiAiZGYwY2QwNTctYjY2Ni00ZmNhLWE0MzYtODEzODc0ZTQxNmQ0IiwKICAgICJuYW1lIjogIumBoOWxseWVhuiyv++8iOiZm+ani++8iSIsCiAgICAibWVtYmVyX2lkIjogIjMwNjdjYjFjLTI3MWMtNDVhZi1hMzYxLTIyZTM0ZDMyNmZlYSIsCiAgICAibWVtYmVyX25hbWUiOiAi5ZGo56S65L6LIgogIH0sCiAgImV4cGVjdGVkX2NvdW50cyI6IHsKICAgICJjZXJ0aWZpZWRfbWVtYmVyX2NvdW50IjogMSwKICAgICJkZW1hbmRfY291bnQiOiAxLAogICAgImFjdGl2aXR5X3NpZ251cF9jb3VudCI6IDIsCiAgICAiYWN0aXZpdHlfY2hlY2tpbl9jb3VudCI6IDEsCiAgICAiYnV0bGVyX3F1ZXN0aW9uX2NvdW50IjogMywKICAgICJlc2NhbGF0ZWRfY291bnQiOiAxCiAgfSwKICAiZXhwZWN0ZWRfbWV0cmljIjogewogICAgIm51bWVyYXRvciI6IDEsCiAgICAiZGVub21pbmF0b3IiOiAyLAogICAgInZhbHVlIjogMC41CiAgfQp9
+{
+  "period": "2026-11",
+  "org_active": {
+    "org_id": "82ef2446-fd4f-46f8-a1d0-7aa54a75ec78",
+    "site_id": "daa19a43-f953-4751-8318-383a54103aa3",
+    "name": "星海智能製造（虛構）",
+    "member_id": "15f8b8b5-5983-4864-bc4d-0f0729049b50",
+    "member_name": "林示例"
+  },
+  "org_browse_only": {
+    "org_id": "82c29207-f39f-4695-97d7-fddaa806ad19",
+    "site_id": "df0cd057-b666-4fca-a436-813874e416d4",
+    "name": "遠山商貿（虛構）",
+    "member_id": "3067cb1c-271c-45af-a361-22e34d326fea",
+    "member_name": "周示例"
+  },
+  "expected_counts": {
+    "certified_member_count": 1,
+    "demand_count": 1,
+    "activity_signup_count": 2,
+    "activity_checkin_count": 1,
+    "butler_question_count": 3,
+    "escalated_count": 1
+  },
+  "expected_metric": {
+    "numerator": 1,
+    "denominator": 2,
+    "value": 0.5
+  }
+}
