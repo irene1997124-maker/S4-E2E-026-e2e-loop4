@@ -11,6 +11,8 @@ uvicorn[standard]>=0.32,<1.0
 sqlalchemy>=2.0,<3.0
 alembic>=1.14,<2.0
 psycopg[binary]>=3.2,<4.0
+# psycopg 為 PostgreSQL 官方 Python 驅動（psycopg 3）；binary 版含預編譯 libpq
+psycopg>=3.2,<4.0
 pgvector>=0.3.6,<1.0
 pydantic>=2.9,<3.0
 pydantic-settings>=2.6,<3.0
