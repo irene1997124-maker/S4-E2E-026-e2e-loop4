@@ -1,1 +1,203 @@
-IiIiUzQtRTJFLTAyNiDCtyDliJ3lp4vpgbfnp7vvvJrmnIPlk6HnqbrplpPlubPlj7DplonnkrDlm5vmiYDpnIDlhajpg6jooajjgIIKClJldmlzaW9uIElEOiAwMDAxX2xvb3A0ClJldmlzZXM6CkNyZWF0ZSBEYXRlOiAyMDI2LTExLTI5CiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IHV1aWQKCmltcG9ydCBzcWxhbGNoZW15IGFzIHNhCmZyb20gYWxlbWJpYyBpbXBvcnQgb3AKZnJvbSBzcWxhbGNoZW15LmRpYWxlY3RzIGltcG9ydCBwb3N0Z3Jlc3FsCgpyZXZpc2lvbiA9ICIwMDAxX2xvb3A0Igpkb3duX3JldmlzaW9uID0gTm9uZQpicmFuY2hfbGFiZWxzID0gTm9uZQpkZXBlbmRzX29uID0gTm9uZQoKUEdfVVVJRCA9IHBvc3RncmVzcWwuVVVJRChhc191dWlkPVRydWUpCgoKZGVmIF91dWlkKCkgLT4gdXVpZC5VVUlEOgogICAgcmV0dXJuIHV1aWQudXVpZDQoKQoKCmRlZiBfbm93KCk6CiAgICByZXR1cm4gc2EuZnVuYy5ub3coKQoKCmRlZiB1cGdyYWRlKCkgLT4gTm9uZToKICAgICMg4pSA4pSAIG9yZyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKICAgIG9wLmNyZWF0ZV90YWJsZSgKICAgICAgICAib3JnIiwKICAgICAgICBzYS5Db2x1bW4oImlkIiwgUEdfVVVJRCwgcHJpbWFyeV9rZXk9VHJ1ZSwgZGVmYXVsdD1fdXVpZCksCiAgICAgICAgc2EuQ29sdW1uKCJvcmdfaWQiLCBQR19VVUlELCBudWxsYWJsZT1GYWxzZSksCiAgICAgICAgc2EuQ29sdW1uKCJzaXRlX2lkIiwgUEdfVVVJRCwgbnVsbGFibGU9RmFsc2UpLAogICAgICAgIHNhLkNvbHVtbigiY3JlYXRlZF9hdCIsIHNhLkRhdGVUaW1lKHRpbWV6b25lPVRydWUpLCBudWxsYWJsZT1GYWxzZSwgc2VydmVyX2RlZmF1bHQ9X25vdygpKSwKICAgICAgICBzYS5Db2x1bW4oImNyZWF0ZWRfYnkiLCBzYS5TdHJpbmcoNjQpLCBudWxsYWJsZT1GYWxzZSwgc2VydmVyX2RlZmF1bHQ9InN5c3RlbSIpLAogICAgICAgIHNhLkNvbHVtbigidXBkYXRlZF9hdCIsIHNhLkRhdGVUaW1lKHRpbWV6b25lPVRydWUpLCBudWxsYWJsZT1GYWxzZSwgc2VydmVyX2RlZmF1bHQ9X25vdygpKSwKICAgICAgICBzYS5Db2x1bW4oImRlbGV0ZWRfYXQiLCBzYS5EYXRlVGltZSh0aW1lem9uZT1UcnVlKSwgbnVsbGFibGU9VHJ1ZSksCiAgICAgICAgc2EuQ29sdW1uKCJuYW1lIiwgc2EuU3RyaW5nKDEyOCksIG51bGxhYmxlPUZhbHNlKSwKICAgICAgICBzYS5Db2x1bW4oInN0YXR1cyIsIHNhLlN0cmluZygzMiksIG51bGxhYmxlPUZhbHNlLCBzZXJ2ZXJfZGVmYXVsdD0iYWN0aXZlIiksCiAgICAgICAgc2EuQ29sdW1uKCJzY2VuYXJpb190YWciLCBzYS5TdHJpbmcoMzIpLCBudWxsYWJsZT1UcnVlKSwKICAgICkKICAgIG9wLmNyZWF0ZV9pbmRleCgiaXhfb3JnX29yZ19pZCIsICJvcmciLCBbIm9yZ19pZCJdKQogICAgb3AuY3JlYXRlX2luZGV4KCJpeF9vcmdfc2l0ZV9pZCIsICJvcmciLCBbInNpdGVfaWQiXSkKICAgIG9wLmNyZWF0ZV9pbmRleCgiaXhfb3JnX2RlbGV0ZWRfYXQiLCAib3JnIiwgWyJkZWxldGVkX2F0Il0pCgogICAgIyDilIDilIAgbWVtYmVyIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAogICAgb3AuY3JlYXRlX3RhYmxlKAogICAgICAgICJtZW1iZXIiLAogICAgICAgIHNhLkNvbHVtbigiaWQiLCBQR19VVUlELCBwcmltYXJ5X2tleT1UcnVlLCBkZWZhdWx0PV91dWlkKSwKICAgICAgICBzYS5Db2x1bW4oIm9yZ19pZCIsIFBHX1VVSUQsIG51bGxhYmxlPUZhbHNlKSwKICAgICAgICBzYS5Db2x1bW4oInNpdGVfaWQiLCBQR19VVUlELCBudWxsYWJsZT1GYWxzZSksCiAgICAgICAgc2EuQ29sdW1uKCJjcmVhdGVkX2F0Iiwgc2EuRGF0ZVRpbWUodGltZXpvbmU9VHJ1ZSksIG51bGxhYmxlPUZhbHNlLCBzZXJ2ZXJfZGVmYXVsdD1fbm93KCkpLAogICAgICAgIHNhLkNvbHVtbigiY3JlYXRlZF9ieSIsIHNhLlN0cmluZyg2NCksIG51bGxhYmxlPUZhbHNlLCBzZXJ2ZXJfZGVmYXVsdD0ic3lzdGVtIiksCiAgICAgICAgc2EuQ29sdW1uKCJ1cGRhdGVkX2F0Iiwgc2EuRGF0ZVRpbWUodGltZXpvbmU9VHJ1ZSksIG51bGxhYmxlPUZhbHNlLCBzZXJ2ZXJfZGVmYXVsdD1fbm93KCkpLAogICAgICAgIHNhLkNvbHVtbigiZGVsZXRlZF9hdCIsIHNhLkRhdGVUaW1lKHRpbWV6b25lPVRydWUpLCBudWxsYWJsZT1UcnVlKSwKICAgICAgICBzYS5Db2x1bW4oIm5hbWUiLCBzYS5TdHJpbmcoNjQpLCBudWxsYWJsZT1GYWxzZSksCiAgICAgICAgc2EuQ29sdW1uKCJwaG9uZSIsIHNhLlN0cmluZygzMiksIG51bGxhYmxlPUZhbHNlKSwKICAgICAgICBzYS5Db2x1bW4oInN0YXR1cyIsIHNhLlN0cmluZygzMiksIG51bGxhYmxlPUZhbHNlLCBzZXJ2ZXJfZGVmYXVsdD0iYWN0aXZlIiksCiAgICAgICAgc2EuQ29sdW1uKCJsZXZlbCIsIHNhLlN0cmluZygzMiksIG51bGxhYmxlPUZhbHNlLCBzZXJ2ZXJfZGVmYXVsdD0ibm9ybWFsIiksCiAgICAgICAgc2EuQ29sdW1uKCJzY2VuYXJpb190YWciLCBzYS5TdHJpbmcoMzIpLCBudWxsYWJsZT1UcnVlKSwKICAgICkKICAgIG9wLmNyZWF0ZV9pbmRleCgiaXhfbWVtYmVyX29yZ19pZCIsICJtZW1iZXIiLCBbIm9yZ19pZCJdKQogICAgb3AuY3JlYXRlX2luZGV4KCJpeF9tZW1iZXJfc2l0ZV9pZCIsICJtZW1iZXIiLCBbInNpdGVfaWQiXSkKICAgIG9wLmNyZWF0ZV9pbmRleCgiaXhfbWVtYmVyX2RlbGV0ZWRfYXQiLCAibWVtYmVyIiwgWyJkZWxldGVkX2F0Il0pCgogICAgIyDilIDilIAgbWVtYmVyX2ludGVyYWN0aW9uIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAogICAgb3AuY3JlYXRlX3RhYmxlKAogICAgICAgICJtZW1iZXJfaW50ZXJhY3Rpb24iLAogICAgICAgIHNhLkNvbHVtbigiaWQiLCBQR19VVUlELCBwcmltYXJ5X2tleT1UcnVlLCBkZWZhdWx0PV91dWlkKSwKICAgICAgICBzYS5Db2x1bW4oIm9yZ19pZCIsIFBHX1VVSUQsIG51bGxhYmxlPUZhbHNlKSwKICAgICAgICBzYS5Db2x1bW4oInNpdGVfaWQiLCBQR19VVUlELCBudWxsYWJsZT1GYWxzZSksCiAgICAgICAgc2EuQ29sdW1uKCJjcmVhdGVkX2F0Iiwgc2EuRGF0ZVRpbWUodGltZXpvbmU9VHJ1ZSksIG51bGxhYmxlPUZhbHNlLCBzZXJ2ZXJfZGVmYXVsdD1fbm93KCkpLAogICAgICAgIHNhLkNvbHVtbigiY3JlYXRlZF9ieSIsIHNhLlN0cmluZyg2NCksIG51bGxhYmxlPUZhbHNlLCBzZXJ2ZXJfZGVmYXVsdD0ic3lzdGVtIiksCiAgICAgICAgc2EuQ29sdW1uKCJ1cGRhdGVkX2F0Iiwgc2EuRGF0ZVRpbWUodGltZXpvbmU9VHJ1ZSksIG51bGxhYmxlPUZhbHNlLCBzZXJ2ZXJfZGVmYXVsdD1fbm93KCkpLAogICAgICAgIHNhLkNvbHVtbigiZGVsZXRlZF9hdCIsIHNhLkRhdGVUaW1lKHRpbWV6b25lPVRydWUpLCBudWxsYWJsZT1UcnVlKSwKICAgICAgICBzYS5Db2x1bW4oIm1lbWJlcl9pZCIsIFBHX1VVSUQsIG51bGxhYmxlPUZhbHNlKSwKICAgICAgICBzYS5Db2x1bW4oImludGVyYWN0aW9uX3R5cGUiLCBzYS5TdHJpbmcoMzIpLCBudWxsYWJsZT1GYWxzZSksCiAgICAgICAgc2EuQ29sdW1uKCJzb3VyY2UiLCBzYS5TdHJpbmcoMTYpLCBudWxsYWJsZT1GYWxzZSksCiAgICAgICAgc2EuQ29sdW1uKCJjb250ZW50Iiwgc2EuVGV4dCwgbnVsbGFibGU9VHJ1ZSksCiAgICAgICAgc2EuQ29sdW1uKCJyZWZfaWQiLCBQR19VVUlELCBudWxsYWJsZT1UcnVlKSwKICAgICAgICBzYS5Db2x1bW4oImVzY2FsYXRlZCIsIHNhLkJvb2xlYW4sIG51bGxhYmxlPUZhbHNlLCBzZXJ2ZXJfZGVmYXVsdD1zYS5mYWxzZSgpKSwKICAgICAgICBzYS5Db2x1bW4oIm9jY3VycmVkX2F0Iiwgc2EuRGF0ZVRpbWUodGltZXpvbmU9VHJ1ZSksIG51bGxhYmxlPUZhbHNlKSwKICAgICkKICAgIG9wLmNyZWF0ZV9pbmRleCgiaXhfbWVtYmVyX2ludGVyYWN0aW9uX29yZ19pZCIsICJtZW1iZXJfaW50ZXJhY3Rpb24iLCBbIm9yZ19pZCJdKQogICAgb3AuY3JlYXRlX2luZGV4KCJpeF9tZW1iZXJfaW50ZXJhY3Rpb25fc2l0ZV9pZCIsICJtZW1iZXJfaW50ZXJhY3Rpb24iLCBbInNpdGVfaWQiXSkKICAgIG9wLmNyZWF0ZV9pbmRleCgiaXhfbWVtYmVyX2ludGVyYWN0aW9uX2RlbGV0ZWRfYXQiLCAibWVtYmVyX2ludGVyYWN0aW9uIiwgWyJkZWxldGVkX2F0Il0pCiAgICBvcC5jcmVhdGVfaW5kZXgoIml4X21lbWJlcl9pbnRlcmFjdGlvbl9tZW1iZXJfaWQiLCAibWVtYmVyX2ludGVyYWN0aW9uIiwgWyJtZW1iZXJfaWQiXSkKICAgIG9wLmNyZWF0ZV9pbmRleCgiaXhfbWVtYmVyX2ludGVyYWN0aW9uX2ludGVyYWN0aW9uX3R5cGUiLCAibWVtYmVyX2ludGVyYWN0aW9uIiwgWyJpbnRlcmFjdGlvbl90eXBlIl0pCiAgICBvcC5jcmVhdGVfaW5kZXgoIml4X21lbWJlcl9pbnRlcmFjdGlvbl9zb3VyY2UiLCAibWVtYmVyX2ludGVyYWN0aW9uIiwgWyJzb3VyY2UiXSkKICAgIG9wLmNyZWF0ZV9pbmRleCgiaXhfbWVtYmVyX2ludGVyYWN0aW9uX3JlZl9pZCIsICJtZW1iZXJfaW50ZXJhY3Rpb24iLCBbInJlZl9pZCJdKQogICAgb3AuY3JlYXRlX2luZGV4KCJpeF9tZW1iZXJfaW50ZXJhY3Rpb25fb2NjdXJyZWRfYXQiLCAibWVtYmVyX2ludGVyYWN0aW9uIiwgWyJvY2N1cnJlZF9hdCJdKQogICAgb3AuY3JlYXRlX2luZGV4KCJpeF9tZW1iZXJfaW50ZXJhY3Rpb25fb3JnX3R5cGVfc3JjIiwgIm1lbWJlcl9pbnRlcmFjdGlvbiIsCiAgICAgICAgICAgICAgICAgICAgWyJvcmdfaWQiLCAiaW50ZXJhY3Rpb25fdHlwZSIsICJzb3VyY2UiXSkKICAgIG9wLmNyZWF0ZV9pbmRleCgiaXhfbWVtYmVyX2ludGVyYWN0aW9uX29yZ190aW1lIiwgIm1lbWJlcl9pbnRlcmFjdGlvbiIsCiAgICAgICAgICAgICAgICAgICAgWyJvcmdfaWQiLCAib2NjdXJyZWRfYXQiXSkKCiAgICAjIOKUgOKUgCDmpa3li5nkuovlr6booagg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACiAgICBvcC5jcmVhdGVfdGFibGUoCiAgICAgICAgIm1lbWJlcl9jZXJ0aWZpY2F0aW9uIiwKICAgICAgICBzYS5Db2x1bW4oImlkIiwgUEdfVVVJRCwgcHJpbWFyeV9rZXk9VHJ1ZSwgZGVmYXVsdD1fdXVpZCksCiAgICAgICAgc2EuQ29sdW1uKCJvcmdfaWQiLCBQR19VVUlELCBudWxsYWJsZT1GYWxzZSksCiAgICAgICAgc2EuQ29sdW1uKCJzaXRlX2lkIiwgUEdfVVVJRCwgbnVsbGFibGU9RmFsc2UpLAogICAgICAgIHNhLkNvbHVtbigiY3JlYXRlZF9hdCIsIHNhLkRhdGVUaW1lKHRpbWV6b25lPVRydWUpLCBudWxsYWJsZT1GYWxzZSwgc2VydmVyX2RlZmF1bHQ9X25vdygpKSwKICAgICAgICBzYS5Db2x1bW4oImNyZWF0ZWRfYnkiLCBzYS5TdHJpbmcoNjQpLCBudWxsYWJsZT1GYWxzZSwgc2VydmVyX2RlZmF1bHQ9InN5c3RlbSIpLAogICAgICAgIHNhLkNvbHVtbigidXBkYXRlZF9hdCIsIHNhLkRhdGVUaW1lKHRpbWV6b25lPVRydWUpLCBudWxsYWJsZT1GYWxzZSwgc2VydmVyX2RlZmF1bHQ9X25vdygpKSwKICAgICAgICBzYS5Db2x1bW4oImRlbGV0ZWRfYXQiLCBzYS5EYXRlVGltZSh0aW1lem9uZT1UcnVlKSwgbnVsbGFibGU9VHJ1ZSksCiAgICAgICAgc2EuQ29sdW1uKCJtZW1iZXJfaWQiLCBQR19VVUlELCBudWxsYWJsZT1GYWxzZSksCiAgICAgICAgc2EuQ29sdW1uKCJjZXJ0aWZpY2F0aW9uX3R5cGUiLCBzYS5TdHJpbmcoMzIpLCBudWxsYWJsZT1GYWxzZSwgc2VydmVyX2RlZmF1bHQ9ImNvbXBhbnkiKSwKICAgICAgICBzYS5Db2x1bW4oInN0YXR1cyIsIHNhLlN0cmluZygzMiksIG51bGxhYmxlPUZhbHNlLCBzZXJ2ZXJfZGVmYXVsdD0iYXBwcm92ZWQiKSwKICAgICkKICAgIG9wLmNyZWF0ZV9pbmRleCgiaXhfbWVtYmVyX2NlcnRpZmljYXRpb25fbWVtYmVyX2lkIiwgIm1lbWJlcl9jZXJ0aWZpY2F0aW9uIiwgWyJtZW1iZXJfaWQiXSkKCiAgICBvcC5jcmVhdGVfdGFibGUoCiAgICAgICAgImRlbWFuZCIsCiAgICAgICAgc2EuQ29sdW1uKCJpZCIsIFBHX1VVSUQsIHByaW1hcnlfa2V5PVRydWUsIGRlZmF1bHQ9X3V1aWQpLAogICAgICAgIHNhLkNvbHVtbigib3JnX2lkIiwgUEdfVVVJRCwgbnVsbGFibGU9RmFsc2UpLAogICAgICAgIHNhLkNvbHVtbigic2l0ZV9pZCIsIFBHX1VVSUQsIG51bGxhYmxlPUZhbHNlKSwKICAgICAgICBzYS5Db2x1bW4oImNyZWF0ZWRfYXQiLCBzYS5EYXRlVGltZSh0aW1lem9uZT1UcnVlKSwgbnVsbGFibGU9RmFsc2UsIHNlcnZlcl9kZWZhdWx0PV9ub3coKSksCiAgICAgICAgc2EuQ29sdW1uKCJjcmVhdGVkX2J5Iiwgc2EuU3RyaW5nKDY0KSwgbnVsbGFibGU9RmFsc2UsIHNlcnZlcl9kZWZhdWx0PSJzeXN0ZW0iKSwKICAgICAgICBzYS5Db2x1bW4oInVwZGF0ZWRfYXQiLCBzYS5EYXRlVGltZSh0aW1lem9uZT1UcnVlKSwgbnVsbGFibGU9RmFsc2UsIHNlcnZlcl9kZWZhdWx0PV9ub3coKSksCiAgICAgICAgc2EuQ29sdW1uKCJkZWxldGVkX2F0Iiwgc2EuRGF0ZVRpbWUodGltZXpvbmU9VHJ1ZSksIG51bGxhYmxlPVRydWUpLAogICAgICAgIHNhLkNvbHVtbigibWVtYmVyX2lkIiwgUEdfVVVJRCwgbnVsbGFibGU9RmFsc2UpLAogICAgICAgIHNhLkNvbHVtbigidGl0bGUiLCBzYS5TdHJpbmcoMTYwKSwgbnVsbGFibGU9RmFsc2UpLAogICAgICAgIHNhLkNvbHVtbigiYW1vdW50X2NlbnRzIiwgc2EuSW50ZWdlciwgbnVsbGFibGU9VHJ1ZSksCiAgICAgICAgc2EuQ29sdW1uKCJzdGF0dXMiLCBzYS5TdHJpbmcoMzIpLCBudWxsYWJsZT1GYWxzZSwgc2VydmVyX2RlZmF1bHQ9Im9wZW4iKSwKICAgICkKICAgIG9wLmNyZWF0ZV9pbmRleCgiaXhfZGVtYW5kX21lbWJlcl9pZCIsICJkZW1hbmQiLCBbIm1lbWJlcl9pZCJdKQoKICAgIG9wLmNyZWF0ZV90YWJsZSgKICAgICAgICAiYWN0aXZpdHkiLAogICAgICAgIHNhLkNvbHVtbigiaWQiLCBQR19VVUlELCBwcmltYXJ5X2tleT1UcnVlLCBkZWZhdWx0PV91dWlkKSwKICAgICAgICBzYS5Db2x1bW4oIm9yZ19pZCIsIFBHX1VVSUQsIG51bGxhYmxlPUZhbHNlKSwKICAgICAgICBzYS5Db2x1bW4oInNpdGVfaWQiLCBQR19VVUlELCBudWxsYWJsZT1GYWxzZSksCiAgICAgICAgc2EuQ29sdW1uKCJjcmVhdGVkX2F0Iiwgc2EuRGF0ZVRpbWUodGltZXpvbmU9VHJ1ZSksIG51bGxhYmxlPUZhbHNlLCBzZXJ2ZXJfZGVmYXVsdD1fbm93KCkpLAogICAgICAgIHNhLkNvbHVtbigiY3JlYXRlZF9ieSIsIHNhLlN0cmluZyg2NCksIG51bGxhYmxlPUZhbHNlLCBzZXJ2ZXJfZGVmYXVsdD0ic3lzdGVtIiksCiAgICAgICAgc2EuQ29sdW1uKCJ1cGRhdGVkX2F0Iiwgc2EuRGF0ZVRpbWUodGltZXpvbmU9VHJ1ZSksIG51bGxhYmxlPUZhbHNlLCBzZXJ2ZXJfZGVmYXVsdD1fbm93KCkpLAogICAgICAgIHNhLkNvbHVtbigiZGVsZXRlZF9hdCIsIHNhLkRhdGVUaW1lKHRpbWV6b25lPVRydWUpLCBudWxsYWJsZT1UcnVlKSwKICAgICAgICBzYS5Db2x1bW4oInRpdGxlIiwgc2EuU3RyaW5nKDE2MCksIG51bGxhYmxlPUZhbHNlKSwKICAgICAgICBzYS5Db2x1bW4oInN0YXR1cyIsIHNhLlN0cmluZygzMiksIG51bGxhYmxlPUZhbHNlLCBzZXJ2ZXJfZGVmYXVsdD0ib3BlbiIpLAogICAgKQoKICAgIG9wLmNyZWF0ZV90YWJsZSgKICAgICAgICAiYWN0aXZpdHlfc2lnbnVwIiwKICAgICAgICBzYS5Db2x1bW4oImlkIiwgUEdfVVVJRCwgcHJpbWFyeV9rZXk9VHJ1ZSwgZGVmYXVsdD1fdXVpZCksCiAgICAgICAgc2EuQ29sdW1uKCJvcmdfaWQiLCBQR19VVUlELCBudWxsYWJsZT1GYWxzZSksCiAgICAgICAgc2EuQ29sdW1uKCJzaXRlX2lkIiwgUEdfVVVJRCwgbnVsbGFibGU9RmFsc2UpLAogICAgICAgIHNhLkNvbHVtbigiY3JlYXRlZF9hdCIsIHNhLkRhdGVUaW1lKHRpbWV6b25lPVRydWUpLCBudWxsYWJsZT1GYWxzZSwgc2VydmVyX2RlZmF1bHQ9X25vdygpKSwKICAgICAgICBzYS5Db2x1bW4oImNyZWF0ZWRfYnkiLCBzYS5TdHJpbmcoNjQpLCBudWxsYWJsZT1GYWxzZSwgc2VydmVyX2RlZmF1bHQ9InN5c3RlbSIpLAogICAgICAgIHNhLkNvbHVtbigidXBkYXRlZF9hdCIsIHNhLkRhdGVUaW1lKHRpbWV6b25lPVRydWUpLCBudWxsYWJsZT1GYWxzZSwgc2VydmVyX2RlZmF1bHQ9X25vdygpKSwKICAgICAgICBzYS5Db2x1bW4oImRlbGV0ZWRfYXQiLCBzYS5EYXRlVGltZSh0aW1lem9uZT1UcnVlKSwgbnVsbGFibGU9VHJ1ZSksCiAgICAgICAgc2EuQ29sdW1uKCJhY3Rpdml0eV9pZCIsIFBHX1VVSUQsIG51bGxhYmxlPUZhbHNlKSwKICAgICAgICBzYS5Db2x1bW4oIm1lbWJlcl9pZCIsIFBHX1VVSUQsIG51bGxhYmxlPUZhbHNlKSwKICAgICkKICAgIG9wLmNyZWF0ZV9pbmRleCgiaXhfYWN0aXZpdHlfc2lnbnVwX21lbWJlcl9pZCIsICJhY3Rpdml0eV9zaWdudXAiLCBbIm1lbWJlcl9pZCJdKQoKICAgIG9wLmNyZWF0ZV90YWJsZSgKICAgICAgICAiYWN0aXZpdHlfY2hlY2tpbiIsCiAgICAgICAgc2EuQ29sdW1uKCJpZCIsIFBHX1VVSUQsIHByaW1hcnlfa2V5PVRydWUsIGRlZmF1bHQ9X3V1aWQpLAogICAgICAgIHNhLkNvbHVtbigib3JnX2lkIiwgUEdfVVVJRCwgbnVsbGFibGU9RmFsc2UpLAogICAgICAgIHNhLkNvbHVtbigic2l0ZV9pZCIsIFBHX1VVSUQsIG51bGxhYmxlPUZhbHNlKSwKICAgICAgICBzYS5Db2x1bW4oImNyZWF0ZWRfYXQiLCBzYS5EYXRlVGltZSh0aW1lem9uZT1UcnVlKSwgbnVsbGFibGU9RmFsc2UsIHNlcnZlcl9kZWZhdWx0PV9ub3coKSksCiAgICAgICAgc2EuQ29sdW1uKCJjcmVhdGVkX2J5Iiwgc2EuU3RyaW5nKDY0KSwgbnVsbGFibGU9RmFsc2UsIHNlcnZlcl9kZWZhdWx0PSJzeXN0ZW0iKSwKICAgICAgICBzYS5Db2x1bW4oInVwZGF0ZWRfYXQiLCBzYS5EYXRlVGltZSh0aW1lem9uZT1UcnVlKSwgbnVsbGFibGU9RmFsc2UsIHNlcnZlcl9kZWZhdWx0PV9ub3coKSksCiAgICAgICAgc2EuQ29sdW1uKCJkZWxldGVkX2F0Iiwgc2EuRGF0ZVRpbWUodGltZXpvbmU9VHJ1ZSksIG51bGxhYmxlPVRydWUpLAogICAgICAgIHNhLkNvbHVtbigiYWN0aXZpdHlfaWQiLCBQR19VVUlELCBudWxsYWJsZT1GYWxzZSksCiAgICAgICAgc2EuQ29sdW1uKCJtZW1iZXJfaWQiLCBQR19VVUlELCBudWxsYWJsZT1GYWxzZSksCiAgICApCiAgICBvcC5jcmVhdGVfaW5kZXgoIml4X2FjdGl2aXR5X2NoZWNraW5fbWVtYmVyX2lkIiwgImFjdGl2aXR5X2NoZWNraW4iLCBbIm1lbWJlcl9pZCJdKQoKICAgIG9wLmNyZWF0ZV90YWJsZSgKICAgICAgICAiYnV0bGVyX3F1ZXN0aW9uIiwKICAgICAgICBzYS5Db2x1bW4oImlkIiwgUEdfVVVJRCwgcHJpbWFyeV9rZXk9VHJ1ZSwgZGVmYXVsdD1fdXVpZCksCiAgICAgICAgc2EuQ29sdW1uKCJvcmdfaWQiLCBQR19VVUlELCBudWxsYWJsZT1GYWxzZSksCiAgICAgICAgc2EuQ29sdW1uKCJzaXRlX2lkIiwgUEdfVVVJRCwgbnVsbGFibGU9RmFsc2UpLAogICAgICAgIHNhLkNvbHVtbigiY3JlYXRlZF9hdCIsIHNhLkRhdGVUaW1lKHRpbWV6b25lPVRydWUpLCBudWxsYWJsZT1GYWxzZSwgc2VydmVyX2RlZmF1bHQ9X25vdygpKSwKICAgICAgICBzYS5Db2x1bW4oImNyZWF0ZWRfYnkiLCBzYS5TdHJpbmcoNjQpLCBudWxsYWJsZT1GYWxzZSwgc2VydmVyX2RlZmF1bHQ9InN5c3RlbSIpLAogICAgICAgIHNhLkNvbHVtbigidXBkYXRlZF9hdCIsIHNhLkRhdGVUaW1lKHRpbWV6b25lPVRydWUpLCBudWxsYWJsZT1GYWxzZSwgc2VydmVyX2RlZmF1bHQ9X25vdygpKSwKICAgICAgICBzYS5Db2x1bW4oImRlbGV0ZWRfYXQiLCBzYS5EYXRlVGltZSh0aW1lem9uZT1UcnVlKSwgbnVsbGFibGU9VHJ1ZSksCiAgICAgICAgc2EuQ29sdW1uKCJtZW1iZXJfaWQiLCBQR19VVUlELCBudWxsYWJsZT1GYWxzZSksCiAgICAgICAgc2EuQ29sdW1uKCJxdWVzdGlvbiIsIHNhLlRleHQsIG51bGxhYmxlPUZhbHNlKSwKICAgICAgICBzYS5Db2x1bW4oImVzY2FsYXRlZCIsIHNhLkJvb2xlYW4sIG51bGxhYmxlPUZhbHNlLCBzZXJ2ZXJfZGVmYXVsdD1zYS5mYWxzZSgpKSwKICAgICkKICAgIG9wLmNyZWF0ZV9pbmRleCgiaXhfYnV0bGVyX3F1ZXN0aW9uX21lbWJlcl9pZCIsICJidXRsZXJfcXVlc3Rpb24iLCBbIm1lbWJlcl9pZCJdKQoKCmRlZiBkb3duZ3JhZGUoKSAtPiBOb25lOgogICAgZm9yIHQgaW4gKAogICAgICAgICJidXRsZXJfcXVlc3Rpb24iLAogICAgICAgICJhY3Rpdml0eV9jaGVja2luIiwKICAgICAgICAiYWN0aXZpdHlfc2lnbnVwIiwKICAgICAgICAiYWN0aXZpdHkiLAogICAgICAgICJkZW1hbmQiLAogICAgICAgICJtZW1iZXJfY2VydGlmaWNhdGlvbiIsCiAgICAgICAgIm1lbWJlcl9pbnRlcmFjdGlvbiIsCiAgICAgICAgIm1lbWJlciIsCiAgICAgICAgIm9yZyIsCiAgICApOgogICAgICAgIG9wLmRyb3BfdGFibGUodCkK
+"""S4-E2E-026 · 初始遷移：會員空間平台閉環四所需全部表。
+
+Revision ID: 0001_loop4
+Revises:
+Create Date: 2026-11-29
+"""
+
+from __future__ import annotations
+
+import uuid
+
+import sqlalchemy as sa
+from alembic import op
+from sqlalchemy.dialects import postgresql
+
+revision = "0001_loop4"
+down_revision = None
+branch_labels = None
+depends_on = None
+
+PG_UUID = postgresql.UUID(as_uuid=True)
+
+
+def _uuid() -> uuid.UUID:
+    return uuid.uuid4()
+
+
+def _now():
+    return sa.func.now()
+
+
+def upgrade() -> None:
+    # ── org ────────────────────────────────────────────────────────────
+    op.create_table(
+        "org",
+        sa.Column("id", PG_UUID, primary_key=True, default=_uuid),
+        sa.Column("org_id", PG_UUID, nullable=False),
+        sa.Column("site_id", PG_UUID, nullable=False),
+        sa.Column("created_at", sa.DateTime(timezone=True), nullable=False, server_default=_now()),
+        sa.Column("created_by", sa.String(64), nullable=False, server_default="system"),
+        sa.Column("updated_at", sa.DateTime(timezone=True), nullable=False, server_default=_now()),
+        sa.Column("deleted_at", sa.DateTime(timezone=True), nullable=True),
+        sa.Column("name", sa.String(128), nullable=False),
+        sa.Column("status", sa.String(32), nullable=False, server_default="active"),
+        sa.Column("scenario_tag", sa.String(32), nullable=True),
+    )
+    op.create_index("ix_org_org_id", "org", ["org_id"])
+    op.create_index("ix_org_site_id", "org", ["site_id"])
+    op.create_index("ix_org_deleted_at", "org", ["deleted_at"])
+
+    # ── member ─────────────────────────────────────────────────────────
+    op.create_table(
+        "member",
+        sa.Column("id", PG_UUID, primary_key=True, default=_uuid),
+        sa.Column("org_id", PG_UUID, nullable=False),
+        sa.Column("site_id", PG_UUID, nullable=False),
+        sa.Column("created_at", sa.DateTime(timezone=True), nullable=False, server_default=_now()),
+        sa.Column("created_by", sa.String(64), nullable=False, server_default="system"),
+        sa.Column("updated_at", sa.DateTime(timezone=True), nullable=False, server_default=_now()),
+        sa.Column("deleted_at", sa.DateTime(timezone=True), nullable=True),
+        sa.Column("name", sa.String(64), nullable=False),
+        sa.Column("phone", sa.String(32), nullable=False),
+        sa.Column("status", sa.String(32), nullable=False, server_default="active"),
+        sa.Column("level", sa.String(32), nullable=False, server_default="normal"),
+        sa.Column("scenario_tag", sa.String(32), nullable=True),
+    )
+    op.create_index("ix_member_org_id", "member", ["org_id"])
+    op.create_index("ix_member_site_id", "member", ["site_id"])
+    op.create_index("ix_member_deleted_at", "member", ["deleted_at"])
+
+    # ── member_interaction ─────────────────────────────────────────────
+    op.create_table(
+        "member_interaction",
+        sa.Column("id", PG_UUID, primary_key=True, default=_uuid),
+        sa.Column("org_id", PG_UUID, nullable=False),
+        sa.Column("site_id", PG_UUID, nullable=False),
+        sa.Column("created_at", sa.DateTime(timezone=True), nullable=False, server_default=_now()),
+        sa.Column("created_by", sa.String(64), nullable=False, server_default="system"),
+        sa.Column("updated_at", sa.DateTime(timezone=True), nullable=False, server_default=_now()),
+        sa.Column("deleted_at", sa.DateTime(timezone=True), nullable=True),
+        sa.Column("member_id", PG_UUID, nullable=False),
+        sa.Column("interaction_type", sa.String(32), nullable=False),
+        sa.Column("source", sa.String(16), nullable=False),
+        sa.Column("content", sa.Text, nullable=True),
+        sa.Column("ref_id", PG_UUID, nullable=True),
+        sa.Column("escalated", sa.Boolean, nullable=False, server_default=sa.false()),
+        sa.Column("occurred_at", sa.DateTime(timezone=True), nullable=False),
+    )
+    op.create_index("ix_member_interaction_org_id", "member_interaction", ["org_id"])
+    op.create_index("ix_member_interaction_site_id", "member_interaction", ["site_id"])
+    op.create_index("ix_member_interaction_deleted_at", "member_interaction", ["deleted_at"])
+    op.create_index("ix_member_interaction_member_id", "member_interaction", ["member_id"])
+    op.create_index("ix_member_interaction_interaction_type", "member_interaction", ["interaction_type"])
+    op.create_index("ix_member_interaction_source", "member_interaction", ["source"])
+    op.create_index("ix_member_interaction_ref_id", "member_interaction", ["ref_id"])
+    op.create_index("ix_member_interaction_occurred_at", "member_interaction", ["occurred_at"])
+    op.create_index("ix_member_interaction_org_type_src", "member_interaction",
+                    ["org_id", "interaction_type", "source"])
+    op.create_index("ix_member_interaction_org_time", "member_interaction",
+                    ["org_id", "occurred_at"])
+
+    # ── 業務事實表 ─────────────────────────────────────────────────────
+    op.create_table(
+        "member_certification",
+        sa.Column("id", PG_UUID, primary_key=True, default=_uuid),
+        sa.Column("org_id", PG_UUID, nullable=False),
+        sa.Column("site_id", PG_UUID, nullable=False),
+        sa.Column("created_at", sa.DateTime(timezone=True), nullable=False, server_default=_now()),
+        sa.Column("created_by", sa.String(64), nullable=False, server_default="system"),
+        sa.Column("updated_at", sa.DateTime(timezone=True), nullable=False, server_default=_now()),
+        sa.Column("deleted_at", sa.DateTime(timezone=True), nullable=True),
+        sa.Column("member_id", PG_UUID, nullable=False),
+        sa.Column("certification_type", sa.String(32), nullable=False, server_default="company"),
+        sa.Column("status", sa.String(32), nullable=False, server_default="approved"),
+    )
+    op.create_index("ix_member_certification_member_id", "member_certification", ["member_id"])
+
+    op.create_table(
+        "demand",
+        sa.Column("id", PG_UUID, primary_key=True, default=_uuid),
+        sa.Column("org_id", PG_UUID, nullable=False),
+        sa.Column("site_id", PG_UUID, nullable=False),
+        sa.Column("created_at", sa.DateTime(timezone=True), nullable=False, server_default=_now()),
+        sa.Column("created_by", sa.String(64), nullable=False, server_default="system"),
+        sa.Column("updated_at", sa.DateTime(timezone=True), nullable=False, server_default=_now()),
+        sa.Column("deleted_at", sa.DateTime(timezone=True), nullable=True),
+        sa.Column("member_id", PG_UUID, nullable=False),
+        sa.Column("title", sa.String(160), nullable=False),
+        sa.Column("amount_cents", sa.Integer, nullable=True),
+        sa.Column("status", sa.String(32), nullable=False, server_default="open"),
+    )
+    op.create_index("ix_demand_member_id", "demand", ["member_id"])
+
+    op.create_table(
+        "activity",
+        sa.Column("id", PG_UUID, primary_key=True, default=_uuid),
+        sa.Column("org_id", PG_UUID, nullable=False),
+        sa.Column("site_id", PG_UUID, nullable=False),
+        sa.Column("created_at", sa.DateTime(timezone=True), nullable=False, server_default=_now()),
+        sa.Column("created_by", sa.String(64), nullable=False, server_default="system"),
+        sa.Column("updated_at", sa.DateTime(timezone=True), nullable=False, server_default=_now()),
+        sa.Column("deleted_at", sa.DateTime(timezone=True), nullable=True),
+        sa.Column("title", sa.String(160), nullable=False),
+        sa.Column("status", sa.String(32), nullable=False, server_default="open"),
+    )
+
+    op.create_table(
+        "activity_signup",
+        sa.Column("id", PG_UUID, primary_key=True, default=_uuid),
+        sa.Column("org_id", PG_UUID, nullable=False),
+        sa.Column("site_id", PG_UUID, nullable=False),
+        sa.Column("created_at", sa.DateTime(timezone=True), nullable=False, server_default=_now()),
+        sa.Column("created_by", sa.String(64), nullable=False, server_default="system"),
+        sa.Column("updated_at", sa.DateTime(timezone=True), nullable=False, server_default=_now()),
+        sa.Column("deleted_at", sa.DateTime(timezone=True), nullable=True),
+        sa.Column("activity_id", PG_UUID, nullable=False),
+        sa.Column("member_id", PG_UUID, nullable=False),
+    )
+    op.create_index("ix_activity_signup_member_id", "activity_signup", ["member_id"])
+
+    op.create_table(
+        "activity_checkin",
+        sa.Column("id", PG_UUID, primary_key=True, default=_uuid),
+        sa.Column("org_id", PG_UUID, nullable=False),
+        sa.Column("site_id", PG_UUID, nullable=False),
+        sa.Column("created_at", sa.DateTime(timezone=True), nullable=False, server_default=_now()),
+        sa.Column("created_by", sa.String(64), nullable=False, server_default="system"),
+        sa.Column("updated_at", sa.DateTime(timezone=True), nullable=False, server_default=_now()),
+        sa.Column("deleted_at", sa.DateTime(timezone=True), nullable=True),
+        sa.Column("activity_id", PG_UUID, nullable=False),
+        sa.Column("member_id", PG_UUID, nullable=False),
+    )
+    op.create_index("ix_activity_checkin_member_id", "activity_checkin", ["member_id"])
+
+    op.create_table(
+        "butler_question",
+        sa.Column("id", PG_UUID, primary_key=True, default=_uuid),
+        sa.Column("org_id", PG_UUID, nullable=False),
+        sa.Column("site_id", PG_UUID, nullable=False),
+        sa.Column("created_at", sa.DateTime(timezone=True), nullable=False, server_default=_now()),
+        sa.Column("created_by", sa.String(64), nullable=False, server_default="system"),
+        sa.Column("updated_at", sa.DateTime(timezone=True), nullable=False, server_default=_now()),
+        sa.Column("deleted_at", sa.DateTime(timezone=True), nullable=True),
+        sa.Column("member_id", PG_UUID, nullable=False),
+        sa.Column("question", sa.Text, nullable=False),
+        sa.Column("escalated", sa.Boolean, nullable=False, server_default=sa.false()),
+    )
+    op.create_index("ix_butler_question_member_id", "butler_question", ["member_id"])
+
+
+def downgrade() -> None:
+    for t in (
+        "butler_question",
+        "activity_checkin",
+        "activity_signup",
+        "activity",
+        "demand",
+        "member_certification",
+        "member_interaction",
+        "member",
+        "org",
+    ):
+        op.drop_table(t)
