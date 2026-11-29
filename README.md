@@ -80,8 +80,8 @@ pip install -r requirements.txt
 
 # 3) 環境變數（配置與密鑰只從環境變數讀取）
 #    直接 export，或寫入 .env 後 source（.env 不入版本庫）
-export DATABASE_URL="postgresql+psycopg://member_space@127.0.0.1:5432/member_space"
-export TEST_DATABASE_URL="postgresql+psycopg://member_space@127.0.0.1:5432/member_space_test"
+export DATABASE_URL="postgresql+psycopg://<user>@<host>:5432/<db>"
+export TEST_DATABASE_URL="postgresql+psycopg://<user>@<host>:5432/<test_db>"
 export REDIS_URL="redis://127.0.0.1:6379/0"
 # 若用 .env 檔：把上面三行寫入 .env，再 set -a && . ./.env && set +a
 
@@ -110,9 +110,13 @@ python scripts/seed.py --scenario loop4 --reset --out docs/loop4-seed-result.jso
 
 | 變數 | 用途 | 預設 / 示例 |
 |---|---|---|
-| `DATABASE_URL` | 主資料庫連線（seed 寫入、服務運行） | `postgresql+psycopg://member_space@127.0.0.1:5432/member_space` |
+| `DATABASE_URL` | 主資料庫連線（seed 寫入、服務運行） | `postgresql+psycopg://<user>@<host>:5432/<db>` |
 | `TEST_DATABASE_URL` | 測試專用資料庫（測試會 drop/recreate 表） | 同上，庫名改 `_test` |
 | `REDIS_URL` | Redis（統一技術約定包含 Redis；本單測試未依賴） | `redis://127.0.0.1:6379/0` |
+
+**Python 依賴**：`requirements.txt` 已列出全部依賴，其中 PostgreSQL 驅動為 **`psycopg`**（psycopg 3，`psycopg[binary]` 為含預編譯 libpq 的版本），安裝 `pip install -r requirements.txt` 即會一併安裝。
+
+**截圖的前置條件**：`scripts/capture_card.py` 需要 **本機 PostgreSQL 16 實例**（讀取 `DATABASE_URL`）與 **Playwright 的 Chromium**（`playwright install chromium`）。以 `--from-db` 模式執行時直接連本地資料庫、以 `--base-url` 模式執行時則需先起 `uvicorn app.main:app --port 8099`。截圖本身**不依賴任何外部服務**，無需登入或連線到第三方。
 
 **憑證處理**：本倉庫**不含任何密碼或金鑰**。本地開發採 PostgreSQL `trust` 認證（無密碼，`docker/docker-compose.yml` 內 `POSTGRES_HOST_AUTH_METHOD: trust`）；部署到客戶環境時，密碼一律由環境變數 / secret 注入，例如：
 
