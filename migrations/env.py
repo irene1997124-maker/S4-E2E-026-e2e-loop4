@@ -1,1 +1,63 @@
-IiIiClM0LUUyRS0wMjYgwrcgQWxlbWJpYyDnkrDlooPoqK3lrprjgIIKCumAo+e3muWtl+S4suWPquW+nueSsOWig+iuiuaVuOiugOWPlu+8iOW3peWWrue1seS4gOaKgOihk+e0hOWumu+8mumFjee9ruiIh+WvhumRsOWPquW+nueSsOWig+iuiuaVuOiugOWPlu+8ieOAggoiIiIKCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBvcwppbXBvcnQgc3lzCmZyb20gbG9nZ2luZy5jb25maWcgaW1wb3J0IGZpbGVDb25maWcKCmZyb20gYWxlbWJpYyBpbXBvcnQgY29udGV4dApmcm9tIHNxbGFsY2hlbXkgaW1wb3J0IGVuZ2luZV9mcm9tX2NvbmZpZywgcG9vbAoKc3lzLnBhdGguaW5zZXJ0KDAsIG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkpKQoKZnJvbSBhcHAubW9kZWxzIGltcG9ydCBCYXNlICAjIG5vcWE6IEU0MDIKCmNvbmZpZyA9IGNvbnRleHQuY29uZmlnCgppZiBjb25maWcuY29uZmlnX2ZpbGVfbmFtZSBpcyBub3QgTm9uZToKICAgIGZpbGVDb25maWcoY29uZmlnLmNvbmZpZ19maWxlX25hbWUpCgojIOmAo+e3muWtl+S4suS4gOW+i+S+huiHqueSsOWig+iuiuaVuApfdXJsID0gb3MuZW52aXJvbi5nZXQoIkRBVEFCQVNFX1VSTCIsICIiKS5zdHJpcCgpCmlmIG5vdCBfdXJsOgogICAgcmFpc2UgUnVudGltZUVycm9yKCLnvLrlsJHnkrDlooPorormlbggREFUQUJBU0VfVVJM77yI6KaLIC5lbnYuZXhhbXBsZe+8iSIpCmNvbmZpZy5zZXRfbWFpbl9vcHRpb24oInNxbGFsY2hlbXkudXJsIiwgX3VybCkKCnRhcmdldF9tZXRhZGF0YSA9IEJhc2UubWV0YWRhdGEKCgpkZWYgcnVuX21pZ3JhdGlvbnNfb2ZmbGluZSgpIC0+IE5vbmU6CiAgICBjb250ZXh0LmNvbmZpZ3VyZSgKICAgICAgICB1cmw9X3VybCwKICAgICAgICB0YXJnZXRfbWV0YWRhdGE9dGFyZ2V0X21ldGFkYXRhLAogICAgICAgIGxpdGVyYWxfYmluZHM9VHJ1ZSwKICAgICAgICBkaWFsZWN0X29wdHM9eyJwYXJhbXN0eWxlIjogIm5hbWVkIn0sCiAgICAgICAgY29tcGFyZV90eXBlPVRydWUsCiAgICApCiAgICB3aXRoIGNvbnRleHQuYmVnaW5fdHJhbnNhY3Rpb24oKToKICAgICAgICBjb250ZXh0LnJ1bl9taWdyYXRpb25zKCkKCgpkZWYgcnVuX21pZ3JhdGlvbnNfb25saW5lKCkgLT4gTm9uZToKICAgIGNvbm5lY3RhYmxlID0gZW5naW5lX2Zyb21fY29uZmlnKAogICAgICAgIGNvbmZpZy5nZXRfc2VjdGlvbihjb25maWcuY29uZmlnX2luaV9zZWN0aW9uLCB7fSksCiAgICAgICAgcHJlZml4PSJzcWxhbGNoZW15LiIsCiAgICAgICAgcG9vbGNsYXNzPXBvb2wuTnVsbFBvb2wsCiAgICApCiAgICB3aXRoIGNvbm5lY3RhYmxlLmNvbm5lY3QoKSBhcyBjb25uZWN0aW9uOgogICAgICAgIGNvbnRleHQuY29uZmlndXJlKAogICAgICAgICAgICBjb25uZWN0aW9uPWNvbm5lY3Rpb24sIHRhcmdldF9tZXRhZGF0YT10YXJnZXRfbWV0YWRhdGEsIGNvbXBhcmVfdHlwZT1UcnVlCiAgICAgICAgKQogICAgICAgIHdpdGggY29udGV4dC5iZWdpbl90cmFuc2FjdGlvbigpOgogICAgICAgICAgICBjb250ZXh0LnJ1bl9taWdyYXRpb25zKCkKCgppZiBjb250ZXh0LmlzX29mZmxpbmVfbW9kZSgpOgogICAgcnVuX21pZ3JhdGlvbnNfb2ZmbGluZSgpCmVsc2U6CiAgICBydW5fbWlncmF0aW9uc19vbmxpbmUoKQo=
+"""
+S4-E2E-026 · Alembic 環境設定。
+
+連線字串只從環境變數讀取（工單統一技術約定：配置與密鑰只從環境變數讀取）。
+"""
+
+from __future__ import annotations
+
+import os
+import sys
+from logging.config import fileConfig
+
+from alembic import context
+from sqlalchemy import engine_from_config, pool
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from app.models import Base  # noqa: E402
+
+config = context.config
+
+if config.config_file_name is not None:
+    fileConfig(config.config_file_name)
+
+# 連線字串一律來自環境變數
+_url = os.environ.get("DATABASE_URL", "").strip()
+if not _url:
+    raise RuntimeError("缺少環境變數 DATABASE_URL（見 .env.example）")
+config.set_main_option("sqlalchemy.url", _url)
+
+target_metadata = Base.metadata
+
+
+def run_migrations_offline() -> None:
+    context.configure(
+        url=_url,
+        target_metadata=target_metadata,
+        literal_binds=True,
+        dialect_opts={"paramstyle": "named"},
+        compare_type=True,
+    )
+    with context.begin_transaction():
+        context.run_migrations()
+
+
+def run_migrations_online() -> None:
+    connectable = engine_from_config(
+        config.get_section(config.config_ini_section, {}),
+        prefix="sqlalchemy.",
+        poolclass=pool.NullPool,
+    )
+    with connectable.connect() as connection:
+        context.configure(
+            connection=connection, target_metadata=target_metadata, compare_type=True
+        )
+        with context.begin_transaction():
+            context.run_migrations()
+
+
+if context.is_offline_mode():
+    run_migrations_offline()
+else:
+    run_migrations_online()
