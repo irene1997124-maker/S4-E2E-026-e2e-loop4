@@ -1,1 +1,148 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIKUzQtRTJFLTAyNiDCtyDnlKggR2l0SHViIFRva2VuIOW7uueri+WFrOmWi+WAieW6q+S4puaOqOmAgeeoi+W8j+eivOOAggoK55So5rOV77yaCiAgICBleHBvcnQgR0hfVE9LRU49Z2hwX3h4eHh4eHh4eHh4eHh4eHh4eHh4CiAgICBweXRob24zIHB1c2hfZ2l0aHViLnB5CgrmiJbogIXvvJoKICAgIEdIX1RPS0VOPWdocF94eHggUkVQT19OQU1FPW15LW5hbWUvUzQtRTJFLTAyNi1lMmUtbG9vcDQgcHl0aG9uMyBwdXNoX2dpdGh1Yi5weQoKVG9rZW4g6ZyA6KaBIGBwdWJsaWNfcmVwb2Agc2NvcGXvvIjlu7rnq4vlhazplovlgInluqsgKyDmjqjpgIHmqpTmoYjvvInjgIIKIiIiCmZyb20gX19mdXR1cmVfXyBpbXBvcnQgYW5ub3RhdGlvbnMKCmltcG9ydCBiYXNlNjQKaW1wb3J0IGpzb24KaW1wb3J0IG9zCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHVybGxpYi5lcnJvcgppbXBvcnQgdXJsbGliLnJlcXVlc3QKClNSQyA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmFic3BhdGgoX19maWxlX18pKQpBUEkgPSAiaHR0cHM6Ly9hcGkuZ2l0aHViLmNvbSIKClRPS0VOID0gb3MuZW52aXJvbi5nZXQoIkdIX1RPS0VOIiwgIiIpLnN0cmlwKCkKUkVQT19OQU1FID0gb3MuZW52aXJvbi5nZXQoIlJFUE9fTkFNRSIsICJTNC1FMkUtMDI2LWUyZS1sb29wNCIpLnN0cmlwKCkKREVTQ1JJUFRJT04gPSAoCiAgICAiUzQtRTJFLTAyNiDkvJrlkZjnqbrpl7TlubPlj7Agwrcg6Zet546v5Zub77ya5bCP56iL5bqP6KGM5Li65Zue5rWB5ZCO55qE5Lya5ZGY55S75YOP5LiO5pyI5rS75qC45a+5IOKAlCAiCiAgICAi56uv5Yiw56uv6IGU6LCD5LiO5Zue5b2S5rWL6K+V5YiH54mH77yIc2VlZC5weSAtLXNjZW5hcmlvIGxvb3A0IC8gcHl0ZXN0ICsgaHR0cHggLyBQbGF5d3JpZ2h0IOWNoeeJh+aIquWbvu+8iSIKKQoKCmRlZiBhcGkobWV0aG9kOiBzdHIsIHBhdGg6IHN0ciwgZGF0YT1Ob25lKToKICAgIHJlcSA9IHVybGxpYi5yZXF1ZXN0LlJlcXVlc3QoCiAgICAgICAgQVBJICsgcGF0aCwKICAgICAgICBtZXRob2Q9bWV0aG9kLAogICAgICAgIGhlYWRlcnM9ewogICAgICAgICAgICAiQXV0aG9yaXphdGlvbiI6ICJCZWFyZXIgIiArIFRPS0VOLAogICAgICAgICAgICAiQWNjZXB0IjogImFwcGxpY2F0aW9uL3ZuZC5naXRodWIranNvbiIsCiAgICAgICAgICAgICJYLUdpdEh1Yi1BcGktVmVyc2lvbiI6ICIyMDIyLTExLTI4IiwKICAgICAgICAgICAgIkNvbnRlbnQtVHlwZSI6ICJhcHBsaWNhdGlvbi9qc29uIiwKICAgICAgICB9LAogICAgICAgIGRhdGE9anNvbi5kdW1wcyhkYXRhKS5lbmNvZGUoKSBpZiBkYXRhIGlzIG5vdCBOb25lIGVsc2UgTm9uZSwKICAgICkKICAgIHRyeToKICAgICAgICB3aXRoIHVybGxpYi5yZXF1ZXN0LnVybG9wZW4ocmVxLCB0aW1lb3V0PTYwKSBhcyByOgogICAgICAgICAgICBib2R5ID0gci5yZWFkKCkuZGVjb2RlKCkKICAgICAgICAgICAgcmV0dXJuIHIuc3RhdHVzLCAoanNvbi5sb2Fkcyhib2R5KSBpZiBib2R5IGVsc2Uge30pCiAgICBleGNlcHQgdXJsbGliLmVycm9yLkhUVFBFcnJvciBhcyBlOgogICAgICAgIGJvZHkgPSBlLnJlYWQoKS5kZWNvZGUoKQogICAgICAgIHRyeToKICAgICAgICAgICAgcmV0dXJuIGUuY29kZSwganNvbi5sb2Fkcyhib2R5KQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgIHJldHVybiBlLmNvZGUsIHsibWVzc2FnZSI6IGJvZHlbOjMwMF19CgoKZGVmIG1haW4oKSAtPiBpbnQ6CiAgICBpZiBub3QgVE9LRU46CiAgICAgICAgcHJpbnQoIuKdjCDoq4vlhYjoqK3lrpogR0hfVE9LRU7vvIhnaHBfIOmWi+mgre+8jOmcgCBwdWJsaWNfcmVwbyBzY29wZe+8iSIpCiAgICAgICAgcHJpbnQoIiAgIOeUn+aIkO+8mmh0dHBzOi8vZ2l0aHViLmNvbS9zZXR0aW5ncy90b2tlbnMg4oaSIEZpbmUtZ3JhaW5lZCB0b2tlbiDihpIgcHVibGljX3JlcG8iKQogICAgICAgIHJldHVybiAxCgogICAgIyAxKSDlu7rnq4vlhazplovlgInluqsKICAgIHN0LCByZXMgPSBhcGkoIlBPU1QiLCAiL3VzZXIvcmVwb3MiLCB7CiAgICAgICAgIm5hbWUiOiBSRVBPX05BTUUsCiAgICAgICAgInByaXZhdGUiOiBGYWxzZSwKICAgICAgICAiZGVzY3JpcHRpb24iOiBERVNDUklQVElPTiwKICAgICAgICAiYXV0b19pbml0IjogRmFsc2UsCiAgICAgICAgImhhc19pc3N1ZXMiOiBUcnVlLAogICAgfSkKICAgIGlmIHN0ID09IDIwMToKICAgICAgICBwcmludChmIuKchSDlt7Llu7rnq4vlhazplovlgInluqvvvJp7cmVzWydodG1sX3VybCddfSIpCiAgICBlbGlmIHN0ID09IDQyMjoKICAgICAgICBwcmludChmIuKEue+4jyDlgInluqvlt7LlrZjlnKjvvJp7UkVQT19OQU1FfSIpCiAgICBlbHNlOgogICAgICAgIHByaW50KGYi4p2MIOW7uueri+WkseaVlyAoe3N0fSnvvJp7cmVzLmdldCgnbWVzc2FnZScpfSIpCiAgICAgICAgcmV0dXJuIDEKCiAgICBzdCwgbWUgPSBhcGkoIkdFVCIsICIvdXNlciIpCiAgICBvd25lciA9IG1lLmdldCgibG9naW4iLCAiIikKICAgIHN0LCByZXBvID0gYXBpKCJHRVQiLCBmIi9yZXBvcy97b3duZXJ9L3tSRVBPX05BTUV9IikKICAgIGJyYW5jaCA9IHJlcG8uZ2V0KCJkZWZhdWx0X2JyYW5jaCIsICJtYWluIikKCiAgICAjIDIpIOaUtumbhuaqlOahiAogICAgZmlsZXMgPSBbXQogICAgZm9yIHJvb3QsIGRpcnMsIG5hbWVzIGluIG9zLndhbGsoU1JDKToKICAgICAgICBkaXJzWzpdID0gW2QgZm9yIGQgaW4gZGlycyBpZiBkIG5vdCBpbiAoIl9fcHljYWNoZV9fIiwgIi5naXQiLCAiLnZlbnYiLCAiX3JhdyIpXQogICAgICAgIGZvciBuIGluIG5hbWVzOgogICAgICAgICAgICBpZiBuLmVuZHN3aXRoKCIucHljIikgb3IgbiA9PSAiLmVudiI6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBwID0gb3MucGF0aC5qb2luKHJvb3QsIG4pCiAgICAgICAgICAgIHJlbCA9IG9zLnBhdGgucmVscGF0aChwLCBTUkMpCiAgICAgICAgICAgIHdpdGggb3BlbihwLCAicmIiKSBhcyBmOgogICAgICAgICAgICAgICAgY29udGVudCA9IGYucmVhZCgpCiAgICAgICAgICAgIGZpbGVzLmFwcGVuZCh7CiAgICAgICAgICAgICAgICAicGF0aCI6IHJlbC5yZXBsYWNlKG9zLnNlcCwgIi8iKSwKICAgICAgICAgICAgICAgICJtb2RlIjogIjEwMDc1NSIgaWYgb3MuYWNjZXNzKHAsIG9zLlhfT0spIGVsc2UgIjEwMDY0NCIsCiAgICAgICAgICAgICAgICAidHlwZSI6ICJibG9iIiwKICAgICAgICAgICAgICAgICJjb250ZW50IjogYmFzZTY0LmI2NGVuY29kZShjb250ZW50KS5kZWNvZGUoKSwKICAgICAgICAgICAgfSkKICAgIHByaW50KGYi4oS577iPIOa6luWCmeS4iuWCsyB7bGVuKGZpbGVzKX0g5YCL5qqU5qGIIikKCiAgICAjIDMpIOW7uueriyB0cmVlCiAgICBzdCwgcmVzID0gYXBpKCJQVVQiLCBmIi9yZXBvcy97b3duZXJ9L3tSRVBPX05BTUV9L2dpdC90cmVlcy97YnJhbmNofSIsCiAgICAgICAgICAgICAgICAgIHsidHJlZSI6IGZpbGVzLCAidHJ1bmNhdGlvbiI6ICJ0cnVuY2F0aW9uIn0pCiAgICBpZiBzdCBub3QgaW4gKDIwMCwgMjAxKToKICAgICAgICBwcmludChmIuKdjCB0cmVlIOW7uueri+WkseaVlyAoe3N0fSnvvJp7c3RyKHJlcylbOjMwMF19IikKICAgICAgICByZXR1cm4gMQogICAgdHJlZV9zaGEgPSByZXNbInNoYSJdCgogICAgIyA0KSBjb21taXTvvIjmnIkgYmFzZSDlsLHluLYgcGFyZW5077yM5YaH5bCx5YGaIGluaXRpYWwgY29tbWl077yJCiAgICBzdCwgcmVmID0gYXBpKCJHRVQiLCBmIi9yZXBvcy97b3duZXJ9L3tSRVBPX05BTUV9L2dpdC9yZWYvaGVhZHMve2JyYW5jaH0iKQogICAgcGFyZW50cyA9IFtyZWZbIm9iamVjdCJdWyJzaGEiXV0gaWYgc3QgPT0gMjAwIGVsc2UgW10KICAgIHN0LCByZXMgPSBhcGkoIlBPU1QiLCBmIi9yZXBvcy97b3duZXJ9L3tSRVBPX05BTUV9L2dpdC9jb21taXRzIiwgewogICAgICAgICJtZXNzYWdlIjogIlM0LUUyRS0wMjY6IOWwj+eoi+W6j+ihjOS4uuWbnua1gSDihpIg5Lya5ZGY55S75YOPIC8g5pyI5rS75qC45a+5IOerr+WIsOerr+iBlOiwg+WIh+eJh1xuXG4iCiAgICAgICAgICAgICAgICAgICAiLSBzZWVkLnB5IC0tc2NlbmFyaW8gbG9vcDQg5p6E6YCg5Lik57G75LyB5Lia77ya5LqS5Yqo5LyB5LiaKOiupOivgTEv6ZyA5rGCMS/miqXlkI0y5ZCr562+5YiwMS/mj5Dpl64z5ZCr6L2s5Lq65belMSkg5LiO5Y+q5rWP6KeI5LyB5LiaXG4iCiAgICAgICAgICAgICAgICAgICAiLSDkuInkuKrmjqXlj6PvvJrkvIHkuJror6bmg4XpobXjgIzlsI/nqIvluo/kupLliqjjgI3ljaHniYfjgIHkvJrlkZjnlLvlg4/jgIHpqb7pqbboiLHmnIjmtLvot4PkvJrlkZjkvIHkuJrljaDmr5RcbiIKICAgICAgICAgICAgICAgICAgICItIOacieaViOS6kuWKqCA9IOiupOivgS/lj5HluIMv5oql5ZCNL+etvuWIsC/mj5Dpl64g5LiUIHNvdXJjZT1taW5p77yb57qv5rWP6KeI5LiN6K6h5YWlXG4iCiAgICAgICAgICAgICAgICAgICAiLSBweXRlc3QgKyBodHRweCDnq6/liLDnq6/nlKjkvosgKyBQbGF5d3JpZ2h0IOWNoeeJh+aIquWbvlxuIgogICAgICAgICAgICAgICAgICAgIi0gUG9zdGdyZVNRTCAxNiArIHBndmVjdG9yICsgUmVkaXPvvIhkb2NrZXItY29tcG9zZe+8ieS4jiBBbGVtYmljIOi/geenu1xuIiwKICAgICAgICAidHJlZSI6IHRyZWVfc2hhLAogICAgICAgICJwYXJlbnRzIjogcGFyZW50cywKICAgIH0pCiAgICBpZiBzdCBub3QgaW4gKDIwMCwgMjAxKToKICAgICAgICBwcmludChmIuKdjCBjb21taXQg5aSx5pWXICh7c3R9Ke+8mntzdHIocmVzKVs6MzAwXX0iKQogICAgICAgIHJldHVybiAxCiAgICBjb21taXRfc2hhID0gcmVzWyJzaGEiXQoKICAgICMgNSkg5pu05pawIHJlZgogICAgc3QsIHJlcyA9IGFwaSgiUEFUQ0giLCBmIi9yZXBvcy97b3duZXJ9L3tSRVBPX05BTUV9L2dpdC9yZWZzL2hlYWRzL3ticmFuY2h9IiwKICAgICAgICAgICAgICAgICAgeyJzaGEiOiBjb21taXRfc2hhLCAiZm9yY2UiOiBUcnVlfSkKICAgIGlmIHN0IG5vdCBpbiAoMjAwLCAyMDEpOgogICAgICAgIHByaW50KGYi4p2MIHJlZiDmm7TmlrDlpLHmlZcgKHtzdH0p77yae3N0cihyZXMpWzozMDBdfSIpCiAgICAgICAgcmV0dXJuIDEKCiAgICB1cmwgPSBmImh0dHBzOi8vZ2l0aHViLmNvbS97b3duZXJ9L3tSRVBPX05BTUV9IgogICAgcHJpbnQoZiLinIUg5o6o6YCB5a6M5oiQ77yae3VybH0iKQogICAgcHJpbnQoZiLinIUgY29tbWl077yae2NvbW1pdF9zaGF9IikKICAgIHdpdGggb3Blbihvcy5wYXRoLmpvaW4oU1JDLCAiR0lUSFVCX0lORk8udHh0IiksICJ3IiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICBmLndyaXRlKGYicmVwbz17dXJsfVxuY29tbWl0PXtjb21taXRfc2hhfVxuIikKICAgIHByaW50KGYi4pyFIOizh+ioiuW3suWvq+WFpSB7U1JDfS9HSVRIVUJfSU5GTy50eHQiKQogICAgcmV0dXJuIDAKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgcmFpc2UgU3lzdGVtRXhpdChtYWluKCkpCg==
+#!/usr/bin/env python3
+"""
+S4-E2E-026 · 用 GitHub Token 建立公開倉庫並推送程式碼。
+
+用法：
+    export GH_TOKEN=ghp_xxxxxxxxxxxxxxxxxxxx
+    python3 push_github.py
+
+或者：
+    GH_TOKEN=ghp_xxx REPO_NAME=my-name/S4-E2E-026-e2e-loop4 python3 push_github.py
+
+Token 需要 `public_repo` scope（建立公開倉庫 + 推送檔案）。
+"""
+from __future__ import annotations
+
+import base64
+import json
+import os
+import subprocess
+import sys
+import urllib.error
+import urllib.request
+
+SRC = os.path.dirname(os.path.abspath(__file__))
+API = "https://api.github.com"
+
+TOKEN = os.environ.get("GH_TOKEN", "").strip()
+REPO_NAME = os.environ.get("REPO_NAME", "S4-E2E-026-e2e-loop4").strip()
+DESCRIPTION = (
+    "S4-E2E-026 会员空间平台 · 闭环四：小程序行为回流后的会员画像与月活核对 — "
+    "端到端联调与回归测试切片（seed.py --scenario loop4 / pytest + httpx / Playwright 卡片截图）"
+)
+
+
+def api(method: str, path: str, data=None):
+    req = urllib.request.Request(
+        API + path,
+        method=method,
+        headers={
+            "Authorization": "Bearer " + TOKEN,
+            "Accept": "application/vnd.github+json",
+            "X-GitHub-Api-Version": "2022-11-28",
+            "Content-Type": "application/json",
+        },
+        data=json.dumps(data).encode() if data is not None else None,
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            body = r.read().decode()
+            return r.status, (json.loads(body) if body else {})
+    except urllib.error.HTTPError as e:
+        body = e.read().decode()
+        try:
+            return e.code, json.loads(body)
+        except Exception:
+            return e.code, {"message": body[:300]}
+
+
+def main() -> int:
+    if not TOKEN:
+        print("❌ 請先設定 GH_TOKEN（ghp_ 開頭，需 public_repo scope）")
+        print("   生成：https://github.com/settings/tokens → Fine-grained token → public_repo")
+        return 1
+
+    # 1) 建立公開倉庫
+    st, res = api("POST", "/user/repos", {
+        "name": REPO_NAME,
+        "private": False,
+        "description": DESCRIPTION,
+        "auto_init": False,
+        "has_issues": True,
+    })
+    if st == 201:
+        print(f"✅ 已建立公開倉庫：{res['html_url']}")
+    elif st == 422:
+        print(f"ℹ️ 倉庫已存在：{REPO_NAME}")
+    else:
+        print(f"❌ 建立失敗 ({st})：{res.get('message')}")
+        return 1
+
+    st, me = api("GET", "/user")
+    owner = me.get("login", "")
+    st, repo = api("GET", f"/repos/{owner}/{REPO_NAME}")
+    branch = repo.get("default_branch", "main")
+
+    # 2) 收集檔案
+    files = []
+    for root, dirs, names in os.walk(SRC):
+        dirs[:] = [d for d in dirs if d not in ("__pycache__", ".git", ".venv", "_raw")]
+        for n in names:
+            if n.endswith(".pyc") or n == ".env":
+                continue
+            p = os.path.join(root, n)
+            rel = os.path.relpath(p, SRC)
+            with open(p, "rb") as f:
+                content = f.read()
+            files.append({
+                "path": rel.replace(os.sep, "/"),
+                "mode": "100755" if os.access(p, os.X_OK) else "100644",
+                "type": "blob",
+                "content": base64.b64encode(content).decode(),
+            })
+    print(f"ℹ️ 準備上傳 {len(files)} 個檔案")
+
+    # 3) 建立 tree
+    st, res = api("PUT", f"/repos/{owner}/{REPO_NAME}/git/trees/{branch}",
+                  {"tree": files, "truncation": "truncation"})
+    if st not in (200, 201):
+        print(f"❌ tree 建立失敗 ({st})：{str(res)[:300]}")
+        return 1
+    tree_sha = res["sha"]
+
+    # 4) commit（有 base 就帶 parent，冇就做 initial commit）
+    st, ref = api("GET", f"/repos/{owner}/{REPO_NAME}/git/ref/heads/{branch}")
+    parents = [ref["object"]["sha"]] if st == 200 else []
+    st, res = api("POST", f"/repos/{owner}/{REPO_NAME}/git/commits", {
+        "message": "S4-E2E-026: 小程序行为回流 → 会员画像 / 月活核对 端到端联调切片\n\n"
+                   "- seed.py --scenario loop4 构造两类企业：互动企业(认证1/需求1/报名2含签到1/提问3含转人工1) 与只浏览企业\n"
+                   "- 三个接口：企业详情页「小程序互动」卡片、会员画像、驾驶舱月活跃会员企业占比\n"
+                   "- 有效互动 = 认证/发布/报名/签到/提问 且 source=mini；纯浏览不计入\n"
+                   "- pytest + httpx 端到端用例 + Playwright 卡片截图\n"
+                   "- PostgreSQL 16 + pgvector + Redis（docker-compose）与 Alembic 迁移\n",
+        "tree": tree_sha,
+        "parents": parents,
+    })
+    if st not in (200, 201):
+        print(f"❌ commit 失敗 ({st})：{str(res)[:300]}")
+        return 1
+    commit_sha = res["sha"]
+
+    # 5) 更新 ref
+    st, res = api("PATCH", f"/repos/{owner}/{REPO_NAME}/git/refs/heads/{branch}",
+                  {"sha": commit_sha, "force": True})
+    if st not in (200, 201):
+        print(f"❌ ref 更新失敗 ({st})：{str(res)[:300]}")
+        return 1
+
+    url = f"https://github.com/{owner}/{REPO_NAME}"
+    print(f"✅ 推送完成：{url}")
+    print(f"✅ commit：{commit_sha}")
+    with open(os.path.join(SRC, "GITHUB_INFO.txt"), "w", encoding="utf-8") as f:
+        f.write(f"repo={url}\ncommit={commit_sha}\n")
+    print(f"✅ 資訊已寫入 {SRC}/GITHUB_INFO.txt")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
