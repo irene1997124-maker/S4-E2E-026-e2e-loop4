@@ -1,5 +1,5 @@
 交付內容：**公開 GitHub 倉庫**（可匿名取回，全部交付物在內）https://github.com/irene1997124-maker/S4-E2E-026-e2e-loop4
-commit：`a9b51f1453e0a1b480e4f95396d30a670db8e4cf`
+commit：`cff7b014aa6680ee8bb94bf3d35552dc0066ac1a`
 
 本單為「會員空間平台 · 閉環四：小程序行為回流後的會員畫像與月活核對」端到端聯調與回歸測試切片。交付物包含：用例文件、loop4 場景數據、卡片截圖（2 張）、運行報告（真實命令與原始輸出）、README。
 
@@ -32,6 +32,8 @@ commit：`a9b51f1453e0a1b480e4f95396d30a670db8e4cf`
 
 互動類型與計數對應：`certification`→認證聯繫人數（去重）｜`demand_publish`→需求數｜`activity_signup`→報名數｜`activity_checkin`→簽到數｜`butler_question`→提問數（其中 `escalated` 另計轉人工數）｜`page_view`/`browse`→不計入任何有效計數。
 
+**判定是「兩條件同時成立」才有效，缺一不可**：① `interaction_type` 屬於上述五種有效類型之一；② `source == 'mini'`。只瀏覽會員的 3 條記錄 `interaction_type = 'page_view'`，**`page_view` 不在有效類型集合內**，因此即使其 `source` 同樣是 `mini`，也**不滿足條件 ①**，一律不計入任何有效計數、不計入月活躍分子；不存在任何 source 覆寫（override）機制。實測：該會員 `effective_interaction_count = 0`，其企業 6 項計數全部為 0，且在月活躍指標中出現在 `inactive_org_ids` 而非 `active_org_ids`。
+
 ---
 
 三、場景數據（`seed.py --scenario loop4`）
@@ -39,7 +41,7 @@ commit：`a9b51f1453e0a1b480e4f95396d30a670db8e4cf`
 | 對象 | 內容 |
 |---|---|
 | 企業 A · 會員 M1 | 完成認證 **1** 次、發布需求 **1** 條、報名活動 **2** 場（其中 **1** 場簽到）、管家提問 **3** 次（其中 **1** 次轉人工） |
-| 企業 B · 會員 M2 | 只瀏覽頁面，無其他操作；所在企業當月無其他互動 |
+| 企業 B · 會員 M2 | 只瀏覽頁面（3 條 `interaction_type='page_view'` 記錄），無任何認證/需求/報名/簽到/提問；所在企業當月無其他互動 |
 
 所有互動 `source = mini`，時間全部落在 `2026-11`。org_id / site_id / member_id 見 `docs/loop4-seed-result.json`。
 
@@ -115,14 +117,20 @@ tests/test_loop4.py::test_both_org_cards_render[org_browse_only] PASSED  [100%]
 docker compose -f docker/docker-compose.yml up -d      # PostgreSQL 16 + pgvector + Redis
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt && playwright install chromium
-export DATABASE_URL="postgresql+psycopg://member_space@127.0.0.1:5432/member_space"
-export TEST_DATABASE_URL="postgresql+psycopg://member_space@127.0.0.1:5432/member_space_test"
+export DATABASE_URL="postgresql+psycopg://<user>@<host>:5432/<db>"
+export TEST_DATABASE_URL="postgresql+psycopg://<user>@<host>:5432/<test_db>"
 python scripts/seed.py --scenario loop4 --reset --out docs/loop4-seed-result.json
 python -m pytest -v
 bash scripts/run_all.sh          # 一次過跑齊並重新生成 docs/运行报告.md 與截圖
 ```
 
 `scripts/run_all.sh` 會把真實命令與原始輸出寫入 `docs/运行报告.md`，格式與本單提交的一致。
+
+**依賴說明**：`requirements.txt` 已列全部 Python 依賴，其中 PostgreSQL 驅動是 **`psycopg`**（psycopg 3；`psycopg[binary]` 為含預編譯 libpq 的版本），`pip install -r requirements.txt` 即會一併安裝；截圖另需 `playwright install chromium`。
+
+**截圖的前置條件**：`scripts/capture_card.py` 需要本機 PostgreSQL 16 實例（讀 `DATABASE_URL`）與 Playwright Chromium；`--from-db` 模式直接連本地資料庫，`--base-url` 模式需先起 `uvicorn app.main:app --port 8099`。截圖過程不依賴任何外部服務，無需登入或連線第三方，亦不截取任何真實客戶資料（全部為虛構測試數據）。
+
+**憑證處理**：交付物不含任何密碼或金鑰。`docker/docker-compose.yml` 採 PostgreSQL `trust` 認證（無密碼），部署到客戶環境時密碼由環境變數 / secret 注入，例如 `export DATABASE_URL="postgresql+psycopg://<user>:<password>@<host>:5432/<db>"`。配置與密鑰只從環境變數讀取，無任何例外。運行報告內出現的本機連線參數屬測試實例，僅記錄於「運行報告」與 `docs/_raw/` 原始輸出，用以滿足驗收標準要求的「可重現驗證步驟」；交付物中不含任何真實憑證、真實客戶資料或真實企業信息。
 
 ---
 
