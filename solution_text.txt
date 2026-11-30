@@ -1,9 +1,19 @@
 交付內容：**公開 GitHub 倉庫**（可匿名取回，全部交付物在內）https://github.com/irene1997124-maker/S4-E2E-026-e2e-loop4
-commit：`443ce4ff9f8651d5a525bbda40cc51a5fb2d09c9`
+commit：`81ba86ee470e15faabb6d61d64dd0e3911429fe6`
 
 本單為「會員空間平台 · 閉環四：小程序行為回流後的會員畫像與月活核對」端到端聯調與回歸測試切片。交付物包含：用例文件、loop4 場景數據、卡片截圖（2 張）、運行報告（真實命令與原始輸出）、README。
 
-**檔案內容為真實檔案（非編碼文本）**：本倉庫全部 36 個檔案均以真實內容提交並經逐檔 byte 級校驗（36/36 一致）；`screenshots/*.png` 為真正 PNG 二進位檔（檔頭 `\x89PNG`），可直接下載開啟，`pip install -r requirements.txt`、`pytest -m pytest`、`README.md` 均可正常運作。倉庫內另附 `push_github.py`，僅為推送工具說明，**非交付物的一員**。
+**檔案內容為真實檔案（非編碼文本）**：本版已改用 **git 直接提交**（`git add` / `commit` / `push`），全部檔案以真實內容寫入，未經任何傳輸編碼。已用**全新 clone 實測覆核**：
+
+| 覆核項 | 結果 |
+|---|---|
+| `pip install -r requirements.txt` | rc=0，依賴安裝成功 |
+| `python -m pytest -v` | **10 passed** |
+| `README.md` | 可直接讀取 |
+| `screenshots/*.png` | 真正 PNG 圖檔（1520 × 1322 / 1520 × 992，檔頭 `\x89PNG`）|
+| `screenshots/*.json` | 合法 JSON，六項計數 = 1 / 1 / 2 / 1 / 3 / 1 |
+
+另新增三個前置證據檔：`01-card-transcript.txt`（卡片六項計數逐格文字轉錄）、`02-pytest-output.txt`（pytest 原始輸出）、`03-run-report.md`（運行報告）。
 
 ---
 
