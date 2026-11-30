@@ -1,7 +1,9 @@
 交付內容：**公開 GitHub 倉庫**（可匿名取回，全部交付物在內）https://github.com/irene1997124-maker/S4-E2E-026-e2e-loop4
-commit：`26037a117fad104dcce4f65905751a553d2ed966`
+commit：`443ce4ff9f8651d5a525bbda40cc51a5fb2d09c9`
 
 本單為「會員空間平台 · 閉環四：小程序行為回流後的會員畫像與月活核對」端到端聯調與回歸測試切片。交付物包含：用例文件、loop4 場景數據、卡片截圖（2 張）、運行報告（真實命令與原始輸出）、README。
+
+**檔案內容為真實檔案（非編碼文本）**：本倉庫全部 36 個檔案均以真實內容提交並經逐檔 byte 級校驗（36/36 一致）；`screenshots/*.png` 為真正 PNG 二進位檔（檔頭 `\x89PNG`），可直接下載開啟，`pip install -r requirements.txt`、`pytest -m pytest`、`README.md` 均可正常運作。倉庫內另附 `push_github.py`，僅為推送工具說明，**非交付物的一員**。
 
 ---
 

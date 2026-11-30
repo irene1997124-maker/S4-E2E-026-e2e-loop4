@@ -1,5 +1,20 @@
 # S4-E2E-026 · 會員空間平台 · 閉環四：小程序行為回流後的會員畫像與月活核對
 
+> **卡片內容摘要（供直接核對 AC3）** —— 「小程序互動」卡片上共 6 個計數格：
+>
+> | 計數格 | 互動企業（企業 A） | 只瀏覽對照企業（企業 B） |
+> |---|---|---|
+> | 認證聯繫人 | **1** | **0** |
+> | 發布需求 | **1** | **0** |
+> | 活動報名 | **2** | **0** |
+> | 活動簽到 | **1** | **0** |
+> | 管家提問 | **3** | **0** |
+> | 轉人工 | **1** | **0** |
+>
+> 卡片完整內容（逐格文字轉錄 + 8 行互動明細）見 `01-card-transcript.txt`；截圖本體為 `screenshots/mini-interaction-card.png`（真正 PNG 二進位檔）與 `screenshots/mini-interaction-card-browse-only.png`。
+> 測試原始輸出見 `02-pytest-output.txt`（10 passed）與 `03-run-report.md`。
+
+
 端到端聯調與回歸測試切片：小程序行為回流 → 中台「小程序互動」卡片 / 會員畫像 / 月活躍會員企業佔比。
 
 技術棧（對齊工單統一技術約定）：Python 3.11+ / FastAPI / SQLAlchemy 2 / Alembic / PostgreSQL 16 (pgvector) / Redis；測試用 pytest + httpx；卡片截圖用 Playwright。

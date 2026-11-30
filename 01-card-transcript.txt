@@ -1,0 +1,54 @@
+小程序互動 —— 卡片內容文字轉錄
+（供平台 / 審核者以文字核對截圖內容；截圖本體為同名 .png）
+
+== 檔案：screenshots/mini-interaction-card.png ==
+標題：小程序互動
+統計月份：2026-11
+企業名稱：星海智能製造（虛構）
+來源標籤：全部 source=mini
+
+【6 項計數】（卡片上以 6 個計數格呈現）
+  1. 認證聯繫人  = 1
+  2. 發布需求    = 1
+  3. 活動報名    = 2
+  4. 活動簽到    = 1
+  5. 管家提問    = 3
+  6. 轉人工      = 1
+
+口徑說明（卡片底部）：
+  有效互動 = 認證 / 發布需求 / 報名活動 / 簽到 / 管家提問，且 source=mini；純瀏覽不計入。
+
+【互動明細表】（8 行，全部 source=mini）
+  互動類型          來源   時間                 轉人工
+  certification     mini   2026-11-16 10:00     否
+  demand_publish    mini   2026-11-17 10:00     否
+  activity_signup   mini   2026-11-18 10:00     否
+  activity_signup   mini   2026-11-18 10:00     否
+  activity_checkin  mini   2026-11-19 10:00     否
+  butler_question   mini   2026-11-20 10:00     否
+  butler_question   mini   2026-11-21 10:00     是
+  butler_question   mini   2026-11-22 10:00     否
+
+
+== 檔案：screenshots/mini-interaction-card-browse-only.png ==
+標題：小程序互動
+統計月份：2026-11
+企業名稱：遠山商貿（虛構）
+來源標籤：全部 source=mini
+
+【6 項計數】（對照組：只瀏覽會員所在企業）
+  1. 認證聯繫人  = 0
+  2. 發布需求    = 0
+  3. 活動報名    = 0
+  4. 活動簽到    = 0
+  5. 管家提問    = 0
+  6. 轉人工      = 0
+
+口徑說明（卡片底部）：
+  有效互動 = 認證 / 發布需求 / 報名活動 / 簽到 / 管家提問，且 source=mini；純瀏覽不計入。
+
+【互動明細表】（3 行，全部為純瀏覽）
+  互動類型          來源   時間                 轉人工
+  page_view         mini   2026-11-21 10:00     否
+  page_view         mini   2026-11-22 10:00     否
+  page_view         mini   2026-11-23 10:00     否
