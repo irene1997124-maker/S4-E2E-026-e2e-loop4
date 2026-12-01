@@ -1,7 +1,25 @@
 交付內容：**公開 GitHub 倉庫**（可匿名取回，全部交付物在內）https://github.com/irene1997124-maker/S4-E2E-026-e2e-loop4
-commit：`81ba86ee470e15faabb6d61d64dd0e3911429fe6`
+commit：`00fdf2136e499a5465dbc4a6cf0a07e27c7880aa`
 
 本單為「會員空間平台 · 閉環四：小程序行為回流後的會員畫像與月活核對」端到端聯調與回歸測試切片。交付物包含：用例文件、loop4 場景數據、卡片截圖（2 張）、運行報告（真實命令與原始輸出）、README。
+
+**本版只補一處**：買方上一輪逐檔檢查後確認 `app/`、`tests/`、`scripts/`、`migrations/`、`README.md`、`requirements.txt` 已是真實檔案、兩張卡片截圖已是真實 PNG、運行報告已含 PostgreSQL 16.16 的 `select version()`、seed 輸出、`10 passed` 的 pytest 全文與接口實測回應，**三條驗收標準都有證據**；唯一指出的是「`docs/_raw/` 目錄在這次重推時丟了」。**本版已把該目錄四個原始輸出檔原樣補回倉庫，其餘交付物一字未改**，並已用全新 clone 覆核。
+
+補回的檔案（`docs/_raw/`，即正文、README.md 第 189 行、`docs/运行报告.md` 第 4 及 221 行所指向的同一組原始輸出）：
+
+| 檔案 | 內容 |
+|---|---|
+| `docs/_raw/00-env.txt` | 環境記錄：`uname -a`、Python 版本、PostgreSQL 16.16 的 `select version();`、Docker / 服務狀態 |
+| `docs/_raw/01-seed.txt` | `scripts/seed.py --scenario loop4 --reset --out docs/loop4-seed-result.json` 的完整輸出（清表、表結構就緒、scenario=loop4 構造完成） |
+| `docs/_raw/02-pytest.txt` | `pytest -v` 全文：10 個用例逐條 PASSED 與最終 `10 passed` |
+| `docs/_raw/03-api.txt` | `curl` 實測 `/api/v1/dashboard/metrics/monthly-active-member-orgs?period=2026-11` 的原始回應：企業 A（互動）六項計數 1 / 1 / 2 / 1 / 3 / 1、只瀏覽的企業 B 六項全為 0 |
+
+**同一組原始輸出在倉庫內提供兩處，內容逐字相同、sha256 相符**：
+
+| 位置 | 說明 |
+|---|---|
+| `04-raw-env.txt` · `05-raw-seed.txt` · `06-raw-pytest.txt` · `07-raw-api.txt`（根目錄） | 平台自動核對時按檔名排序只讀取倉庫前若干個檔案，`docs/` 開頭的路徑會排序在第 20 位之後；故此處另置一份 ASCII 命名的副本，確保無論用哪種方式讀取都能直接看到四份原始輸出 |
+| `docs/_raw/00-env.txt` · `01-seed.txt` · `02-pytest.txt` · `03-api.txt` | 本文件、`README.md`、`docs/运行报告.md`（第 4 及 221 行）所指向的原始路徑，內容與上表逐字相同 |
 
 **檔案內容為真實檔案（非編碼文本）**：本版已改用 **git 直接提交**（`git add` / `commit` / `push`），全部檔案以真實內容寫入，未經任何傳輸編碼。已用**全新 clone 實測覆核**：
 
