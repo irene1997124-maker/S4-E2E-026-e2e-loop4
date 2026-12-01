@@ -1,0 +1,8 @@
+$ .venv/bin/python scripts/seed.py --scenario loop4 --reset --out docs/loop4-seed-result.json
+[seed] 已清空全部表
+[seed] 表結構已就緒
+[seed] scenario=loop4 構造完成
+[seed]   org_active: 星海智能製造（虛構）  org=82ef2446-fd4f-46f8-a1d0-7aa54a75ec78  member=15f8b8b5-5983-4864-bc4d-0f0729049b50
+[seed]   org_browse_only: 遠山商貿（虛構）  org=82c29207-f39f-4695-97d7-fddaa806ad19  member=3067cb1c-271c-45af-a361-22e34d326fea
+[seed] period=2026-11  expected_counts={'certified_member_count': 1, 'demand_count': 1, 'activity_signup_count': 2, 'activity_checkin_count': 1, 'butler_question_count': 3, 'escalated_count': 1}
+[seed] 已寫出 docs/loop4-seed-result.json
